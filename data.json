@@ -1,0 +1,1886 @@
+{
+  "voice": "Samantha",
+  "rate": 175,
+  "sections": [
+    {
+      "id": "01",
+      "title": "授業の始まり",
+      "sentences": [
+        {
+          "id": "C001",
+          "japanese": "おはようございます。",
+          "english": "Good morning.",
+          "note": "",
+          "spoken": "Good morning.",
+          "audio": "audio/C001-02a7b2f6ac51.mp3"
+        },
+        {
+          "id": "C002",
+          "japanese": "こんにちは。",
+          "english": "Hello. / Good afternoon.",
+          "note": "",
+          "spoken": "Hello. Good afternoon.",
+          "audio": "audio/C002-534f7c9d7cff.mp3"
+        },
+        {
+          "id": "C003",
+          "japanese": "みなさん、こんにちは。",
+          "english": "Hello, everyone.",
+          "note": "",
+          "spoken": "Hello, everyone.",
+          "audio": "audio/C003-ac16f72f0cde.mp3"
+        },
+        {
+          "id": "C004",
+          "japanese": "英語の時間です。",
+          "english": "It's time for English class.",
+          "note": "",
+          "spoken": "It's time for English class.",
+          "audio": "audio/C004-5a15df55d071.mp3"
+        },
+        {
+          "id": "C005",
+          "japanese": "元気ですか。\n今日の調子はどうですか。",
+          "english": "How are you? / How are you today?",
+          "note": "",
+          "spoken": "How are you? How are you today?",
+          "audio": "audio/C005-8b46a1bf4d38.mp3"
+        },
+        {
+          "id": "C006",
+          "japanese": "準備はいいですか",
+          "english": "Are you ready?",
+          "note": "",
+          "spoken": "Are you ready?",
+          "audio": "audio/C006-f0059abbd867.mp3"
+        },
+        {
+          "id": "C007",
+          "japanese": "始めましょう。",
+          "english": "Let's begin. / Shall we begin?",
+          "note": "",
+          "spoken": "Let's begin. Shall we begin?",
+          "audio": "audio/C007-87a4208e361b.mp3"
+        },
+        {
+          "id": "C008",
+          "japanese": "立ちなさい。",
+          "english": "Stand up.",
+          "note": "",
+          "spoken": "Stand up.",
+          "audio": "audio/C008-a916264f96ad.mp3"
+        },
+        {
+          "id": "C009",
+          "japanese": "座りなさい。",
+          "english": "Sit down.",
+          "note": "",
+          "spoken": "Sit down.",
+          "audio": "audio/C009-62d7a08f0d5a.mp3"
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "活動の始まり",
+      "sentences": [
+        {
+          "id": "C010",
+          "japanese": "ゲームをしましょう。",
+          "english": "Let's play a game.",
+          "note": "",
+          "spoken": "Let's play a game.",
+          "audio": "audio/C010-9a14dcc8bb76.mp3"
+        },
+        {
+          "id": "C011",
+          "japanese": "歌を歌いましょう。",
+          "english": "Let's sing a song.",
+          "note": "",
+          "spoken": "Let's sing a song.",
+          "audio": "audio/C011-4f38acae263e.mp3"
+        },
+        {
+          "id": "C012",
+          "japanese": "[テキスト/ワークシート]を取り出しなさい。",
+          "english": "Take out your [textbook/worksheet].",
+          "note": "",
+          "spoken": "Take out your textbook. Take out your worksheet.",
+          "audio": "audio/C012-0853c3e50a7d.mp3"
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "活動中",
+      "sentences": [
+        {
+          "id": "C013",
+          "japanese": "こちらに来なさい",
+          "english": "Come here.",
+          "note": "",
+          "spoken": "Come here.",
+          "audio": "audio/C013-2a65c69eec69.mp3"
+        },
+        {
+          "id": "C014",
+          "japanese": "ペアになりなさい。",
+          "english": "Make pairs. / Get into pairs.",
+          "note": "",
+          "spoken": "Make pairs. Get into pairs.",
+          "audio": "audio/C014-17e70213cf50.mp3"
+        },
+        {
+          "id": "C015",
+          "japanese": "円になりなさい。",
+          "english": "Make a circle.",
+          "note": "",
+          "spoken": "Make a circle.",
+          "audio": "audio/C015-f6527612997b.mp3"
+        },
+        {
+          "id": "C016",
+          "japanese": "あなたの番です。",
+          "english": "It's your turn. / You're next.",
+          "note": "",
+          "spoken": "It's your turn. You're next.",
+          "audio": "audio/C016-b237bdcf7a6c.mp3"
+        },
+        {
+          "id": "C017",
+          "japanese": "質問はありますか。",
+          "english": "Do you have any questions?",
+          "note": "",
+          "spoken": "Do you have any questions?",
+          "audio": "audio/C017-8579b2676c7c.mp3"
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "聞く活動",
+      "sentences": [
+        {
+          "id": "C018",
+          "japanese": "(CDを)聞きなさい。",
+          "english": "Listen (to the CD).",
+          "note": "",
+          "spoken": "Listen to the CD.",
+          "audio": "audio/C018-46564cbcf63c.mp3"
+        },
+        {
+          "id": "C019",
+          "japanese": "よく聞いて、点と点を線で結びなさい。",
+          "english": "Listen carefully and connect the dots.",
+          "note": "",
+          "spoken": "Listen carefully and connect the dots.",
+          "audio": "audio/C019-ada452e39bc8.mp3"
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "指示",
+      "sentences": [
+        {
+          "id": "C020",
+          "japanese": "手伝ってくれますか。",
+          "english": "Can you help me?",
+          "note": "",
+          "spoken": "Can you help me?",
+          "audio": "audio/C020-13b1ae0eb8a9.mp3"
+        },
+        {
+          "id": "C021",
+          "japanese": "テキストの6ページを開きなさい",
+          "english": "Open your textbook to page six.",
+          "note": "",
+          "spoken": "Open your textbook to page six.",
+          "audio": "audio/C021-8cff2b642669.mp3"
+        },
+        {
+          "id": "C022",
+          "japanese": "絵を指差しなさい。",
+          "english": "Point at the picture.",
+          "note": "",
+          "spoken": "Point at the picture.",
+          "audio": "audio/C022-ded0c4d28b73.mp3"
+        },
+        {
+          "id": "C023",
+          "japanese": "もう一度言ってください",
+          "english": "Pardon me? / Could you say that again?",
+          "note": "",
+          "spoken": "Pardon me? Could you say that again?",
+          "audio": "audio/C023-098eda53807b.mp3"
+        },
+        {
+          "id": "C024",
+          "japanese": "[大きな声で/ゆっくり] 話しなさい",
+          "english": "Speak more [loudly/slowly].",
+          "note": "",
+          "spoken": "Speak more loudly. Speak more slowly.",
+          "audio": "audio/C024-414c65114f0b.mp3"
+        },
+        {
+          "id": "C025",
+          "japanese": "[私/相手]を見なさい。",
+          "english": "Look at [me/your partner].",
+          "note": "",
+          "spoken": "Look at me. Look at your partner.",
+          "audio": "audio/C025-8c37b02107e6.mp3"
+        },
+        {
+          "id": "C026",
+          "japanese": "手を挙げなさい。",
+          "english": "Raise your hands.",
+          "note": "",
+          "spoken": "Raise your hands.",
+          "audio": "audio/C026-c30e028e13a6.mp3"
+        },
+        {
+          "id": "C027",
+          "japanese": "静かにしなさい。",
+          "english": "Be quiet.",
+          "note": "",
+          "spoken": "Be quiet.",
+          "audio": "audio/C027-2a9a84eb9977.mp3"
+        },
+        {
+          "id": "C028",
+          "japanese": "鉛筆を置きなさい。",
+          "english": "Put your pencil down.",
+          "note": "",
+          "spoken": "Put your pencil down.",
+          "audio": "audio/C028-e30cca5a32fd.mp3"
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "授業の終わり",
+      "sentences": [
+        {
+          "id": "C029",
+          "japanese": "今日はこれで終わります。",
+          "english": "That's all for today. / We're finished.",
+          "note": "",
+          "spoken": "That's all for today. We're finished.",
+          "audio": "audio/C029-e3df4825a68f.mp3"
+        },
+        {
+          "id": "C030",
+          "japanese": "片付けなさい。",
+          "english": "Put your things away. / Clean up.",
+          "note": "",
+          "spoken": "Put your things away. Clean up.",
+          "audio": "audio/C030-d2c4ea5c4fa3.mp3"
+        },
+        {
+          "id": "C031",
+          "japanese": "さようなら。",
+          "english": "Goodbye.",
+          "note": "",
+          "spoken": "Goodbye.",
+          "audio": "audio/C031-c4abd76eba67.mp3"
+        },
+        {
+          "id": "C032",
+          "japanese": "また[次回]会いましょう",
+          "english": "See you [next time].",
+          "note": "",
+          "spoken": "See you next time.",
+          "audio": "audio/C032-34bcabcda10e.mp3"
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "ほめる",
+      "sentences": [
+        {
+          "id": "C033",
+          "japanese": "正解です!",
+          "english": "That's right!",
+          "note": "",
+          "spoken": "That's right!",
+          "audio": "audio/C033-18e8ffeb771c.mp3"
+        },
+        {
+          "id": "C034",
+          "japanese": "よくできました!",
+          "english": "Good! / Great! / Good job! / Well done!",
+          "note": "",
+          "spoken": "Good! Great! Good job! Well done!",
+          "audio": "audio/C034-a1a1e9198e35.mp3"
+        },
+        {
+          "id": "C035",
+          "japanese": "素晴らしい!",
+          "english": "Wonderful! / Excellent! / Fantastic! / Super! / Perfect!",
+          "note": "",
+          "spoken": "Wonderful! Excellent! Fantastic! Super! Perfect!",
+          "audio": "audio/C035-ebac4026d31d.mp3"
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "title": "励ます",
+      "sentences": [
+        {
+          "id": "C036",
+          "japanese": "心配しないで。",
+          "english": "Don't worry.",
+          "note": "",
+          "spoken": "Don't worry.",
+          "audio": "audio/C036-659ad0604a86.mp3"
+        },
+        {
+          "id": "C037",
+          "japanese": "惜しい!",
+          "english": "Close! / Almost!",
+          "note": "",
+          "spoken": "Close! Almost!",
+          "audio": "audio/C037-b021100c0c24.mp3"
+        },
+        {
+          "id": "C038",
+          "japanese": "もう一度 [やりなさい/言いなさい]。",
+          "english": "[Try/Say] it again. / Once more. / One more time.",
+          "note": "",
+          "spoken": "Try it again. Say it again. Once more. One more time.",
+          "audio": "audio/C038-369a8144463f.mp3"
+        },
+        {
+          "id": "C039",
+          "japanese": "君ならできるよ。",
+          "english": "You can do it.",
+          "note": "",
+          "spoken": "You can do it.",
+          "audio": "audio/C039-246c3abc1087.mp3"
+        },
+        {
+          "id": "C040",
+          "japanese": "恥ずかしがらないで。",
+          "english": "Don't be shy.",
+          "note": "",
+          "spoken": "Don't be shy.",
+          "audio": "audio/C040-6a29370113f4.mp3"
+        }
+      ]
+    },
+    {
+      "id": "09",
+      "title": "ALTの考えを聞く",
+      "sentences": [
+        {
+          "id": "C041",
+          "japanese": "クラスのみんなに自己紹介をしてください。",
+          "english": "Could you introduce yourself to the class?",
+          "note": "",
+          "spoken": "Could you introduce yourself to the class?",
+          "audio": "audio/C041-b12eddce2bf0.mp3"
+        },
+        {
+          "id": "C042",
+          "japanese": "児童にあなたの国と日本との違いや\n同じところを話していただけませんか。",
+          "english": "Could you tell the students about the\ndifferences and similarities between the\ncountry you're from and Japan?",
+          "note": "",
+          "spoken": "Could you tell the students about the differences and similarities between the country you're from and Japan?",
+          "audio": "audio/C042-7cb4981f2745.mp3"
+        },
+        {
+          "id": "C043",
+          "japanese": "今日の授業はどうでしたか",
+          "english": "How was today's class?",
+          "note": "",
+          "spoken": "How was today's class?",
+          "audio": "audio/C043-6b9f49bb5eb3.mp3"
+        },
+        {
+          "id": "C044",
+          "japanese": "児童にアドバイスしてください。",
+          "english": "Please give the students some advice.",
+          "note": "",
+          "spoken": "Please give the students some advice.",
+          "audio": "audio/C044-76688cf29bb3.mp3"
+        }
+      ]
+    },
+    {
+      "id": "10",
+      "title": "ALTとゲーム等の説明",
+      "sentences": [
+        {
+          "id": "C045",
+          "japanese": "私たちにゲームのルールを説明してください。",
+          "english": "Please explain the rules of the game.",
+          "note": "",
+          "spoken": "Please explain the rules of the game.",
+          "audio": "audio/C045-944592268e3d.mp3"
+        },
+        {
+          "id": "C046",
+          "japanese": "スキットをやってみせましょう。",
+          "english": "Let's demonstrate the skit to the class.",
+          "note": "",
+          "spoken": "Let's demonstrate the skit to the class.",
+          "audio": "audio/C046-45ca52efa444.mp3"
+        },
+        {
+          "id": "C047",
+          "japanese": "「ポケットに何を持っていますか」と\n私にたずねてください。",
+          "english": "Please ask me the question, \"What do you\nhave in your pocket?\"",
+          "note": "",
+          "spoken": "Please ask me the question, \"What do you have in your pocket?\".",
+          "audio": "audio/C047-c394d51b27fc.mp3"
+        },
+        {
+          "id": "C048",
+          "japanese": "あなたはAをしてください。私はBをします",
+          "english": "You'll be A, and I'll be B.",
+          "note": "",
+          "spoken": "You'll be A, and I'll be B.",
+          "audio": "audio/C048-84145c15a4e6.mp3"
+        },
+        {
+          "id": "C049",
+          "japanese": "やりたい人がいるかたずねてください。",
+          "english": "Could you ask for volunteers?",
+          "note": "",
+          "spoken": "Could you ask for volunteers?",
+          "audio": "audio/C049-15ade06889d4.mp3"
+        },
+        {
+          "id": "C050",
+          "japanese": "ゲームをする2人を選んでください。",
+          "english": "Please choose two students for the game.",
+          "note": "",
+          "spoken": "Please choose two students for the game.",
+          "audio": "audio/C050-712afb61558a.mp3"
+        }
+      ]
+    },
+    {
+      "id": "11",
+      "title": "ALTに依頼する",
+      "sentences": [
+        {
+          "id": "C051",
+          "japanese": "もう一度言ってください。",
+          "english": "Say it again, please.",
+          "note": "",
+          "spoken": "Say it again, please.",
+          "audio": "audio/C051-6d9e778e87a2.mp3"
+        },
+        {
+          "id": "C052",
+          "japanese": "(もう少し) ゆっくり言ってください。",
+          "english": "(A little more) Slowly, please.",
+          "note": "",
+          "spoken": "A little more Slowly, please.",
+          "audio": "audio/C052-ecab80f2d305.mp3"
+        },
+        {
+          "id": "C053",
+          "japanese": "英語で言ってくれませんか",
+          "english": "Could you say that in English?",
+          "note": "",
+          "spoken": "Could you say that in English?",
+          "audio": "audio/C053-7d6e989f528c.mp3"
+        },
+        {
+          "id": "C054",
+          "japanese": "黒板に絵を描いてください。",
+          "english": "Please draw the picture on the blackboard.",
+          "note": "",
+          "spoken": "Please draw the picture on the blackboard.",
+          "audio": "audio/C054-ad89787823ac.mp3"
+        },
+        {
+          "id": "C055",
+          "japanese": "歩いて回って児童を手伝ってください。",
+          "english": "Please walk around and help the students.",
+          "note": "",
+          "spoken": "Please walk around and help the students.",
+          "audio": "audio/C055-baae21d0c876.mp3"
+        },
+        {
+          "id": "C056",
+          "japanese": "手伝ってくれますか。",
+          "english": "Could you help me?",
+          "note": "",
+          "spoken": "Could you help me?",
+          "audio": "audio/C056-08a9d36d225e.mp3"
+        },
+        {
+          "id": "C057",
+          "japanese": "少し(作業を中断させて)いいですか",
+          "english": "May I interrupt you for a moment?",
+          "note": "",
+          "spoken": "May I interrupt you for a moment?",
+          "audio": "audio/C057-7116401e74b9.mp3"
+        }
+      ]
+    },
+    {
+      "id": "12",
+      "title": "時間について(ALTへ)",
+      "sentences": [
+        {
+          "id": "C058",
+          "japanese": "時間です。終了しなければなりません。",
+          "english": "Time's up. We have to finish now.",
+          "note": "",
+          "spoken": "Time's up. We have to finish now.",
+          "audio": "audio/C058-cd980652aee6.mp3"
+        },
+        {
+          "id": "C059",
+          "japanese": "あと5分あります。",
+          "english": "We have five more minutes.",
+          "note": "",
+          "spoken": "We have five more minutes.",
+          "audio": "audio/C059-59e31fa06477.mp3"
+        },
+        {
+          "id": "C060",
+          "japanese": "十分な時間はありません。",
+          "english": "We don't have enough time.",
+          "note": "",
+          "spoken": "We don't have enough time.",
+          "audio": "audio/C060-6d1fdc64f534.mp3"
+        }
+      ]
+    },
+    {
+      "id": "13",
+      "title": "スケジュール(打ち合わせ)",
+      "sentences": [
+        {
+          "id": "C061",
+          "japanese": "A小学校に9時に来てください。",
+          "english": "Please come to A Elementary School by\n9 o'clock.",
+          "note": "",
+          "spoken": "Please come to A Elementary School by 9 o'clock.",
+          "audio": "audio/C061-32e9c1b8d223.mp3"
+        },
+        {
+          "id": "C062",
+          "japanese": "今日のスケジュールを変更しました。",
+          "english": "Today's schedule has changed.",
+          "note": "",
+          "spoken": "Today's schedule has changed.",
+          "audio": "audio/C062-bdcc978d9fd0.mp3"
+        },
+        {
+          "id": "C063",
+          "japanese": "今日は4時間授業があります。",
+          "english": "You have four classes today.",
+          "note": "",
+          "spoken": "You have four classes today.",
+          "audio": "audio/C063-1af7931135f0.mp3"
+        },
+        {
+          "id": "C064",
+          "japanese": "2、3、5、6時間目に授業があります。",
+          "english": "You have classes in the second, third, fifth\nand sixth periods.",
+          "note": "",
+          "spoken": "You have classes in the second, third, fifth and sixth periods.",
+          "audio": "audio/C064-c39f2a87bca7.mp3"
+        },
+        {
+          "id": "C065",
+          "japanese": "[6年生/6年2組]の授業は2時間目です。",
+          "english": "[Grade six/Grade six, class two] will be in\nthe second period.",
+          "note": "",
+          "spoken": "Grade six will be in the second period. Grade six, class two will be in the second period.",
+          "audio": "audio/C065-c4f0340681ee.mp3"
+        },
+        {
+          "id": "C066",
+          "japanese": "今日の授業は40分です。",
+          "english": "The classes are forty minutes long today.",
+          "note": "",
+          "spoken": "The classes are forty minutes long today.",
+          "audio": "audio/C066-36d8125bf3fd.mp3"
+        },
+        {
+          "id": "C067",
+          "japanese": "10分後に授業が始まります。",
+          "english": "The class will start in ten minutes.",
+          "note": "",
+          "spoken": "The class will start in ten minutes.",
+          "audio": "audio/C067-a17f816183b7.mp3"
+        },
+        {
+          "id": "C068",
+          "japanese": "12時25分に授業が終わります",
+          "english": "The class will finish at twelve twenty-five.",
+          "note": "",
+          "spoken": "The class will finish at twelve twenty-five.",
+          "audio": "audio/C068-3effa45990c0.mp3"
+        },
+        {
+          "id": "C069",
+          "japanese": "これが [今年/今月] のスケジュールです。",
+          "english": "This is the schedule for this [year/month].",
+          "note": "",
+          "spoken": "This is the schedule for this year. This is the schedule for this month.",
+          "audio": "audio/C069-232de0f9bafa.mp3"
+        }
+      ]
+    },
+    {
+      "id": "14",
+      "title": "場所(打ち合わせ)",
+      "sentences": [
+        {
+          "id": "C070",
+          "japanese": "今日は図書室で授業をします。",
+          "english": "Today, we will have class in the library.",
+          "note": "",
+          "spoken": "Today, we will have class in the library.",
+          "audio": "audio/C070-761df55d3c9f.mp3"
+        },
+        {
+          "id": "C071",
+          "japanese": "今日は児童を外に連れて行きましょう。",
+          "english": "Let's take the students outside today.",
+          "note": "",
+          "spoken": "Let's take the students outside today.",
+          "audio": "audio/C071-762cc0cba9d9.mp3"
+        }
+      ]
+    },
+    {
+      "id": "15",
+      "title": "授業計画(打ち合わせ)",
+      "sentences": [
+        {
+          "id": "C072",
+          "japanese": "これは5年生のカリキュラムです。",
+          "english": "This is the curriculum for the fifth grade.",
+          "note": "",
+          "spoken": "This is the curriculum for the fifth grade.",
+          "audio": "audio/C072-bd23b3acd678.mp3"
+        },
+        {
+          "id": "C073",
+          "japanese": "これは今日の指導案です。",
+          "english": "This is today's lesson plan.",
+          "note": "",
+          "spoken": "This is today's lesson plan.",
+          "audio": "audio/C073-8cb80925a6cf.mp3"
+        },
+        {
+          "id": "C074",
+          "japanese": "この単元では [色/買い物] について学びます。",
+          "english": "The students are going to learn about\n[colors/shopping] in this unit.",
+          "note": "",
+          "spoken": "The students are going to learn about colors in this unit. The students are going to learn about shopping in this unit.",
+          "audio": "audio/C074-907ccb960daa.mp3"
+        },
+        {
+          "id": "C075",
+          "japanese": "児童にこれらの基本表現を使ってほしいです。",
+          "english": "We want the students to use these basic\nphrases.",
+          "note": "",
+          "spoken": "We want the students to use these basic phrases.",
+          "audio": "audio/C075-a09a057c94e0.mp3"
+        },
+        {
+          "id": "C076",
+          "japanese": "「はい、どうぞ」という表現を教えたいのですが。",
+          "english": "I'd like to teach the phrase, \"Here you are.\"",
+          "note": "",
+          "spoken": "I'd like to teach the phrase, \"Here you are.\".",
+          "audio": "audio/C076-9669ed66d937.mp3"
+        },
+        {
+          "id": "C077",
+          "japanese": "この単元の最後には自己紹介ができるように\nなってほしいです。",
+          "english": "At the end of this unit we want the students\nto be able to introduce themselves.",
+          "note": "",
+          "spoken": "At the end of this unit we want the students to be able to introduce themselves.",
+          "audio": "audio/C077-b21a0916d367.mp3"
+        },
+        {
+          "id": "C078",
+          "japanese": "児童は世界中の伝統的な衣装について\n学びたいと思っています。",
+          "english": "The students would like to learn about\ntraditional clothes from around the world.",
+          "note": "",
+          "spoken": "The students would like to learn about traditional clothes from around the world.",
+          "audio": "audio/C078-047c3c845857.mp3"
+        },
+        {
+          "id": "C079",
+          "japanese": "これらの単語を「使いたい/教えたい」です",
+          "english": "I want to [use/teach] these words.",
+          "note": "",
+          "spoken": "I want to use these words. I want to teach these words.",
+          "audio": "audio/C079-d5623b22c462.mp3"
+        },
+        {
+          "id": "C080",
+          "japanese": "児童はこれらの単語を知っています。",
+          "english": "The students know these words.",
+          "note": "",
+          "spoken": "The students know these words.",
+          "audio": "audio/C080-ebafb2f67db8.mp3"
+        },
+        {
+          "id": "C081",
+          "japanese": "児童はこれらの単語を知りません。\n新出単語です。",
+          "english": "The students don't know these words.\nThese are new words.",
+          "note": "",
+          "spoken": "The students don't know these words. These are new words.",
+          "audio": "audio/C081-465a7bb4d1ab.mp3"
+        },
+        {
+          "id": "C082",
+          "japanese": "どう綴るのですか。",
+          "english": "How do you spell it?",
+          "note": "",
+          "spoken": "How do you spell it?",
+          "audio": "audio/C082-5cd94d0fddcf.mp3"
+        },
+        {
+          "id": "C083",
+          "japanese": "どう発音するのですか。",
+          "english": "How do you pronounce it?",
+          "note": "",
+          "spoken": "How do you pronounce it?",
+          "audio": "audio/C083-ff4c5356504d.mp3"
+        },
+        {
+          "id": "C084",
+          "japanese": "児童は “What animals do you like?\"\n\"I like dogs.”の表現を学んでいます。",
+          "english": "The students are learning the expressions,\n\"What animals do you like?\" \"I like dogs.\"",
+          "note": "",
+          "spoken": "The students are learning the expressions, \"What animals do you like?\" \"I like dogs.\".",
+          "audio": "audio/C084-b990ef7983b3.mp3"
+        },
+        {
+          "id": "C085",
+          "japanese": "あなたの国の動物について\n話してもらえませんか。",
+          "english": "Could you talk about animals found in your\ncountry?",
+          "note": "",
+          "spoken": "Could you talk about animals found in your country?",
+          "audio": "audio/C085-3fdd50215f16.mp3"
+        },
+        {
+          "id": "C086",
+          "japanese": "動物の名前を使ったゲームを知っていますか。",
+          "english": "Do you know any games using animal names?",
+          "note": "",
+          "spoken": "Do you know any games using animal names?",
+          "audio": "audio/C086-ee335aa025bd.mp3"
+        },
+        {
+          "id": "C087",
+          "japanese": "動物の歌を知っていますか。",
+          "english": "Do you know any songs about animals?",
+          "note": "",
+          "spoken": "Do you know any songs about animals?",
+          "audio": "audio/C087-1a0ee3edaaf4.mp3"
+        },
+        {
+          "id": "C088",
+          "japanese": "何か提案はありませんか。",
+          "english": "Do you have any suggestions?",
+          "note": "",
+          "spoken": "Do you have any suggestions?",
+          "audio": "audio/C088-ae7ca950ebe6.mp3"
+        },
+        {
+          "id": "C089",
+          "japanese": "一緒にクイズをしましょう。",
+          "english": "Let's do the quiz together.",
+          "note": "",
+          "spoken": "Let's do the quiz together.",
+          "audio": "audio/C089-e0ed46f7781a.mp3"
+        },
+        {
+          "id": "C090",
+          "japanese": "児童に [会話/対話] のモデルを\nやって見せます。",
+          "english": "We will show the students a model of the\n[conversation/dialog].",
+          "note": "",
+          "spoken": "We will show the students a model of the conversation. We will show the students a model of the dialog.",
+          "audio": "audio/C090-8b8f2d2c5aa7.mp3"
+        },
+        {
+          "id": "C091",
+          "japanese": "歌った後、ゲームをしたいです",
+          "english": "After the song, I want to play a game.",
+          "note": "",
+          "spoken": "After the song, I want to play a game.",
+          "audio": "audio/C091-902e78bd560b.mp3"
+        },
+        {
+          "id": "C092",
+          "japanese": "サイモン・セズ・ゲームをした後、\n歌を歌いましょう。",
+          "english": "After playing Simon Says, let's sing a song.",
+          "note": "",
+          "spoken": "After playing Simon Says, let's sing a song.",
+          "audio": "audio/C092-4ae197485dc8.mp3"
+        },
+        {
+          "id": "C093",
+          "japanese": "私がピアノを弾いている間、\n児童と歌を歌ってくれませんか。",
+          "english": "While I am playing the piano, could you\nsing with the students?",
+          "note": "",
+          "spoken": "While I am playing the piano, could you sing with the students?",
+          "audio": "audio/C093-c1278060b520.mp3"
+        },
+        {
+          "id": "C094",
+          "japanese": "あなたがサイモン・セズ・ゲームをしている間\n私は歌の用意をします。",
+          "english": "While you are playing Simon Says,\nI will get the music ready.",
+          "note": "",
+          "spoken": "While you are playing Simon Says, I will get the music ready.",
+          "audio": "audio/C094-8673b1e23281.mp3"
+        },
+        {
+          "id": "C095",
+          "japanese": "この方法でゲームをしてみましょう。",
+          "english": "Maybe we can play the game this way.",
+          "note": "",
+          "spoken": "Maybe we can play the game this way.",
+          "audio": "audio/C095-2ad49a8b44c7.mp3"
+        }
+      ]
+    },
+    {
+      "id": "16",
+      "title": "授業評価(打ち合わせ)",
+      "sentences": [
+        {
+          "id": "C096",
+          "japanese": "今日の授業についてどう思いましたか。",
+          "english": "What did you think of today's lesson?",
+          "note": "",
+          "spoken": "What did you think of today's lesson?",
+          "audio": "audio/C096-65f99433f7f7.mp3"
+        },
+        {
+          "id": "C097",
+          "japanese": "今日の授業は「とてもよかった/\nそんなによくなかった」です。",
+          "english": "Today's lesson was [very good/\nnot so good].",
+          "note": "",
+          "spoken": "Today's lesson was very good. Today's lesson was not so good.",
+          "audio": "audio/C097-d3669c15891f.mp3"
+        },
+        {
+          "id": "C098",
+          "japanese": "もっと(児童に)ゆっくり話す必要があります。",
+          "english": "You need to speak more slowly (to the students).",
+          "note": "",
+          "spoken": "You need to speak more slowly to the students.",
+          "audio": "audio/C098-2c00aa3d1e35.mp3"
+        },
+        {
+          "id": "C099",
+          "japanese": "もう少し [ゆっくり/大きな声で]\n言っていただけませんか。",
+          "english": "Could you speak [more slowly/in a louder\nvoice]?",
+          "note": "",
+          "spoken": "Could you speak more slowly? Could you speak in a louder voice?",
+          "audio": "audio/C099-6d24c048ce61.mp3"
+        },
+        {
+          "id": "C100",
+          "japanese": "もう少し簡単な英語で言っていただけませんか",
+          "english": "Could you speak in simpler English?",
+          "note": "",
+          "spoken": "Could you speak in simpler English?",
+          "audio": "audio/C100-62e14c2e464d.mp3"
+        },
+        {
+          "id": "C101",
+          "japanese": "よいアイディアですが･･･。",
+          "english": "That's a good idea, but...",
+          "note": "",
+          "spoken": "That's a good idea, but...",
+          "audio": "audio/C101-c74d2188ce04.mp3"
+        },
+        {
+          "id": "C102",
+          "japanese": "はっきりとはわかりません。",
+          "english": "I'm not sure.",
+          "note": "",
+          "spoken": "I'm not sure.",
+          "audio": "audio/C102-756f9cffeaa0.mp3"
+        },
+        {
+          "id": "C103",
+          "japanese": "大丈夫です。",
+          "english": "No problem.",
+          "note": "",
+          "spoken": "No problem.",
+          "audio": "audio/C103-cae8c50beb0f.mp3"
+        },
+        {
+          "id": "C104",
+          "japanese": "なるほど。",
+          "english": "I see.",
+          "note": "",
+          "spoken": "I see.",
+          "audio": "audio/C104-b8059f065c36.mp3"
+        },
+        {
+          "id": "C105",
+          "japanese": "ゲームを変えた方がよいと思います。",
+          "english": "I think we should change the game.",
+          "note": "",
+          "spoken": "I think we should change the game.",
+          "audio": "audio/C105-23beddb79d62.mp3"
+        },
+        {
+          "id": "C106",
+          "japanese": "5年生にとってはよくないと思います。",
+          "english": "I don't think it's good for the fifth graders.",
+          "note": "",
+          "spoken": "I don't think it's good for the fifth graders.",
+          "audio": "audio/C106-3ac78dd7a1c0.mp3"
+        },
+        {
+          "id": "C107",
+          "japanese": "6年生にとってはその方がよいと思います。",
+          "english": "I think it's better for the sixth graders.",
+          "note": "",
+          "spoken": "I think it's better for the sixth graders.",
+          "audio": "audio/C107-749985ccf963.mp3"
+        },
+        {
+          "id": "C108",
+          "japanese": "授業をもっとよくするための提案は\nありませんか。",
+          "english": "Do you have any suggestions to make the\nclass better?",
+          "note": "",
+          "spoken": "Do you have any suggestions to make the class better?",
+          "audio": "audio/C108-055e6dcaa344.mp3"
+        }
+      ]
+    },
+    {
+      "id": "17",
+      "title": "次時以降(打ち合わせ)",
+      "sentences": [
+        {
+          "id": "C109",
+          "japanese": "これは次の時間の指導案です。",
+          "english": "This is the lesson plan for the next class.",
+          "note": "",
+          "spoken": "This is the lesson plan for the next class.",
+          "audio": "audio/C109-091ab42cba0e.mp3"
+        },
+        {
+          "id": "C110",
+          "japanese": "次の時間では新しい活動を始めます。",
+          "english": "We will start a new activity in the next class.",
+          "note": "",
+          "spoken": "We will start a new activity in the next class.",
+          "audio": "audio/C110-7847a6c04d79.mp3"
+        },
+        {
+          "id": "C111",
+          "japanese": "次の時間はいろいろな言葉での挨拶について\n学びます。",
+          "english": "In the next class, we will learn about\ngreetings in many languages.",
+          "note": "",
+          "spoken": "In the next class, we will learn about greetings in many languages.",
+          "audio": "audio/C111-bfbb5896a466.mp3"
+        }
+      ]
+    },
+    {
+      "id": "18",
+      "title": "教材作成(打ち合わせ)",
+      "sentences": [
+        {
+          "id": "C112",
+          "japanese": "コンピュータでワークシートを\n作ってくださいませんか。",
+          "english": "Could you make a worksheet on the\ncomputer?",
+          "note": "",
+          "spoken": "Could you make a worksheet on the computer?",
+          "audio": "audio/C112-fb7310b02557.mp3"
+        },
+        {
+          "id": "C113",
+          "japanese": "このワークシートをコピーしていいですか。",
+          "english": "May I make copies of this worksheet?",
+          "note": "",
+          "spoken": "May I make copies of this worksheet?",
+          "audio": "audio/C113-a664248e77f1.mp3"
+        },
+        {
+          "id": "C114",
+          "japanese": "コンピュータにデータを入力しましょう。",
+          "english": "Let's put the data into the computer.",
+          "note": "",
+          "spoken": "Let's put the data into the computer.",
+          "audio": "audio/C114-9ed294b2af49.mp3"
+        },
+        {
+          "id": "C115",
+          "japanese": "あなたのUSBメモリースティックを使う前に\n(このように) ウイルスチェックをしてください",
+          "english": "Please do a virus check (like this) before\nyou use your USB memory stick.",
+          "note": "",
+          "spoken": "Please do a virus check like this before you use your USB memory stick.",
+          "audio": "audio/C115-ff92b2253bbc.mp3"
+        },
+        {
+          "id": "C116",
+          "japanese": "練習用のビデオを作りましょう。",
+          "english": "Let's make a practice video.",
+          "note": "",
+          "spoken": "Let's make a practice video.",
+          "audio": "audio/C116-a56d5600c489.mp3"
+        },
+        {
+          "id": "C117",
+          "japanese": "絵カードを作らなければなりません。",
+          "english": "We need to make picture cards.",
+          "note": "",
+          "spoken": "We need to make picture cards.",
+          "audio": "audio/C117-113c1871633e.mp3"
+        }
+      ]
+    },
+    {
+      "id": "19",
+      "title": "授業以外(打ち合わせ)",
+      "sentences": [
+        {
+          "id": "C118",
+          "japanese": "児童と一緒に昼食を食べられますか。",
+          "english": "Could you have lunch with the students?",
+          "note": "",
+          "spoken": "Could you have lunch with the students?",
+          "audio": "audio/C118-87810956efb5.mp3"
+        },
+        {
+          "id": "C119",
+          "japanese": "この児童には特別な支援が必要です。",
+          "english": "This student has special needs.",
+          "note": "",
+          "spoken": "This student has special needs.",
+          "audio": "audio/C119-294135fbc821.mp3"
+        },
+        {
+          "id": "C120",
+          "japanese": "この児童は[自閉症です/耳に障害があります/\n目に障害があります]。",
+          "english": "This student has [autism/trouble hearing/\ntrouble seeing].",
+          "note": "",
+          "spoken": "This student has autism. This student has trouble hearing. This student has trouble seeing.",
+          "audio": "audio/C120-586706b5c75d.mp3"
+        }
+      ]
+    },
+    {
+      "id": "20",
+      "title": "教材・教具",
+      "sentences": [
+        {
+          "id": "C121",
+          "japanese": "テキスト",
+          "english": "textbook",
+          "note": "",
+          "spoken": "textbook.",
+          "audio": "audio/C121-18ab0ace246c.mp3"
+        },
+        {
+          "id": "C122",
+          "japanese": "DVDプレーヤー",
+          "english": "DVD player",
+          "note": "",
+          "spoken": "DVD player.",
+          "audio": "audio/C122-058099988669.mp3"
+        },
+        {
+          "id": "C123",
+          "japanese": "ワークシート",
+          "english": "worksheet",
+          "note": "",
+          "spoken": "worksheet.",
+          "audio": "audio/C123-cb31030fb311.mp3"
+        },
+        {
+          "id": "C124",
+          "japanese": "OHC",
+          "english": "overhead camera",
+          "note": "",
+          "spoken": "overhead camera.",
+          "audio": "audio/C124-97f9afc6b6c7.mp3"
+        },
+        {
+          "id": "C125",
+          "japanese": "絵カード",
+          "english": "picture card",
+          "note": "",
+          "spoken": "picture card.",
+          "audio": "audio/C125-71123aa762f2.mp3"
+        },
+        {
+          "id": "C126",
+          "japanese": "液晶プロジェクター",
+          "english": "projector",
+          "note": "",
+          "spoken": "projector.",
+          "audio": "audio/C126-399470bd3ba0.mp3"
+        },
+        {
+          "id": "C127",
+          "japanese": "絵本",
+          "english": "picture book",
+          "note": "",
+          "spoken": "picture book.",
+          "audio": "audio/C127-251a59d78112.mp3"
+        },
+        {
+          "id": "C128",
+          "japanese": "パソコン",
+          "english": "PC/personal computer",
+          "note": "",
+          "spoken": "PC. personal computer.",
+          "audio": "audio/C128-4076b0567be1.mp3"
+        },
+        {
+          "id": "C129",
+          "japanese": "サイコロ",
+          "english": "dice",
+          "note": "",
+          "spoken": "dice.",
+          "audio": "audio/C129-8460004b02f8.mp3"
+        },
+        {
+          "id": "C130",
+          "japanese": "タブレットパソコン",
+          "english": "tablet",
+          "note": "",
+          "spoken": "tablet.",
+          "audio": "audio/C130-25304e9c0858.mp3"
+        },
+        {
+          "id": "C131",
+          "japanese": "指人形",
+          "english": "[finger/hand] puppet",
+          "note": "",
+          "spoken": "finger puppet. hand puppet.",
+          "audio": "audio/C131-d9efea091eff.mp3"
+        },
+        {
+          "id": "C132",
+          "japanese": "USBケーブル",
+          "english": "USB cable",
+          "note": "",
+          "spoken": "USB cable.",
+          "audio": "audio/C132-47d8d8dd7c27.mp3"
+        },
+        {
+          "id": "C133",
+          "japanese": "指導案",
+          "english": "lesson plan",
+          "note": "",
+          "spoken": "lesson plan.",
+          "audio": "audio/C133-63d99a530de7.mp3"
+        },
+        {
+          "id": "C134",
+          "japanese": "USBメモリースティック",
+          "english": "USB memory stick",
+          "note": "",
+          "spoken": "USB memory stick.",
+          "audio": "audio/C134-c736d48233ed.mp3"
+        },
+        {
+          "id": "C135",
+          "japanese": "テープレコーダー",
+          "english": "cassette-tape recorder",
+          "note": "",
+          "spoken": "cassette-tape recorder.",
+          "audio": "audio/C135-3f2f1e8d3b39.mp3"
+        },
+        {
+          "id": "C136",
+          "japanese": "デジタル教科書",
+          "english": "digital textbook",
+          "note": "",
+          "spoken": "digital textbook.",
+          "audio": "audio/C136-043490c2ce7a.mp3"
+        },
+        {
+          "id": "C137",
+          "japanese": "CDプレーヤー",
+          "english": "CD player",
+          "note": "",
+          "spoken": "CD player.",
+          "audio": "audio/C137-4ec038bbd53e.mp3"
+        },
+        {
+          "id": "C138",
+          "japanese": "デジタル絵本",
+          "english": "digital picture book",
+          "note": "",
+          "spoken": "digital picture book.",
+          "audio": "audio/C138-af29a1a4f247.mp3"
+        },
+        {
+          "id": "C139",
+          "japanese": "ビデオデッキ",
+          "english": "VCR/video cassette recorder",
+          "note": "",
+          "spoken": "VCR. video cassette recorder.",
+          "audio": "audio/C139-eacd93d0a9f2.mp3"
+        },
+        {
+          "id": "C140",
+          "japanese": "電子黒板",
+          "english": "electronic whiteboard",
+          "note": "",
+          "spoken": "electronic whiteboard.",
+          "audio": "audio/C140-7941289a8b9b.mp3"
+        }
+      ]
+    },
+    {
+      "id": "21",
+      "title": "科目",
+      "sentences": [
+        {
+          "id": "C141",
+          "japanese": "国語",
+          "english": "Japanese",
+          "note": "",
+          "spoken": "Japanese.",
+          "audio": "audio/C141-0848d8833aea.mp3"
+        },
+        {
+          "id": "C142",
+          "japanese": "外国語活動",
+          "english": "foreign language activities",
+          "note": "",
+          "spoken": "foreign language activities.",
+          "audio": "audio/C142-331718a75069.mp3"
+        },
+        {
+          "id": "C143",
+          "japanese": "社会",
+          "english": "social studies",
+          "note": "",
+          "spoken": "social studies.",
+          "audio": "audio/C143-dc1e52a33da8.mp3"
+        },
+        {
+          "id": "C144",
+          "japanese": "総合的な学習の時間",
+          "english": "period for integrated study",
+          "note": "",
+          "spoken": "period for integrated study.",
+          "audio": "audio/C144-6f8b6f2e9ae2.mp3"
+        },
+        {
+          "id": "C145",
+          "japanese": "算数",
+          "english": "math/mathematics",
+          "note": "",
+          "spoken": "math. mathematics.",
+          "audio": "audio/C145-73e100e7bd0d.mp3"
+        },
+        {
+          "id": "C146",
+          "japanese": "道徳",
+          "english": "moral education",
+          "note": "",
+          "spoken": "moral education.",
+          "audio": "audio/C146-b5fba54609b7.mp3"
+        },
+        {
+          "id": "C147",
+          "japanese": "理科",
+          "english": "science",
+          "note": "",
+          "spoken": "science.",
+          "audio": "audio/C147-5180e7d98a92.mp3"
+        },
+        {
+          "id": "C148",
+          "japanese": "特別活動",
+          "english": "special activities",
+          "note": "",
+          "spoken": "special activities.",
+          "audio": "audio/C148-e30ced06108c.mp3"
+        },
+        {
+          "id": "C149",
+          "japanese": "音楽",
+          "english": "music",
+          "note": "",
+          "spoken": "music.",
+          "audio": "audio/C149-3e945d302809.mp3"
+        },
+        {
+          "id": "C150",
+          "japanese": "クラブ活動",
+          "english": "club activities",
+          "note": "",
+          "spoken": "club activities.",
+          "audio": "audio/C150-eaf77d3a14c2.mp3"
+        },
+        {
+          "id": "C151",
+          "japanese": "図画工作",
+          "english": "arts and crafts",
+          "note": "",
+          "spoken": "arts and crafts.",
+          "audio": "audio/C151-65e0ba9c0499.mp3"
+        },
+        {
+          "id": "C152",
+          "japanese": "委員会活動",
+          "english": "student committee activities",
+          "note": "",
+          "spoken": "student committee activities.",
+          "audio": "audio/C152-bbced0444d98.mp3"
+        },
+        {
+          "id": "C153",
+          "japanese": "体育",
+          "english": "P.E./physical education",
+          "note": "",
+          "spoken": "P.E. physical education.",
+          "audio": "audio/C153-e48c5e9346b4.mp3"
+        },
+        {
+          "id": "C154",
+          "japanese": "係活動",
+          "english": "class monitor duties",
+          "note": "",
+          "spoken": "class monitor duties.",
+          "audio": "audio/C154-be70030072d3.mp3"
+        },
+        {
+          "id": "C155",
+          "japanese": "家庭",
+          "english": "home economics",
+          "note": "",
+          "spoken": "home economics.",
+          "audio": "audio/C155-49573046173b.mp3"
+        },
+        {
+          "id": "C156",
+          "japanese": "学級会",
+          "english": "homeroom",
+          "note": "",
+          "spoken": "homeroom.",
+          "audio": "audio/C156-3d86bf5b8e09.mp3"
+        },
+        {
+          "id": "C157",
+          "japanese": "英語",
+          "english": "English",
+          "note": "",
+          "spoken": "English.",
+          "audio": "audio/C157-15654bd2c432.mp3"
+        },
+        {
+          "id": "C158",
+          "japanese": "児童会",
+          "english": "student council",
+          "note": "",
+          "spoken": "student council.",
+          "audio": "audio/C158-56ca59232478.mp3"
+        }
+      ]
+    },
+    {
+      "id": "22",
+      "title": "部屋・場所",
+      "sentences": [
+        {
+          "id": "C159",
+          "japanese": "教室",
+          "english": "classroom",
+          "note": "",
+          "spoken": "classroom.",
+          "audio": "audio/C159-230299d83363.mp3"
+        },
+        {
+          "id": "C160",
+          "japanese": "会議室",
+          "english": "meeting room",
+          "note": "",
+          "spoken": "meeting room.",
+          "audio": "audio/C160-f6aded414bfa.mp3"
+        },
+        {
+          "id": "C161",
+          "japanese": "理科室",
+          "english": "science room",
+          "note": "",
+          "spoken": "science room.",
+          "audio": "audio/C161-efc0569beeff.mp3"
+        },
+        {
+          "id": "C162",
+          "japanese": "倉庫",
+          "english": "storage room",
+          "note": "",
+          "spoken": "storage room.",
+          "audio": "audio/C162-e3d06ad0641b.mp3"
+        },
+        {
+          "id": "C163",
+          "japanese": "音楽室",
+          "english": "music room",
+          "note": "",
+          "spoken": "music room.",
+          "audio": "audio/C163-2d7b8194c7cd.mp3"
+        },
+        {
+          "id": "C164",
+          "japanese": "トイレ",
+          "english": "restroom/washroom",
+          "note": "",
+          "spoken": "restroom. washroom.",
+          "audio": "audio/C164-5836345b1b37.mp3"
+        },
+        {
+          "id": "C165",
+          "japanese": "コンピュータ室",
+          "english": "computer room",
+          "note": "",
+          "spoken": "computer room.",
+          "audio": "audio/C165-0f2400c3bcc6.mp3"
+        },
+        {
+          "id": "C166",
+          "japanese": "男子トイレ",
+          "english": "boys' room",
+          "note": "",
+          "spoken": "boys' room.",
+          "audio": "audio/C166-c006182f705e.mp3"
+        },
+        {
+          "id": "C167",
+          "japanese": "家庭科室",
+          "english": "cooking room",
+          "note": "",
+          "spoken": "cooking room.",
+          "audio": "audio/C167-6d190b3f35dd.mp3"
+        },
+        {
+          "id": "C168",
+          "japanese": "女子トイレ",
+          "english": "girls' room",
+          "note": "",
+          "spoken": "girls' room.",
+          "audio": "audio/C168-274dfe1916c4.mp3"
+        },
+        {
+          "id": "C169",
+          "japanese": "図書室",
+          "english": "library",
+          "note": "",
+          "spoken": "library.",
+          "audio": "audio/C169-411938c71aea.mp3"
+        },
+        {
+          "id": "C170",
+          "japanese": "手洗い場",
+          "english": "hand washing [area/sink]",
+          "note": "",
+          "spoken": "hand washing area. hand washing sink.",
+          "audio": "audio/C170-ae41cb19a702.mp3"
+        },
+        {
+          "id": "C171",
+          "japanese": "体育館",
+          "english": "gym",
+          "note": "",
+          "spoken": "gym.",
+          "audio": "audio/C171-96ff3648e15a.mp3"
+        },
+        {
+          "id": "C172",
+          "japanese": "廊下",
+          "english": "hallway",
+          "note": "",
+          "spoken": "hallway.",
+          "audio": "audio/C172-d674741760c1.mp3"
+        },
+        {
+          "id": "C173",
+          "japanese": "運動場",
+          "english": "playground",
+          "note": "",
+          "spoken": "playground.",
+          "audio": "audio/C173-65fd87ffbfe5.mp3"
+        },
+        {
+          "id": "C174",
+          "japanese": "階段",
+          "english": "stairs",
+          "note": "",
+          "spoken": "stairs.",
+          "audio": "audio/C174-80d708197912.mp3"
+        },
+        {
+          "id": "C175",
+          "japanese": "プール",
+          "english": "swimming pool",
+          "note": "",
+          "spoken": "swimming pool.",
+          "audio": "audio/C175-a113db61d056.mp3"
+        },
+        {
+          "id": "C176",
+          "japanese": "屋上",
+          "english": "rooftop",
+          "note": "",
+          "spoken": "rooftop.",
+          "audio": "audio/C176-728420c2b1b8.mp3"
+        },
+        {
+          "id": "C177",
+          "japanese": "中庭",
+          "english": "courtyard",
+          "note": "",
+          "spoken": "courtyard.",
+          "audio": "audio/C177-abf06c07da0b.mp3"
+        },
+        {
+          "id": "C178",
+          "japanese": "1階",
+          "english": "first floor",
+          "note": "",
+          "spoken": "first floor.",
+          "audio": "audio/C178-c51596ead8ed.mp3"
+        },
+        {
+          "id": "C179",
+          "japanese": "保健室",
+          "english": "nurse's office",
+          "note": "",
+          "spoken": "nurse's office.",
+          "audio": "audio/C179-bf524698487a.mp3"
+        },
+        {
+          "id": "C180",
+          "japanese": "2階",
+          "english": "second floor",
+          "note": "",
+          "spoken": "second floor.",
+          "audio": "audio/C180-b60980fc3a44.mp3"
+        },
+        {
+          "id": "C181",
+          "japanese": "放送室",
+          "english": "broadcasting room",
+          "note": "",
+          "spoken": "broadcasting room.",
+          "audio": "audio/C181-5cca0e023767.mp3"
+        },
+        {
+          "id": "C182",
+          "japanese": "玄関",
+          "english": "entrance",
+          "note": "",
+          "spoken": "entrance.",
+          "audio": "audio/C182-1568019c84f5.mp3"
+        },
+        {
+          "id": "C183",
+          "japanese": "職員室",
+          "english": "teachers' office",
+          "note": "",
+          "spoken": "teachers' office.",
+          "audio": "audio/C183-dfdb7f813bf0.mp3"
+        },
+        {
+          "id": "C184",
+          "japanese": "駐車場",
+          "english": "parking lot",
+          "note": "",
+          "spoken": "parking lot.",
+          "audio": "audio/C184-8b6802a2092c.mp3"
+        },
+        {
+          "id": "C185",
+          "japanese": "校長室",
+          "english": "principal's office",
+          "note": "",
+          "spoken": "principal's office.",
+          "audio": "audio/C185-15f44ddcfa8b.mp3"
+        },
+        {
+          "id": "C186",
+          "japanese": "掲示板",
+          "english": "notice board/bulletin board",
+          "note": "",
+          "spoken": "notice board. bulletin board.",
+          "audio": "audio/C186-1a7975d2891e.mp3"
+        }
+      ]
+    },
+    {
+      "id": "23",
+      "title": "職員",
+      "sentences": [
+        {
+          "id": "C187",
+          "japanese": "校長",
+          "english": "principal",
+          "note": "",
+          "spoken": "principal.",
+          "audio": "audio/C187-d67a8b2d310c.mp3"
+        },
+        {
+          "id": "C188",
+          "japanese": "英語指導助手",
+          "english": "ALT/Assistant Language\nTeacher",
+          "note": "",
+          "spoken": "ALT. Assistant Language Teacher.",
+          "audio": "audio/C188-67d64948723a.mp3"
+        },
+        {
+          "id": "C189",
+          "japanese": "教頭/副校長",
+          "english": "vice principal",
+          "note": "",
+          "spoken": "vice principal.",
+          "audio": "audio/C189-3a4a09f4a8a1.mp3"
+        },
+        {
+          "id": "C190",
+          "japanese": "学校事務員",
+          "english": "school secretary",
+          "note": "",
+          "spoken": "school secretary.",
+          "audio": "audio/C190-7af9676f3940.mp3"
+        },
+        {
+          "id": "C191",
+          "japanese": "教師",
+          "english": "teacher",
+          "note": "",
+          "spoken": "teacher.",
+          "audio": "audio/C191-d2b8cd67885e.mp3"
+        },
+        {
+          "id": "C192",
+          "japanese": "教育委員会",
+          "english": "board of education",
+          "note": "",
+          "spoken": "board of education.",
+          "audio": "audio/C192-56c76eeefc9a.mp3"
+        },
+        {
+          "id": "C193",
+          "japanese": "養護教諭",
+          "english": "school nurse",
+          "note": "",
+          "spoken": "school nurse.",
+          "audio": "audio/C193-9a3df25def75.mp3"
+        },
+        {
+          "id": "C194",
+          "japanese": "指導主事",
+          "english": "supervisor of school education",
+          "note": "",
+          "spoken": "supervisor of school education.",
+          "audio": "audio/C194-58203034c7e6.mp3"
+        }
+      ]
+    },
+    {
+      "id": "24",
+      "title": "学校行事",
+      "sentences": [
+        {
+          "id": "C195",
+          "japanese": "(教師の)朝会",
+          "english": "morning meeting for\nteachers",
+          "note": "",
+          "spoken": "morning meeting for teachers.",
+          "audio": "audio/C195-04cb8fcb7cb0.mp3"
+        },
+        {
+          "id": "C196",
+          "japanese": "文化祭",
+          "english": "Cultural Festival",
+          "note": "",
+          "spoken": "Cultural Festival.",
+          "audio": "audio/C196-58b6e37a38e5.mp3"
+        },
+        {
+          "id": "C197",
+          "japanese": "(児童の)朝会",
+          "english": "morning assembly",
+          "note": "",
+          "spoken": "morning assembly.",
+          "audio": "audio/C197-679e0e7ae288.mp3"
+        },
+        {
+          "id": "C198",
+          "japanese": "創立記念日",
+          "english": "School Foundation Day",
+          "note": "",
+          "spoken": "School Foundation Day.",
+          "audio": "audio/C198-620bc36b68b4.mp3"
+        },
+        {
+          "id": "C199",
+          "japanese": "職員会議",
+          "english": "staff meeting",
+          "note": "",
+          "spoken": "staff meeting.",
+          "audio": "audio/C199-eedd7957e869.mp3"
+        },
+        {
+          "id": "C200",
+          "japanese": "遠足",
+          "english": "field trip",
+          "note": "",
+          "spoken": "field trip.",
+          "audio": "audio/C200-6c82f658558a.mp3"
+        },
+        {
+          "id": "C201",
+          "japanese": "休み時間",
+          "english": "recess",
+          "note": "",
+          "spoken": "recess.",
+          "audio": "audio/C201-7fcf3fa370e8.mp3"
+        },
+        {
+          "id": "C202",
+          "japanese": "修学旅行",
+          "english": "school trip",
+          "note": "",
+          "spoken": "school trip.",
+          "audio": "audio/C202-dbe38ce8ea77.mp3"
+        },
+        {
+          "id": "C203",
+          "japanese": "始業式",
+          "english": "Opening Ceremony",
+          "note": "",
+          "spoken": "Opening Ceremony.",
+          "audio": "audio/C203-2f794c83136f.mp3"
+        },
+        {
+          "id": "C204",
+          "japanese": "授業参観",
+          "english": "open [school/house]",
+          "note": "",
+          "spoken": "open school. open house.",
+          "audio": "audio/C204-1d7bb8e7fbee.mp3"
+        },
+        {
+          "id": "C205",
+          "japanese": "終業式",
+          "english": "Closing Ceremony",
+          "note": "",
+          "spoken": "Closing Ceremony.",
+          "audio": "audio/C205-be36ea0b3750.mp3"
+        },
+        {
+          "id": "C206",
+          "japanese": "参観日",
+          "english": "Parent Visitation Day/\nOpen Day",
+          "note": "",
+          "spoken": "Parent Visitation Day. Open Day.",
+          "audio": "audio/C206-cc5377e374a8.mp3"
+        },
+        {
+          "id": "C207",
+          "japanese": "入学式",
+          "english": "Entrance Ceremony",
+          "note": "",
+          "spoken": "Entrance Ceremony.",
+          "audio": "audio/C207-282649a2dd77.mp3"
+        },
+        {
+          "id": "C208",
+          "japanese": "研究授業",
+          "english": "[observation/demonstration]\nlesson",
+          "note": "",
+          "spoken": "observation lesson. demonstration lesson.",
+          "audio": "audio/C208-7f052d58f68b.mp3"
+        },
+        {
+          "id": "C209",
+          "japanese": "卒業式",
+          "english": "Graduation Ceremony",
+          "note": "",
+          "spoken": "Graduation Ceremony.",
+          "audio": "audio/C209-3905102ce1cc.mp3"
+        },
+        {
+          "id": "C210",
+          "japanese": "給食",
+          "english": "school lunch",
+          "note": "",
+          "spoken": "school lunch.",
+          "audio": "audio/C210-17cebd49c8f2.mp3"
+        },
+        {
+          "id": "C211",
+          "japanese": "1学期",
+          "english": "first term",
+          "note": "",
+          "spoken": "first term.",
+          "audio": "audio/C211-191f671a2375.mp3"
+        },
+        {
+          "id": "C212",
+          "japanese": "清掃",
+          "english": "cleaning",
+          "note": "",
+          "spoken": "cleaning.",
+          "audio": "audio/C212-f86037bf785c.mp3"
+        },
+        {
+          "id": "C213",
+          "japanese": "2学期",
+          "english": "second term",
+          "note": "",
+          "spoken": "second term.",
+          "audio": "audio/C213-cf7e8adf8120.mp3"
+        },
+        {
+          "id": "C214",
+          "japanese": "家庭訪問",
+          "english": "home visit",
+          "note": "",
+          "spoken": "home visit.",
+          "audio": "audio/C214-06363d5c18e3.mp3"
+        },
+        {
+          "id": "C215",
+          "japanese": "3学期",
+          "english": "third term",
+          "note": "",
+          "spoken": "third term.",
+          "audio": "audio/C215-25a037045b31.mp3"
+        },
+        {
+          "id": "C216",
+          "japanese": "個人懇談",
+          "english": "parent-teacher meeting",
+          "note": "",
+          "spoken": "parent-teacher meeting.",
+          "audio": "audio/C216-4dce73a52bf9.mp3"
+        },
+        {
+          "id": "C217",
+          "japanese": "運動会",
+          "english": "Sports [Day/Festival]",
+          "note": "",
+          "spoken": "Sports Day. Sports Festival.",
+          "audio": "audio/C217-ef53643a3b8a.mp3"
+        }
+      ]
+    }
+  ]
+}

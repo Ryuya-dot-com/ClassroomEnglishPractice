@@ -1,502 +1,65 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ja">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>クラスルームイングリッシュ練習アプリ</title>
-    <style>
-        :root {
-            --primary-color: #007bff;
-            --secondary-color: #28a745;
-            --bg-color: #f4f4f4;
-            --card-bg: #fff;
-            --text-color: #333;
-            --card-shadow: 0 2px 10px rgba(0,0,0,0.1);
-            --header-bg: #fff;
-            --button-hover: #0056b3;
-            --success-hover: #218838;
-            --disabled-color: #cccccc;
-            --favorite-color: #ffc107;
-        }
-        
-        body.dark-mode {
-            --primary-color: #4da3ff;
-            --secondary-color: #5cb85c;
-            --bg-color: #222;
-            --card-bg: #333;
-            --text-color: #eee;
-            --card-shadow: 0 2px 10px rgba(0,0,0,0.3);
-            --header-bg: #333;
-            --button-hover: #6cb0ff;
-            --success-hover: #77cc77;
-            --disabled-color: #555;
-            --favorite-color: #ffd34e;
-        }
-        
-        body {
-            font-family: sans-serif;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            padding: 20px;
-            background-color: var(--bg-color);
-            color: var(--text-color);
-            transition: all 0.3s ease;
-            min-height: 100vh;
-            margin: 0;
-        }
-        
-        .container {
-            background-color: var(--card-bg);
-            padding: 30px;
-            border-radius: 12px;
-            box-shadow: var(--card-shadow);
-            text-align: center;
-            max-width: 600px;
-            width: 90%;
-            transition: all 0.3s ease;
-        }
-        
-        header {
-            margin-bottom: 30px;
-            background-color: var(--header-bg);
-            border-radius: 8px;
-            padding: 15px;
-            box-shadow: var(--card-shadow);
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-        }
-        
-        h1 {
-            font-size: 1.8em;
-            margin-bottom: 15px;
-            margin-top: 0;
-        }
-        
-        .controls-top {
-            display: flex;
-            flex-wrap: wrap;
-            justify-content: space-between;
-            gap: 10px;
-            margin-bottom: 20px;
-            width: 100%;
-        }
-        
-        .category-selector {
-            flex: 1;
-            min-width: 200px;
-        }
-        
-        .category-selector label {
-            display: block;
-            margin-bottom: 5px;
-            font-weight: bold;
-            text-align: left;
-        }
-        
-        .category-selector select {
-            width: 100%;
-            padding: 8px;
-            font-size: 1em;
-            border-radius: 4px;
-            border: 1px solid #ccc;
-            background-color: var(--card-bg);
-            color: var(--text-color);
-        }
-        
-        .search-bar {
-            flex: 1;
-            min-width: 200px;
-        }
-        
-        .search-bar label {
-            display: block;
-            margin-bottom: 5px;
-            font-weight: bold;
-            text-align: left;
-        }
-        
-        .search-bar input {
-            width: 100%;
-            padding: 8px;
-            font-size: 1em;
-            border-radius: 4px;
-            border: 1px solid #ccc;
-            background-color: var(--card-bg);
-            color: var(--text-color);
-        }
-        
-        .controls-secondary {
-            display: flex;
-            flex-wrap: wrap;
-            justify-content: space-between;
-            gap: 10px;
-            margin-bottom: 20px;
-            width: 100%;
-        }
-        
-        .sort-controls {
-            flex: 1;
-            min-width: 150px;
-        }
-        
-        .sort-controls label {
-            display: block;
-            margin-bottom: 5px;
-            font-weight: bold;
-            text-align: left;
-        }
-        
-        .sort-controls select {
-            width: 100%;
-            padding: 8px;
-            font-size: 1em;
-            border-radius: 4px;
-            border: 1px solid #ccc;
-            background-color: var(--card-bg);
-            color: var(--text-color);
-        }
-        
-        .utility-buttons {
-            display: flex;
-            gap: 10px;
-            align-items: flex-end;
-        }
-        
-        .utility-buttons button {
-            padding: 8px 12px;
-            font-size: 0.9em;
-            cursor: pointer;
-            border: none;
-            border-radius: 5px;
-            background-color: var(--card-bg);
-            color: var(--text-color);
-            border: 1px solid var(--text-color);
-            transition: all 0.3s;
-        }
-        
-        .utility-buttons button:hover {
-            background-color: var(--text-color);
-            color: var(--card-bg);
-        }
-        
-        .stats {
-            text-align: left;
-            margin-bottom: 15px;
-            font-size: 0.9em;
-            display: flex;
-            flex-wrap: wrap;
-            justify-content: space-between;
-        }
-        
-        #total-count {
-            font-weight: bold;
-        }
-        
-        #learning-level {
-            font-weight: bold;
-        }
-        
-        .level-0 { color: #777; }
-        .level-1 { color: #f44336; }
-        .level-2 { color: #ff9800; }
-        .level-3 { color: #2196f3; }
-        .level-4 { color: #4caf50; }
-        
-        .card-container {
-            perspective: 1000px;
-            margin-bottom: 20px;
-            height: 200px;
-        }
-        
-        #phrase-card {
-            width: 100%;
-            height: 100%;
-            position: relative;
-            transition: transform 0.6s;
-            transform-style: preserve-3d;
-            box-shadow: var(--card-shadow);
-            border-radius: 10px;
-            cursor: pointer;
-        }
-        
-        #phrase-card.flipped {
-            transform: rotateY(180deg);
-        }
-        
-        .card-face {
-            position: absolute;
-            width: 100%;
-            height: 100%;
-            backface-visibility: hidden;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            border-radius: 10px;
-            padding: 20px;
-            box-sizing: border-box;
-        }
-        
-        .card-front {
-            background-color: var(--card-bg);
-            color: var(--text-color);
-            z-index: 2;
-        }
-        
-        .card-back {
-            background-color: var(--primary-color);
-            color: white;
-            transform: rotateY(180deg);
-            z-index: 1;
-        }
-        
-        #category-display {
-            font-size: 0.9em;
-            color: #555;
-            margin-bottom: 5px;
-            font-weight: bold;
-            text-align: left;
-        }
-        
-        #japanese-phrase {
-            font-size: 1.5em;
-            line-height: 1.4;
-        }
-        
-        #english-phrase {
-            font-size: 1.3em;
-            line-height: 1.4;
-            font-weight: bold;
-        }
-        
-        .controls {
-            margin-top: 20px;
-        }
-        
-        .controls button {
-            padding: 10px 20px;
-            font-size: 1em;
-            margin: 5px;
-            cursor: pointer;
-            border: none;
-            border-radius: 5px;
-            background-color: var(--primary-color);
-            color: white;
-            transition: background-color 0.3s;
-        }
-        
-        .controls button:hover {
-            background-color: var(--button-hover);
-        }
-        
-        .controls button:disabled {
-            background-color: var(--disabled-color);
-            cursor: not-allowed;
-        }
-        
-        #show-button {
-            background-color: var(--secondary-color);
-        }
-        
-        #show-button:hover {
-            background-color: var(--success-hover);
-        }
-        
-        .navigation {
-            margin-top: 10px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-        }
-        
-        .status {
-            margin: 0 15px;
-            font-size: 0.9em;
-            color: var(--text-color);
-        }
-        
-        .action-buttons {
-            display: flex;
-            flex-wrap: wrap;
-            justify-content: center;
-            gap: 10px;
-            margin-top: 20px;
-        }
-        
-        .action-buttons button {
-            padding: 8px 12px;
-            font-size: 0.9em;
-            margin: 0;
-        }
-        
-        #favorite-button {
-            background-color: #6c757d;
-        }
-        
-        #favorite-button.favorite-active {
-            background-color: var(--favorite-color);
-            color: black;
-        }
-        
-        #speak-button {
-            background-color: #17a2b8;
-        }
-        
-        .hidden {
-            display: none;
-        }
-        
-        footer {
-            margin-top: 20px;
-            font-size: 0.8em;
-            color: #777;
-        }
-        
-        .key-shortcuts {
-            margin-top: 20px;
-            font-size: 0.85em;
-            text-align: left;
-            border-top: 1px solid #ddd;
-            padding-top: 15px;
-        }
-        
-        .key-shortcuts h3 {
-            margin-bottom: 10px;
-        }
-        
-        .key-shortcuts ul {
-            list-style-type: none;
-            padding-left: 0;
-            columns: 2;
-        }
-        
-        .key-shortcuts li {
-            margin-bottom: 5px;
-        }
-        
-        .key-shortcuts kbd {
-            background-color: #eee;
-            border-radius: 3px;
-            border: 1px solid #b4b4b4;
-            box-shadow: 0 1px 1px rgba(0,0,0,.2);
-            color: #333;
-            display: inline-block;
-            font-size: 0.85em;
-            font-weight: 700;
-            line-height: 1;
-            padding: 2px 5px;
-            margin: 0 2px;
-        }
-        
-        /* レスポンシブ調整 */
-        @media (max-width: 600px) {
-            .container {
-                padding: 20px 15px;
-            }
-            
-            #japanese-phrase {
-                font-size: 1.3em;
-            }
-            
-            #english-phrase {
-                font-size: 1.1em;
-            }
-            
-            .controls button {
-                padding: 8px 15px;
-                font-size: 0.9em;
-            }
-            
-            .key-shortcuts ul {
-                columns: 1;
-            }
-        }
-    </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#244dd8">
+  <meta name="description" content="授業やALTとの打ち合わせで使う英語を、音声と一緒に練習。学習モードと3秒チャレンジで、授業のひと言を身につけましょう。">
+  <title>Classroom English — 授業のひと言を、英語に。</title>
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css?v=3">
+  <script src="app.js?v=3" defer></script>
 </head>
 <body>
-    <div class="container">
-        <header>
-            <h1>クラスルームイングリッシュ練習</h1>
-            
-            <div class="controls-top">
-                <div class="category-selector">
-                    <label for="category-select">カテゴリ選択:</label>
-                    <select id="category-select"></select>
-                </div>
-                
-                <div class="search-bar">
-                    <label for="search-input">検索:</label>
-                    <input type="text" id="search-input" placeholder="フレーズを検索...">
-                </div>
-            </div>
-            
-            <div class="controls-secondary">
-                <div class="sort-controls">
-                    <label for="sort-select">並び順:</label>
-                    <select id="sort-select">
-                        <option value="random">ランダム</option>
-                        <option value="alpha">アルファベット順</option>
-                        <option value="learning-level">学習レベル順</option>
-                    </select>
-                </div>
-                
-                <div class="utility-buttons">
-                    <button id="reset-button">学習履歴をリセット</button>
-                    <button id="dark-mode-toggle">🌙 ダークモード</button>
-                </div>
-            </div>
-        </header>
-        
-        <div class="stats">
-            <div id="total-count">0件のフレーズ</div>
-            <div id="learning-level">学習レベル: ☆☆☆☆ (0回復習)</div>
+  <header class="header">
+    <a class="brand" href="./" aria-label="Classroom English ホーム"><span class="brand-mark" aria-hidden="true">c<span>e</span></span>Classroom English</a>
+    <button id="theme" class="text-button" type="button" aria-pressed="false">ダークモード</button>
+  </header>
+  <main>
+    <section id="setup" aria-labelledby="setup-title">
+      <div class="intro"><p class="eyebrow">CLASSROOM ENGLISH PRACTICE</p><h1 id="setup-title">授業のひと言を、英語に。</h1><p>初めての表現は「学習」で、英文と音声を確認。<br>慣れてきたら「3秒チャレンジ」で声に出してみましょう。</p></div>
+      <form id="settings">
+        <fieldset class="mode-picker"><legend>練習モード</legend><div class="segmented"><label><input type="radio" name="mode" value="study" checked><span><strong>学習</strong><small>英文と音声で確認・時間制限なし</small></span></label><label><input type="radio" name="mode" value="challenge"><span><strong>3秒チャレンジ</strong><small>日本語を見て、3秒で答える</small></span></label></div></fieldset>
+        <div class="section-heading"><h2>練習する表現を選ぶ</h2><span id="total" class="muted"></span></div>
+        <div class="filter-grid">
+          <label>カテゴリ<select id="category" disabled><option value="all">すべてのカテゴリ</option></select></label>
+          <label>フレーズを検索<input id="search" type="search" placeholder="日本語・英語で検索" disabled></label>
         </div>
-        
-        <div id="category-display">カテゴリ</div>
-        
-        <div class="card-container">
-            <div id="phrase-card">
-                <div class="card-face card-front">
-                    <div id="japanese-phrase">日本語フレーズ</div>
-                </div>
-                <div class="card-face card-back">
-                    <div id="english-phrase">???</div>
-                </div>
-            </div>
+        <p id="loading" class="muted" role="status">教材を読み込んでいます…</p>
+        <div class="settings-row">
+          <label class="sort-setting">出題順<select id="sort"><option value="random">ランダム</option><option value="ordered">掲載順</option><option value="alpha">アルファベット順</option><option value="learning-level">復習回数が少ない順</option></select></label>
+          <label class="auto-setting"><span><strong>自動で次へ</strong><small>音声の終了から2秒後に進みます</small></span><input id="auto" type="checkbox" role="switch"><span class="switch" aria-hidden="true"></span></label>
         </div>
+        <div class="start-row"><p id="selection" class="muted">場面を選んで始めましょう</p><button id="start" class="primary" type="submit" disabled>練習を始める <span aria-hidden="true">→</span></button></div>
+      </form>
+      <p class="footnote">音声が流れます。端末の音量を確認してから始めてください。</p>
+      <div class="saved-info"><p>お気に入り・復習回数は、このブラウザに保存されます。</p><button id="reset-history" class="text-button" type="button">復習履歴をリセット</button></div>
+    </section>
 
-        <div class="controls">
-            <button id="show-button">英語を表示</button>
-            
-            <div class="navigation">
-                <button id="prev-button">前へ</button>
-                <span class="status" id="phrase-status">1 / 10</span>
-                <button id="next-button">次へ</button>
-            </div>
-            
-            <div class="action-buttons">
-                <button id="favorite-button" class="hidden">☆ お気に入りに追加</button>
-                <button id="speak-button">🔊 発音を聞く</button>
-            </div>
-        </div>
-        
-        <div class="key-shortcuts">
-            <h3>キーボードショートカット</h3>
-            <ul>
-                <li><kbd>Space</kbd> - 日本語/英語を切り替える</li>
-                <li><kbd>→</kbd> - 次のフレーズ</li>
-                <li><kbd>←</kbd> - 前のフレーズ</li>
-                <li><kbd>F</kbd> - お気に入り切替</li>
-                <li><kbd>S</kbd> - 発音を聞く</li>
-            </ul>
-        </div>
-        
-        <footer>
-            <p><small>データ出典: クラスルームイングリッシュ.pdf</small></p>
-        </footer>
-    </div>
+    <section id="practice" hidden aria-labelledby="practice-title">
+      <div class="practice-heading"><button id="back" class="text-button" type="button">← 選び直す</button><span id="position" class="counter"></span></div>
+      <div class="section-heading"><h1 id="practice-title" class="practice-title" tabindex="-1"></h1><span id="order-label" class="tag"></span></div>
+      <progress id="session-progress" class="session-progress" value="0" max="1" aria-label="セッションの進み具合"></progress>
+      <div class="phrase-meta"><span id="phrase-category"></span><span id="review-count"></span></div>
+      <div id="study-card" class="study-card">
+        <div class="card-top"><span id="phase-label" class="eyebrow" role="status">準備中</span><span id="timer-number" class="timer-number"><strong id="seconds">3.0</strong><span>秒</span></span></div>
+        <div class="timer-track" id="timer" role="progressbar" aria-label="答えるまでの残り時間" aria-valuemin="0" aria-valuemax="3" aria-valuenow="3"><div id="timer-fill"></div></div>
+        <div class="question-area"><p id="japanese" class="japanese"></p><p id="prompt" class="muted">英語を声に出してみましょう</p></div>
+        <div id="answer" class="answer" hidden><p id="answer-label" class="eyebrow">ANSWER</p><p id="english" class="english" lang="en"></p><p id="note" class="note" hidden></p></div>
+        <div id="paused" class="pause-notice" hidden><strong>一時停止中</strong><p>「再開する」で練習に戻れます。</p></div>
+        <div id="audio-error" class="error" role="alert" hidden><p id="audio-error-text"></p><button id="retry" class="secondary" type="button">もう一度読み込む</button></div>
+      </div>
+      <div class="practice-actions"><button id="pause" class="secondary" type="button" disabled>一時停止</button><div class="answer-actions"><button id="replay" class="secondary" type="button" disabled>もう一度聞く</button><button id="next" class="primary" type="button" disabled>次へ <span aria-hidden="true">→</span></button></div></div>
+      <div class="extra-actions"><button id="previous" class="text-button" type="button" disabled>← 前の文</button><button id="toggle-answer" class="text-button" type="button" disabled>英文を隠す</button><button id="favorite" class="text-button" type="button" aria-pressed="false" disabled>☆ お気に入りに追加</button></div>
+      <p id="playback-status" class="footnote" role="status"></p>
+      <details class="shortcuts"><summary>キーボード操作</summary><p><kbd>←</kbd> 前の文　<kbd>→</kbd> 次の文　<kbd>S</kbd> もう一度聞く　<kbd>F</kbd> お気に入り　<kbd>P</kbd> 一時停止・再開</p><p><kbd>Space</kbd> 学習：英文の表示・非表示／チャレンジ：一時停止・再開</p></details>
+    </section>
 
-    <script src="app.js"></script>
+    <section id="complete" class="complete" hidden aria-labelledby="complete-title"><span class="complete-mark" aria-hidden="true">✓</span><p class="eyebrow">SESSION COMPLETE</p><h1 id="complete-title" tabindex="-1">ひと区切り、おつかれさま。</h1><p id="complete-detail"></p><div class="complete-actions"><button id="again" class="primary" type="button">もう一度練習する</button><button id="choose" class="secondary" type="button">別の場面を選ぶ</button></div></section>
+    <p id="fatal" class="error" role="alert" hidden></p>
+    <p id="storage-notice" class="error" role="status" hidden></p>
+    <noscript><p class="error">このアプリを使うには、ブラウザのJavaScriptを有効にしてください。</p></noscript>
+  </main>
+  <footer><span>Classroom English</span><span>教材出典：クラスルームイングリッシュ.pdf</span></footer>
 </body>
 </html>
