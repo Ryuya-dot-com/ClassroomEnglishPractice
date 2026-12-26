@@ -5,10 +5,35 @@ import tempfile
 import unittest
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
-from build import catalog, spoken_text, missing_audio
+from build import ROOT, catalog, spoken_text, missing_audio
+from dialogues import attach_dialogues
 
 
 class CatalogTests(unittest.TestCase):
+    def test_teacher_dialogues(self):
+        data = catalog()
+        sections = data["sections"]
+        original = {c["id"]: c.copy() for s in sections for c in s["sentences"]}
+        jobs = attach_dialogues(data, ROOT)
+        self.assertEqual(len(sections), 27)
+        self.assertEqual(len(original), 241)
+        self.assertEqual(sum(len(s["scene"]["turns"]) for s in sections), 110)
+        self.assertEqual(len({path for path, _, _ in jobs}), len(jobs))
+        for s in sections:
+            scene = s["scene"]
+            self.assertTrue(3 <= len(scene["turns"]) <= 7)
+            self.assertNotEqual(scene["audio"], scene["audioUK"])
+            self.assertTrue({t["id"] for t in scene["turns"]} & {c["id"] for c in s["sentences"]})
+            for c in s["sentences"]:
+                self.assertTrue(original[c["id"]].items() <= c.items())
+                self.assertNotEqual(c["reply"], c["alternative"])
+                self.assertNotRegex(c["reply"], r"[\[\]/]")
+                if "20" <= s["id"] <= "24":
+                    self.assertNotEqual(c["reply"], c["english"])
+                    self.assertRegex(c["reply"], r"[.!?]$")
+                for field in ("promptAudio", "replyAudio", "altAudio"):
+                    self.assertNotEqual(c[field], c[field + "UK"])
+
     def test_published_catalog(self):
         data = catalog()
         cards = {c["id"]: c for s in data["sections"] for c in s["sentences"]}

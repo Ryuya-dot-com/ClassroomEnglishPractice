@@ -1,0 +1,461 @@
+{
+  "01": {
+    "title": "朝のあいさつから授業を始める",
+    "turns": [
+      { "id": "C001" },
+      {
+        "id": "C005",
+        "prompt": "I'm glad to be back!",
+        "translation": "また来られてうれしいです。"
+      },
+      {
+        "id": "C006",
+        "prompt": "I'm fine, thanks. We've got our books and pencils.",
+        "translation": "元気です。教科書と鉛筆も出しました。"
+      },
+      { "id": "C007" }
+    ],
+    "closing": "Okay, let's get started!",
+    "translation": "はい、始めましょう。"
+  },
+  "02": {
+    "title": "ペアでゲームを始める",
+    "turns": [
+      { "id": "C010" },
+      { "id": "C012" },
+      { "id": "C014" },
+      {
+        "id": "C025",
+        "prompt": "I've got a partner. Which way should I face?",
+        "translation": "ペアができました。どちらを向けばいいですか。"
+      }
+    ],
+    "closing": "We're facing each other now.",
+    "translation": "向かい合いました。"
+  },
+  "03": {
+    "title": "順番に絵を見せる",
+    "turns": [
+      { "id": "C015" },
+      { "id": "C017" },
+      {
+        "id": "C016",
+        "prompt": "No questions. Whose turn is it to show a picture?",
+        "translation": "質問はありません。誰が絵を見せる番ですか。"
+      },
+      {
+        "id": "C013",
+        "prompt": "Where should I stand to show my picture?",
+        "translation": "絵を見せるときはどこに立てばいいですか。"
+      }
+    ],
+    "closing": "Here's my picture!",
+    "translation": "これが私の絵です。"
+  },
+  "04": {
+    "title": "録音を聞いて点を結ぶ",
+    "turns": [
+      { "id": "C018" },
+      { "id": "C019" },
+      {
+        "id": "C028",
+        "prompt": "I've joined all the dots. What do I do with my pencil?",
+        "translation": "点を全部結びました。鉛筆はどうしますか。"
+      }
+    ],
+    "closing": "I've put my pencil down.",
+    "translation": "鉛筆を置きました。"
+  },
+  "05": {
+    "title": "教科書の絵を指して答える",
+    "turns": [
+      { "id": "C021" },
+      { "id": "C022" },
+      { "id": "C026" },
+      {
+        "id": "C023",
+        "prompt": "My hand is up. I think it's blue.",
+        "translation": "手を挙げました。青だと思います。"
+      },
+      {
+        "id": "C024",
+        "prompt": "Blue. Can everyone hear me at the back?",
+        "translation": "青です。後ろの人も聞こえますか。"
+      }
+    ],
+    "closing": "Blue! Can you hear me now?",
+    "translation": "青です！ 今度は聞こえますか。"
+  },
+  "06": {
+    "title": "片付けて授業を終える",
+    "turns": [
+      { "id": "C029" },
+      { "id": "C030" },
+      { "id": "C032" }
+    ],
+    "closing": "See you!",
+    "translation": "またね。"
+  },
+  "07": {
+    "title": "一人ひとりとクラスをほめる",
+    "turns": [
+      { "id": "C033" },
+      {
+        "id": "C034",
+        "prompt": "That was the last question. I did it all by myself!",
+        "translation": "これで最後の問題でした。全部自分でできました。"
+      },
+      {
+        "id": "C035",
+        "prompt": "And everyone in our group got to speak!",
+        "translation": "それに、グループのみんなが発表できました。"
+      }
+    ],
+    "closing": "We'd like to try another one!",
+    "translation": "もう一問やってみたいです。"
+  },
+  "08": {
+    "title": "間違いを気にする児童を励ます",
+    "turns": [
+      { "id": "C036" },
+      {
+        "id": "C038",
+        "prompt": "I got the day of the week wrong.",
+        "translation": "曜日を間違えました。"
+      },
+      { "id": "C040" },
+      {
+        "id": "C037",
+        "prompt": "Let me think. Is it Wednesday?",
+        "translation": "ええと、水曜日ですか。"
+      }
+    ],
+    "closing": "Is it Thursday, then?",
+    "translation": "じゃあ木曜日ですか。"
+  },
+  "09": {
+    "title": "初めてのクラスで交流を頼む",
+    "turns": [
+      { "id": "C041" },
+      {
+        "id": "C042",
+        "prompt": "After I introduce myself, what should I tell them about my country?",
+        "translation": "自己紹介の後、私の国について何を話しましょうか。"
+      },
+      {
+        "id": "C044",
+        "prompt": "After their presentations, how can I help?",
+        "translation": "子どもたちの発表の後、何を手伝えますか。"
+      }
+    ],
+    "closing": "Of course. I'll start with what they did well.",
+    "translation": "もちろん。よかったところから伝えますね。"
+  },
+  "10": {
+    "title": "寸劇を実演して参加者を募る",
+    "turns": [
+      { "id": "C046" },
+      { "id": "C048" },
+      { "id": "C047" },
+      {
+        "id": "C049",
+        "prompt": "Once we've shown them, how do we find two players?",
+        "translation": "見本を見せた後、参加者を二人どうやって探しますか。"
+      },
+      { "id": "C050" }
+    ],
+    "closing": "I'll ask these two to come up.",
+    "translation": "この二人に前に出てもらいますね。"
+  },
+  "11": {
+    "title": "授業の準備と巡回を頼む",
+    "turns": [
+      { "id": "C057" },
+      {
+        "id": "C056",
+        "prompt": "Yes, I've got a minute. That's a lot to set up.",
+        "translation": "はい、少し時間があります。準備が多いですね。"
+      },
+      {
+        "id": "C054",
+        "prompt": "Sure. Where would you like me to draw the picture?",
+        "translation": "もちろんです。どこに絵を描きましょうか。"
+      },
+      { "id": "C055" }
+    ],
+    "closing": "Sure. I'll start with the pairs at the back.",
+    "translation": "分かりました。後ろのペアから回ります。"
+  },
+  "12": {
+    "title": "残り時間に合わせて活動を終える",
+    "turns": [
+      { "id": "C059" },
+      { "id": "C060" },
+      {
+        "id": "C058",
+        "prompt": "We've done a quick practice instead. Is there time for another round?",
+        "translation": "代わりに短い練習をしました。もう一回できますか。"
+      }
+    ],
+    "closing": "Okay, let's wrap up.",
+    "translation": "分かりました。ここで終えましょう。"
+  },
+  "13": {
+    "title": "短縮日課の時間割を確認する",
+    "turns": [
+      { "id": "C062" },
+      { "id": "C063" },
+      { "id": "C064" },
+      { "id": "C065" },
+      { "id": "C066" }
+    ],
+    "closing": "Thanks. I'll plan for forty minutes per class.",
+    "translation": "ありがとう。1コマ40分で準備します。"
+  },
+  "14": {
+    "title": "図書室までの道順を伝える",
+    "turns": [
+      { "id": "C070" },
+      { "id": "C180" },
+      { "id": "C174" },
+      { "id": "C067" }
+    ],
+    "closing": "Great, I'll head up there now.",
+    "translation": "では、今から上がります。"
+  },
+  "15": {
+    "title": "買い物のやり取りを計画する",
+    "turns": [
+      { "id": "C073" },
+      { "id": "C074" },
+      { "id": "C075" },
+      { "id": "C076" },
+      { "id": "C090" }
+    ],
+    "closing": "All right. I'll play the customer.",
+    "translation": "分かりました。私がお客さんの役をします。"
+  },
+  "16": {
+    "title": "ゲームの難しさを振り返る",
+    "turns": [
+      { "id": "C096" },
+      {
+        "id": "C101",
+        "prompt": "They enjoyed the game. How about a team competition next week?",
+        "translation": "ゲームを楽しんでいました。来週はチーム対抗にしませんか。"
+      },
+      {
+        "id": "C106",
+        "prompt": "What's your concern about using these rules with grade five?",
+        "translation": "5年生にこのルールを使うと何が気になりますか。"
+      },
+      {
+        "id": "C105",
+        "prompt": "Should we play the same game with easier rules?",
+        "translation": "ルールを簡単にして同じゲームをしますか。"
+      },
+      { "id": "C108" }
+    ],
+    "closing": "Let's try a simpler game in pairs.",
+    "translation": "もっと簡単なゲームをペアでやってみましょう。"
+  },
+  "17": {
+    "title": "次の授業の内容を共有する",
+    "turns": [
+      { "id": "C109" },
+      { "id": "C110" },
+      { "id": "C111" }
+    ],
+    "closing": "I'll bring some examples to share.",
+    "translation": "紹介できる例をいくつか持ってきます。"
+  },
+  "18": {
+    "title": "教材の作成と印刷を分担する",
+    "turns": [
+      { "id": "C117" },
+      {
+        "id": "C112",
+        "prompt": "I'll make the picture cards. What else should I prepare?",
+        "translation": "絵カードは私が作ります。他に何を用意しましょうか。"
+      },
+      {
+        "id": "C113",
+        "prompt": "I've finished the worksheet. Take a look.",
+        "translation": "ワークシートができました。見てください。"
+      }
+    ],
+    "closing": "Of course. I'll send you the file, too.",
+    "translation": "もちろん。ファイルも送ります。"
+  },
+  "19": {
+    "title": "給食と児童への支援を相談する",
+    "turns": [
+      { "id": "C118" },
+      {
+        "id": "C119",
+        "prompt": "Sure. Before we go, does anyone need help with lunch duties?",
+        "translation": "もちろんです。行く前に確認ですが、給食当番で支援が必要な子はいますか。"
+      },
+      {
+        "id": "C120",
+        "prompt": "What helps this student follow the steps?",
+        "translation": "その子が手順を理解するには何が役立ちますか。"
+      }
+    ],
+    "closing": "I'll bring a card with the steps written on it.",
+    "translation": "手順を書いたカードを持ってきます。"
+  },
+  "20": {
+    "title": "絵カードを使う授業を準備する",
+    "turns": [
+      { "id": "C133" },
+      { "id": "C125" },
+      {
+        "id": "C124",
+        "prompt": "How can I show those cards to the whole class?",
+        "translation": "そのカードをクラス全員にどう見せましょうか。"
+      },
+      { "id": "C123" }
+    ],
+    "closing": "Got it. I'll bring the cards and print the worksheets.",
+    "translation": "分かりました。カードを持ってきて用紙を印刷します。"
+  },
+  "21": {
+    "title": "今日の時間割を案内する",
+    "turns": [
+      { "id": "C141" },
+      { "id": "C145" },
+      {
+        "id": "C157",
+        "prompt": "When do we teach English together?",
+        "translation": "一緒に英語を教えるのはいつですか。"
+      },
+      { "id": "C150" }
+    ],
+    "closing": "Thanks. I'll come back after lunch for English.",
+    "translation": "ありがとう。昼食後に英語の授業に戻ります。"
+  },
+  "22": {
+    "title": "初めて訪れる学校で待ち合わせる",
+    "turns": [
+      { "id": "C184" },
+      { "id": "C182" },
+      {
+        "id": "C159",
+        "prompt": "After we meet, where should we go for the lesson?",
+        "translation": "会ってから、授業にはどこへ行けばいいですか。"
+      },
+      { "id": "C183" }
+    ],
+    "closing": "I'll see you in the staff room during the break.",
+    "translation": "休み時間に職員室で会いましょう。"
+  },
+  "23": {
+    "title": "初日に校内の相談先を紹介する",
+    "turns": [
+      { "id": "C187" },
+      {
+        "id": "C185",
+        "prompt": "Thanks. Where can I meet the principal?",
+        "translation": "ありがとう。校長先生にはどこで会えますか。"
+      },
+      {
+        "id": "C190",
+        "prompt": "After that, who should I give these forms to?",
+        "translation": "その後、この用紙は誰に渡せばいいですか。"
+      },
+      { "id": "C189" }
+    ],
+    "closing": "Thank you. I'll check with the vice principal.",
+    "translation": "ありがとう。教頭先生に確認します。"
+  },
+  "24": {
+    "title": "朝の予定から給食後の清掃まで伝える",
+    "turns": [
+      { "id": "C195" },
+      {
+        "id": "C197",
+        "prompt": "After the meeting, why is everyone heading to the gym?",
+        "translation": "打ち合わせの後、みんなどうして体育館に向かうのですか。"
+      },
+      {
+        "id": "C210",
+        "prompt": "And at lunchtime, where do we eat with the children?",
+        "translation": "それからお昼は子どもたちとどこで食べますか。"
+      },
+      { "id": "C212" }
+    ],
+    "closing": "I'll help the children clean up.",
+    "translation": "私も子どもたちと一緒に掃除します。"
+  },
+  "25": {
+    "title": "端末で課題を開いて提出する",
+    "turns": [
+      { "id": "C218" },
+      { "id": "C219" },
+      { "id": "C220" },
+      { "id": "C221" },
+      { "id": "C222" },
+      {
+        "id": "C223",
+        "prompt": "I've saved my work. Where do I turn it in?",
+        "translation": "保存しました。どこに提出しますか。"
+      },
+      {
+        "id": "C225",
+        "prompt": "I've sent it in. Do we still need our tablets?",
+        "translation": "提出しました。まだタブレットを使いますか。"
+      }
+    ],
+    "closing": "I've put my tablet down. I'm ready.",
+    "translation": "タブレットを置きました。準備できました。"
+  },
+  "26": {
+    "title": "オンラインで資料を見せて意見を集める",
+    "turns": [
+      { "id": "C226" },
+      {
+        "id": "C229",
+        "prompt": "Yes, I can hear you. Can you show us the pictures?",
+        "translation": "はい、聞こえます。絵を見せてくれますか。"
+      },
+      { "id": "C230" },
+      {
+        "id": "C231",
+        "prompt": "Yes, I can see them. Where should we put our answers?",
+        "translation": "はい、見えます。どこに答えを書きますか。"
+      },
+      { "id": "C232" },
+      {
+        "id": "C233",
+        "prompt": "What if I get disconnected in my group?",
+        "translation": "グループで話しているときに接続が切れたらどうしますか。"
+      }
+    ],
+    "closing": "Got it. I'll keep the link handy.",
+    "translation": "分かりました。すぐリンクを使えるようにします。"
+  },
+  "27": {
+    "title": "答え方を選べるようにする",
+    "turns": [
+      { "id": "C238" },
+      {
+        "id": "C236",
+        "prompt": "That example helps. I'm still thinking about the pictures.",
+        "translation": "例を見て少し分かりました。まだ絵について考えています。"
+      },
+      {
+        "id": "C235",
+        "prompt": "Yes, please. I know the answer, but I can't say it.",
+        "translation": "はい。どれか分かりますが、言えません。"
+      },
+      {
+        "id": "C239",
+        "prompt": "This one. The second picture.",
+        "translation": "これです。2枚目の絵です。"
+      }
+    ],
+    "closing": "Because the girl is holding a red umbrella.",
+    "translation": "女の子が赤い傘を持っているからです。"
+  }
+}

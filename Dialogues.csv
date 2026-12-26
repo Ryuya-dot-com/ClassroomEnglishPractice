@@ -1,0 +1,242 @@
+id,role,situation,prompt,translation,replyJa,reply,variant,alternative
+C001,児童,朝、教室に入ってきた児童にあいさつを返す。,"Good morning, Ms. Lee!",先生、おはようございます！,おはようございます。,Good morning.,別の言い方,Morning! It's good to see you.
+C002,児童,午後の授業で、あいさつに応じる。,"Good afternoon, Mr. Kim!",先生、こんにちは！,こんにちは。,Good afternoon.,別の言い方,Hello! How's your day going?
+C003,児童たち,教室に入って、クラス全員に声をかける。,"Hello, Ms. Lee!",先生、こんにちは！,みなさん、こんにちは。,"Hello, everyone.",別の言い方,"Hi, everybody!"
+C004,児童,休み時間のあと、次は英語の授業だと知らせる。,What class do we have now?,次は何の授業ですか。,英語の時間です。,It's time for English class.,別の言い方,It's English time.
+C005,児童,授業の初めに今日の様子を尋ねる。,"Hi, I'm here!",先生、来ました！,今日は元気ですか。,How are you today?,別の言い方,How are you feeling today?
+C006,児童たち,道具を出し終えたクラスに準備ができたか聞く。,We've got our books and pencils.,本と鉛筆を出しました。,準備はいいですか。,Are you ready?,別の言い方,Is everyone ready to start?
+C007,児童たち,準備が整ったので授業を始める。,We're ready!,準備できました！,始めましょう。,Let's begin.,別の言い方,Let's get started.
+C008,児童,立ってあいさつをする前に、姿勢を伝える。,Should we sit or stand for the greeting?,あいさつは座ってしますか、立ちますか。,立ってください。,Please stand up.,座って参加してもよいとき,You can stay seated if you like.
+C009,児童,あいさつを終え、座るように伝える。,Can we sit down now?,もう座ってもいいですか。,座ってください。,Please sit down.,まだ立っていてほしいとき,Please stay standing for a moment.
+C010,児童,単語の練習が終わり、次はゲームだと伝える。,What's our next activity?,次の活動は何ですか。,ゲームをしましょう。,Let's play a game.,別の言い方,How about a game?
+C011,児童,みんなで歌って活動を始めたい。,What shall we do first?,最初に何をしますか。,歌を歌いましょう。,Let's sing a song.,別の言い方,Let's start with a song.
+C012,児童,これから使うワークシートを出してもらう。,What do we need for the game?,ゲームには何が必要ですか。,ワークシートを出してください。,Take out your worksheet.,別の言い方,Please get your worksheet out.
+C013,児童,見本を見せる児童に前へ来てもらう。,Can I show the class my picture?,みんなに絵を見せてもいいですか。,こちらに来てください。,"Come here, please.",自分の席で見せてもらうなら,Sure. Hold it up so everyone can see.
+C014,児童,一人で行うか聞かれ、二人組を作ってもらう。,Do we work on our own?,一人でやるんですか。,ペアになってください。,Get into pairs.,まず一人で考えてほしいとき,Yes. Try it on your own first.
+C015,児童たち,教室の中央に集まった児童に輪を作ってもらう。,How should we stand?,どうやって並びますか。,円になってください。,Make a circle.,別の言い方,Let's stand in a circle.
+C016,児童,交代で行うゲームで、尋ねてきた児童に順番を知らせる。,Whose turn is it now?,今は誰の番ですか。,あなたの番です。,It's your turn.,次の番まで待ってもらうなら,It's Naomi's turn. You're next.
+C017,児童たち,ルールの説明後、始める前に質問を受け付ける。,We think we understand the rules.,ルールは分かったと思います。,質問はありますか。,Do you have any questions?,別の言い方,Is there anything you'd like to ask?
+C018,児童,リスニングの最初は、録音を聞くように伝える。,Should we read the words first?,先に文字を読みますか。,音声を聞いてください。,Listen to the recording.,先に読んでほしいとき,"Yes, read the words before you listen."
+C019,児童,音声で聞こえた順に点を結ぶ活動を説明する。,What do we do with these dots?,この点はどうするんですか。,よく聞いて、点と点を線で結んでください。,Listen carefully and connect the dots.,別の言い方,Listen and draw lines between the dots.
+C020,児童,教材を運ぶのを手伝ってもらいたい。,Those books look heavy.,その本、重そうですね。,手伝ってくれますか。,Can you help me?,別の言い方,Could you give me a hand?
+C021,児童,教科書の6ページを開くように伝える。,What page are we on?,何ページですか。,教科書の6ページを開いてください。,Open your textbook to page six.,別の言い方,"Turn to page six, please."
+C022,児童,単語を聞いたら、該当する絵を指すように伝える。,What should I do when I hear the word?,単語が聞こえたらどうしますか。,絵を指さしてください。,Point to the picture.,別の言い方,Can you point to the right picture?
+C023,児童,児童の発言が一部聞こえなかったので聞き直す。,I think the answer is blue.,答えは青だと思います。,もう一度言ってもらえますか。,Could you say that again?,別の言い方,"Sorry, could you repeat that?"
+C024,児童,後ろの席にも届くよう、少し声を大きくしてもらう。,Can everyone hear me at the back?,後ろの人も聞こえますか。,もう少し大きな声で話してください。,Please speak a little louder.,後ろまでよく聞こえるとき,"Yes, we can hear you clearly."
+C025,児童,会話練習のため、ペアの相手と向き合ってもらう。,Which way should I face?,どちらを向けばいいですか。,ペアの相手の方を向いてください。,Please face your partner.,別の言い方,"Turn toward your partner, please."
+C026,児童,発言したいときの合図を伝える。,How can I show you I know the answer?,答えが分かったらどうやって知らせますか。,手を挙げてください。,"Raise your hand, please.",別の言い方,Please put your hand up.
+C027,児童たち,話し声が大きくなったので、話を止めて聞いてもらう。,Can we keep talking?,このまま話していていいですか。,静かにしてください。,"Quiet, please.",もう少し話してよいとき,"Yes, you have one more minute."
+C028,児童,書く時間を終え、鉛筆を机に置いてもらう。,Where should I put my pencil now?,鉛筆はどうすればいいですか。,鉛筆を置いてください。,Put your pencil down.,別の言い方,Please set your pencil down.
+C029,児童,今日の活動がすべて終わったことを告げる。,Is there another activity today?,今日はもう一つ活動がありますか。,今日はこれで終わりです。,That's all for today.,まだ一つ残っているとき,"Yes, we have one more activity."
+C030,児童たち,授業の終わりに使った物をしまってもらう。,What should we do with our things?,使った物はどうしますか。,持ち物を片付けてください。,Put your things away.,別の言い方,Please pack up your things.
+C031,児童,帰る児童に別れのあいさつをする。,"Bye, Mr. Kim!",先生、さようなら！,さようなら。,Goodbye.,別の言い方,Bye! Have a good day.
+C032,児童たち,授業の終わりに次の時間の再会を約束する。,Thanks for the lesson!,授業をありがとうございました！,また次回会いましょう。,See you next time.,別の言い方,See you in our next class.
+C033,児童,正しい答えを自分で確かめた児童に返す。,Is the answer seven?,答えは7ですか。,正解です!,That's right!,答えが違うとき,Not quite. Let's count together.
+C034,児童,一人で課題をやり遂げた努力をほめる。,I finished it all by myself!,全部自分でできました！,よくできました！,Well done!,別の言い方,You worked hard on that!
+C035,児童たち,発表で全員が役割を果たしたことをたたえる。,We all had a turn to speak!,みんな一回ずつ話せました！,素晴らしい！,Wonderful!,別の言い方,That was excellent teamwork!
+C036,児童,間違いを気にしている児童を安心させる。,I think I made a mistake.,間違えたかもしれません。,心配しないで。,Don't worry.,別の言い方,It's OK to make mistakes.
+C037,児童,正解は木曜日。水曜日と答えた児童にもう少しと伝える。,Is it Wednesday?,水曜日ですか。,惜しい！,Almost!,別の言い方,You're close. Try the next day.
+C038,児童,うまく言えなかった児童と一緒に再挑戦する。,I didn't get it right.,うまくできませんでした。,もう一度やってみましょう。,Let's try it again.,別の言い方,Let's give it another try together.
+C039,児童,発表の前に自信がない児童を励ます。,I'm not sure I can do this.,自分にできるか分かりません。,君ならできるよ。,You can do it.,別の言い方,I know you can do it.
+C040,児童,答えを考えている児童に急がなくてよいと伝える。,I'm still thinking.,まだ考えています。,ゆっくりでいいですよ。,Take your time.,別の言い方,There's no rush.
+C041,ALT,初めて会うクラスに自己紹介をお願いする。,How would you like me to start?,どのように始めましょうか。,クラスのみんなに自己紹介をしてください。,Could you introduce yourself to the class?,別の言い方,Would you mind telling the class a little about yourself?
+C042,ALT,本人が話せる範囲で、出身国と日本の共通点や違いを紹介してほしい。,What would you like me to share about my home country?,出身国について何を紹介しましょうか。,出身の国と日本の共通点や違いを児童に話していただけますか。,Could you tell the students about the differences and similarities between the country you're from and Japan?,別の言い方,Could you share something that's similar and something that's different about life there and in Japan?
+C043,ALT,授業後、今日のクラスについて感想を聞く。,We've got a few minutes to talk.,少し話す時間がありますよ。,今日の授業はどうでしたか。,How was today's class?,別の言い方,How did the lesson go for you?
+C044,ALT,児童の発表を聞いたあと、一言助言をお願いする。,I took some notes during the presentations.,発表中にメモを取りました。,児童にアドバイスしてください。,Please give the students some advice.,別の言い方,Could you give the class a few tips?
+C045,ALT,活動の前にゲームのルール説明を頼む。,What should I explain to the class?,クラスに何を説明すればいいですか。,ゲームのルールを説明してください。,Please explain the rules of the game.,別の言い方,Could you go over the rules with the students?
+C046,ALT,児童が演じる前に二人で寸劇の見本を見せたい。,How will the class know what to do?,児童にはどうやってやり方を伝えましょうか。,スキットをやってみせましょう。,Let's demonstrate the skit to the class.,別の言い方,Shall we act it out for them first?
+C047,ALT,実演でポケットの中身を自分に尋ねてもらう。,What question should I ask you in the skit?,寸劇では何と質問しましょうか。,「ポケットに何が入っていますか」と私にたずねてください。,"Please ask me, “What do you have in your pocket?”",別の言い方,Could you ask me what's in my pocket?
+C048,ALT,寸劇で相手がA役、自分がB役と決める。,Which part should I play?,私はどの役ですか。,あなたはA役をお願いします。私はB役をします。,"You'll be A, and I'll be B.",別の言い方,Could you be A? I'll play B.
+C049,ALT,児童の中からやってみたい人を募ってもらう。,How should we find someone to try it?,誰にやってもらいましょうか。,やりたい人がいるかたずねてください。,Could you ask for volunteers?,別の言い方,Could you see who wants to have a go?
+C050,ALT,挙手した児童からゲームに参加する二人を選んでもらう。,Lots of hands are up. How many players do we need?,たくさん手が挙がりました。何人必要ですか。,ゲームをする2人を選んでください。,Please choose two students for the game.,別の言い方,"Could you pick two players, please?"
+C051,ALT,相手の説明が聞き取れず、繰り返しをお願いする。,The cards go face down in the middle.,カードは中央に伏せて置きます。,もう一度言ってください。,"Could you repeat that, please?",別の言い方,"Sorry, I missed that. Could you say it again?"
+C052,ALT,児童にも聞き取りやすいよう、発話の速さを落としてもらう。,Was that a bit fast for the class?,児童には少し速かったですか。,もう少しゆっくり言っていただけますか。,Could you say that a little more slowly?,今の速さでよいとき,"No, that pace was just right."
+C053,ALT,日本語で説明した内容を英語でも言ってほしい。,Would you like me to translate that for them?,今の内容を訳しましょうか。,英語で言ってもらえますか。,Could you say that in English?,翻訳せず動作で示すなら,Let's show them with gestures first.
+C054,ALT,説明に使う絵を黒板に描いてもらう。,Where would you like the picture?,絵はどこに描きましょうか。,黒板に絵を描いてください。,Please draw the picture on the blackboard.,別の言い方,Could you put the drawing on the board?
+C055,ALT,ペア活動中に教室を回って児童の支援を頼む。,What can I do while they're practicing?,練習中に私は何をしましょうか。,教室を回って児童を手伝ってください。,Please walk around and help the students.,別の言い方,Could you go around and help anyone who needs it?
+C056,ALT,授業前に教材の準備を手伝ってもらいたい。,You have a lot to set up.,準備する物がたくさんありますね。,手伝ってくれますか。,Could you help me?,別の言い方,Could you give me a hand with the setup?
+C057,ALT,準備中の相手に、短く相談してよいか聞く。,I'm just getting the cards ready.,ちょうどカードを用意しているところです。,作業中にすみません。今、少しいいですか。,Sorry to interrupt. Do you have a moment?,別の言い方,Sorry to bother you. Is now a good time?
+C058,ALT,終了時刻になったので活動を切り上げる。,Can we do one more round now?,今からもう1回できますか。,時間です。終了しなければなりません。,Time's up. We have to finish now.,あと一回できるとき,"Yes, we have time for one last round."
+C059,ALT,活動に残された時間はあと5分。,How much time do we have left?,あと何分ありますか。,あと5分あります。,We have five more minutes.,別の言い方,We've got five minutes left.
+C060,ALT,長いゲームを追加するには時間が足りない。,Can we fit in the full game?,ゲームを全部やる時間がありますか。,十分な時間はありません。,We don't have enough time.,短くして実施するなら,Let's just play one round.
+C061,ALT,訪問先はA小学校、集合時刻は午前9時と伝える。,Where and when should I meet you tomorrow?,明日はどこに何時に行けばいいですか。,A小学校に9時に来てください。,Please come to A Elementary School at 9 o'clock.,別の言い方,Let's meet at A Elementary School at nine in the morning.
+C062,ALT,今日の予定に変更があったと最初に伝える。,Is everything going ahead as planned today?,今日は予定どおりですか。,今日の予定が変わりました。,Today's schedule has changed.,予定どおりなら,"Yes, we're following the usual schedule."
+C063,ALT,今日担当する授業数は合計4コマだと伝える。,How many classes am I teaching today?,今日は何コマ担当しますか。,今日は授業が4コマあります。,You have four classes today.,別の言い方,You'll be teaching four lessons today.
+C064,ALT,授業が入っているのは2、3、5、6時間目。,Which periods am I teaching?,何時間目が私の授業ですか。,2、3、5、6時間目に授業があります。,"You have classes in the second, third, fifth and sixth periods.",別の言い方,"You're teaching periods two, three, five and six."
+C065,ALT,6年2組の英語が2時間目だと確認する。,"When do we have English with grade six, class two?",6年2組の英語は何時間目ですか。,6年2組の英語は2時間目です。,"Grade six, class two has English in the second period.",別の言い方,"We teach English to grade six, class two in period two."
+C066,ALT,今日は短縮日課で、1コマ40分だと知らせる。,How long is each lesson today?,今日は1コマ何分ですか。,今日の授業は1コマ40分です。,The classes are forty minutes long today.,別の言い方,Each class lasts forty minutes today.
+C067,ALT,次の授業開始まであと10分あることを伝える。,How soon does the next class start?,次の授業はいつ始まりますか。,10分後に授業が始まります。,The class will start in ten minutes.,別の言い方,We've got ten minutes before class starts.
+C068,ALT,授業の終了予定は12時25分。,What time will this class end?,この授業は何時に終わりますか。,12時25分に授業が終わります。,The class will finish at twelve twenty-five.,別の言い方,We'll finish at twelve twenty-five.
+C069,ALT,今月の予定表を相手に渡す。,Do you have a copy of this month's schedule?,今月の予定表はありますか。,これが今月の予定表です。,This is the schedule for this month.,別の言い方,Here's this month's schedule.
+C070,ALT,今日は普段の教室ではなく図書室で授業を行う。,Where are we teaching today?,今日はどこで授業をしますか。,今日は図書室で授業をします。,"Today, we will have class in the library.",別の言い方,We're in the library today.
+C071,ALT,天気がよいので児童を外に連れ出す提案をする。,It's a beautiful day. Any ideas for our activity?,いい天気ですね。活動のアイデアはありますか。,今日は児童を外に連れて行きましょう。,Let's take the students outside today.,雨が降りそうなとき,It might rain. Let's stay inside.
+C072,ALT,年間の学習内容を示す5年生の資料を紹介する。,Which grade is this curriculum for?,このカリキュラムは何年生用ですか。,これは5年生のカリキュラムです。,This is the curriculum for the fifth grade.,別の言い方,This is what the fifth graders will study this year.
+C073,ALT,打ち合わせで今日使う指導案を示す。,What are we doing in today's lesson?,今日の授業では何をしますか。,これは今日の指導案です。,This is today's lesson plan.,別の言い方,Here's our plan for today.
+C074,ALT,今回の単元では買い物がテーマだと伝える。,What's the topic of this unit?,この単元のテーマは何ですか。,この単元では買い物について学びます。,The students are going to learn about shopping in this unit.,別の言い方,This unit is about shopping.
+C075,ALT,指導案を示し、基本表現を児童に使ってほしいと伝える。,What would you like the students to practice?,児童に何を練習してほしいですか。,児童にこれらの基本表現を使ってほしいです。,We want the students to use these basic phrases.,別の言い方,I'd like them to practice these key phrases.
+C076,ALT,物を手渡すときの「はい、どうぞ」を教えたい。,Which phrase should we teach for handing something over?,物を手渡す場面で、どの表現を教えますか。,「はい、どうぞ」という表現を教えたいのですが。,"I'd like to teach the phrase, ""Here you are.""",別の言い方,"Let's teach them to say, “Here you are.”"
+C077,ALT,単元の最終目標は自分で自己紹介できること。,What should they be able to do by the end of the unit?,単元の最後に何ができるのが目標ですか。,この単元の最後には自己紹介ができるようになってほしいです。,At the end of this unit we want the students to be able to introduce themselves.,別の言い方,Our goal is for them to introduce themselves by the end of the unit.
+C078,ALT,世界各地の伝統衣装に児童が興味を持っていると伝える。,What are the students interested in learning about?,児童は何を学びたいと思っていますか。,児童は世界中の伝統的な衣装について学びたいと思っています。,The students would like to learn about traditional clothes from around the world.,別の言い方,They're interested in traditional clothing from different countries.
+C079,ALT,用意した単語リストを示し、教えたい語を伝える。,Which words should we teach first?,どの単語から教えましょうか。,これらの単語を教えたいです。,I want to teach these words.,別の言い方,I'd like to start with the words on this list.
+C080,ALT,カードの単語は児童がすでに知っている。,Have they seen these words before?,児童はこれらの単語を見たことがありますか。,児童はこれらの単語を知っています。,The students know these words.,初めての単語なら,"No, these words are new to them."
+C081,ALT,今示した語彙は児童にとって初めてだと説明する。,Do they already know this vocabulary?,この語彙はもう知っていますか。,児童はこれらの単語を初めて学びます。,These words are new to the students.,別の言い方,"No, they haven't learned these words yet."
+C082,ALT,耳で聞いた新しい単語のつづりを確認する。,The word is “squirrel.”,その単語は「リス」です。,どう綴るのですか。,How do you spell it?,別の言い方,Could you spell that for me?
+C083,ALT,リストにある知らない単語の発音を尋ねる。,This word might be useful for the game.,この単語はゲームに使えそうですね。,どう発音するのですか。,How do you pronounce it?,別の言い方,Could you say that word for me?
+C084,ALT,好きな動物を質問し、犬と答える会話を練習中だと伝える。,Which question and answer are they working on?,どの質問と答えを練習していますか。,児童は「好きな動物は何ですか」「犬が好きです」という表現を学んでいます。,The students are learning “What animals do you like?” and “I like dogs.”,別の言い方,They're practicing asking about favorite animals and saying they like dogs.
+C085,ALT,相手の出身国で見られる動物について話してほしい。,What could I share with them about wildlife?,野生動物について何を紹介しましょうか。,出身の国にいる動物について話してもらえますか。,Could you talk about animals found in your country?,別の言い方,Could you tell them about some animals that live where you're from?
+C086,ALT,動物の名前を使って遊べるゲームを相談する。,What kind of game would fit this unit?,どんなゲームがこの単元に合いそうですか。,動物の名前を使ったゲームを知っていますか。,Do you know any games using animal names?,別の言い方,Can you suggest a game with animal names?
+C087,ALT,動物をテーマにした歌を知っているか聞く。,Would you like some music for the animal unit?,動物の単元で音楽を使いませんか。,動物の歌を知っていますか。,Do you know any songs about animals?,別の言い方,Do you know a song we could use to teach animal names?
+C088,ALT,授業の導入方法について相手の案を聞く。,We still need an opening activity.,まだ導入の活動を決めていませんね。,何か提案はありませんか。,Do you have any suggestions?,別の言い方,What would you suggest?
+C089,ALT,二人で一緒にクイズを進めることを提案する。,Who's going to lead the quiz?,クイズは誰が進めますか。,一緒にクイズをしましょう。,Let's do the quiz together.,相手に進行を任せるなら,Could you lead it this time?
+C090,ALT,児童が話す前に二人で会話の手本を見せる。,How shall we introduce the dialogue?,会話はどのように導入しましょうか。,児童に会話の見本を見せます。,We'll model the conversation for the students.,別の言い方,Let's show them how the conversation goes.
+C091,ALT,歌が終わったらゲームに移りたい。,What comes after the song?,歌の次は何をしますか。,歌の後にゲームをしたいです。,"After the song, I want to play a game.",別の言い方,I'd like to follow the song with a game.
+C092,ALT,サイモン・セズの次に歌を入れる提案をする。,What shall we do after Simon Says?,サイモン・セズの次は何をしましょうか。,サイモン・セズ・ゲームをした後、歌を歌いましょう。,"After playing Simon Says, let's sing a song.",別の言い方,Let's sing a song once we've finished Simon Says.
+C093,ALT,自分がピアノを担当する間、児童と一緒に歌ってほしい。,What should I do while you're at the piano?,先生がピアノを弾く間、私は何をしましょうか。,私がピアノを弾いている間、児童と歌を歌ってくれませんか。,"While I am playing the piano, could you sing with the students?",別の言い方,Could you lead the singing while I play the piano?
+C094,ALT,相手がサイモン・セズを進める間に自分が音楽を準備する。,Who will get the music ready during the game?,ゲームの間に誰が音楽を準備しますか。,あなたがサイモン・セズ・ゲームをしている間に、私が音楽の準備をします。,"While you are playing Simon Says, I will get the music ready.",別の言い方,I'll set up the music while you lead Simon Says.
+C095,ALT,思いついたゲームの進め方を示して相談する。,Is there another way to play it?,ほかの遊び方はありますか。,この方法でゲームをしてみるのはどうでしょう。,Maybe we can play the game this way.,別の言い方,How about trying it this way?
+C096,ALT,授業直後、相手がどう感じたかを尋ねる。,Let's talk about how the lesson went.,授業を振り返りましょう。,今日の授業についてどう思いましたか。,What did you think of today's lesson?,別の言い方,How do you think today's lesson went?
+C097,ALT,児童がねらいを達成できたので手応えを伝える。,How do you feel about today's lesson?,今日の授業をどう感じましたか。,今日の授業はとてもうまくいきました。,Today's lesson went very well.,思うようにいかなかったとき,Today's lesson didn't go so well.
+C098,ALT,児童が聞き取れなかったので、次回は二人で話す速さを落としたい。,Some students couldn't follow our explanation.,説明についてこられない児童がいましたね。,次は、児童にもう少しゆっくり話してみませんか。,Could we try speaking a little more slowly to the students next time?,別の言い方,Let's slow down a bit next time.
+C099,ALT,振り返りの内容を聞き取るため、ゆっくり話してもらう。,Shall I go over my comments again?,私のコメントをもう一度お話ししましょうか。,もう少しゆっくり話していただけますか。,Could you speak more slowly?,声の大きさを変えてほしいとき,"Could you speak a little louder, please?"
+C100,ALT,児童向けの説明を簡単な英語にしてほしい。,Was my explanation easy to follow?,説明は分かりやすかったですか。,もう少し簡単な英語で言っていただけませんか。,Could you speak in simpler English?,別の言い方,Could you use simpler words for the class?
+C101,ALT,新しい活動の提案に賛成だが、懸念が一つある。,How about a team competition next week?,来週はチーム対抗戦にしませんか。,よい考えですね。一つ気になることがあります。,That's a good idea. I have one concern.,別の言い方,"I like that idea, but there's one thing I'm worried about."
+C102,ALT,提案した活動がうまくいくか、まだ判断できない。,Do you think that will work for everyone?,それはみんなにうまくいくと思いますか。,はっきりとはわかりません。,I'm not sure.,別の言い方,I'm not certain yet.
+C103,ALT,相手が予定の変更を気にしているので安心させる。,Sorry I had to change the plan.,計画を変えてしまってすみません。,大丈夫です。,No problem.,別の言い方,That's fine. Don't worry about it.
+C104,ALT,活動に時間がかかった理由を聞いて、納得を示す。,They needed more time to read the cards.,カードを読むのにもう少し時間が必要でした。,なるほど。,I see.,別の言い方,That makes sense.
+C105,ALT,次回はゲームそのものを変更したい。,Should we keep the same game next time?,次も同じゲームにしますか。,ゲームを変えた方がよいと思います。,I think we should change the game.,同じゲームで続けるなら,"Yes, but let's give them more time."
+C106,ALT,ルールが5年生には難しそうだと控えめに伝える。,How about using these rules with grade five?,このルールを5年生に使うのはどうですか。,5年生には少し難しいかもしれません。,It might be a bit difficult for the fifth graders.,別の言い方,These rules might be a little hard for grade five.
+C107,ALT,提案された活動は6年生により合うと伝える。,Would this version work with the older group?,このやり方は上の学年に合うでしょうか。,6年生にとってはその方がよいと思います。,I think it's better for the sixth graders.,別の言い方,"Yes, I think it suits the sixth graders better."
+C108,ALT,授業を改善する具体的な案を求める。,We have time to make a few changes.,いくつか変更する時間がありますね。,授業をもっとよくするための提案はありませんか。,Do you have any suggestions to make the class better?,別の言い方,What could we do to improve the lesson?
+C109,ALT,次の授業用に作成した指導案を渡す。,Could I see the plan for our next lesson?,次の授業の計画を見せてもらえますか。,これは次の時間の指導案です。,This is the lesson plan for the next class.,別の言い方,Sure. Here's the plan for next time.
+C110,ALT,次の時間から新しい活動に入ると伝える。,Are we continuing the same activity next time?,次も同じ活動を続けますか。,次の時間では新しい活動を始めます。,We will start a new activity in the next class.,同じ活動を続けるなら,"Yes, we'll pick up where we left off."
+C111,ALT,次回はいろいろな言語のあいさつを扱う。,What's the focus of the next class?,次の授業の中心は何ですか。,次の時間はいろいろな言葉での挨拶について学びます。,"In the next class, we will learn about greetings in many languages.",別の言い方,Next time we'll explore greetings in different languages.
+C112,ALT,次回使うワークシートの作成を依頼する。,What would you like me to prepare?,何を準備しましょうか。,ワークシートを作っていただけますか。,Could you make a worksheet?,別の言い方,Could you put together a worksheet for us?
+C113,ALT,相手が作ったワークシートを複写してよいか確認する。,Here's the worksheet I made.,作ったワークシートです。,このワークシートをコピーしていいですか。,May I make copies of this worksheet?,別の言い方,Is it OK if I copy this worksheet?
+C114,ALT,集めたデータを二人でコンピュータに入力したい。,We've collected all the answers. What's next?,回答が全部そろいました。次は何をしますか。,コンピュータにデータを入力しましょう。,Let's put the data into the computer.,別の言い方,Let's enter the data together.
+C115,ALT,学校の手順に沿い、USBメモリー使用前の検査を頼む。,I'm about to use this USB drive.,今からこのUSBメモリーを使います。,USBメモリーを使う前にウイルスチェックをしてください。,Please scan the USB drive for viruses before you use it.,別の言い方,Could you run a virus scan on it first?
+C116,ALT,児童が練習できる動画を一緒に作る提案をする。,How can they practice at home?,家でどのように練習できますか。,練習用のビデオを作りましょう。,Let's make a practice video.,別の言い方,Shall we record a video for practice?
+C117,ALT,ゲームに使う絵カードの作成が残っていると伝える。,What materials do we still need to make?,あと何を作る必要がありますか。,絵カードを作らなければなりません。,We need to make picture cards.,別の言い方,We still have to make the picture cards.
+C118,ALT,昼休みに児童と一緒に給食を食べられるか尋ねる。,I'm free at lunchtime today.,今日は昼休みに時間があります。,児童と一緒に昼食を食べられますか。,Could you have lunch with the students?,給食の前に打ち合わせたいとき,Could we meet for a few minutes before lunch?
+C119,ALT,二人だけの打ち合わせで、ある児童への追加支援を相談する。,Is there anyone I should check in with during the task?,活動中に特に様子を見た方がよい児童はいますか。,この児童には少し手助けが必要です。,This student needs a little extra support.,別の言い方,This student could use a bit more help.
+C120,ALT,二人だけの打ち合わせで、口頭に加えて文字の指示が有効だと伝える。,What helps this student understand the task?,この児童が課題を理解しやすくなる工夫は何ですか。,この児童には、指示を文字でも示すと伝わりやすいです。,Written instructions help this student follow along.,別の言い方,It helps if we write the steps down as well.
+C121,児童,物語は教科書の12ページから始まる。,Where can I find the story?,お話はどこに載っていますか。,教科書の12ページを開いてください。,Open your textbook to page twelve.,別の言い方,Turn to page twelve in your textbook.
+C122,ALT,テレビの下のDVDプレーヤーを案内する。,How can we play this disc?,このディスクはどうやって再生できますか。,テレビの下にDVDプレーヤーがあります。,There's a DVD player under the TV.,別の言い方,We can use the DVD player under the TV.
+C123,ALT,ワークシートを人数分印刷してほしい。,What should I print for the class?,授業用に何を印刷しましょうか。,児童一人につきワークシートを1枚お願いします。,Please print one worksheet per child.,別の言い方,Could you print a worksheet for each student?
+C124,ALT,小さなカードを実物投影機で映したい。,How can I show everyone the small cards?,小さいカードをみんなにどう見せましょうか。,実物投影機を使いましょう。,Let's use the document camera.,別の言い方,Could you put them under the document camera?
+C125,ALT,ゲームで使う絵カードを持ってきてほしい。,What should I bring for the game?,ゲームには何を持ってきましょうか。,絵カードを持ってきてください。,Please bring the picture cards.,別の言い方,Could you bring some picture cards?
+C126,ALT,スライドを映すのでプロジェクターの電源を頼む。,How can I help you set up?,準備は何を手伝いましょうか。,プロジェクターをつけていただけますか。,Could you turn on the projector?,別の言い方,Please switch on the projector.
+C127,ALT,手に持っている絵本を一緒に読みたい。,What should we read to the children today?,今日は子どもたちに何を読みましょうか。,この絵本を読みましょう。,Let's read this picture book.,別の言い方,How about this picture book?
+C128,ALT,自分のパソコンを貸せると伝える。,My laptop isn't working. Can I borrow one?,パソコンが動きません。借りられますか。,私のパソコンを使っていいですよ。,You can use my computer.,貸せないときに別の方法を示す,I'm using mine. Let's ask in the staff room.
+C129,児童,すごろくの最初にサイコロを振ってもらう。,How do we start the game?,どうやってゲームを始めるんですか。,まずサイコロを振ってください。,Roll the dice first.,別の言い方,Start by rolling the dice.
+C130,児童,タブレットで声を録音してほしい。,What should I use to record my voice?,何を使って声を録音すればいいですか。,タブレットを使ってください。,"Use your tablet, please.",別の言い方,You can record it on your tablet.
+C131,ALT,ウサギの指人形を渡して役を頼む。,How should I play the rabbit?,ウサギの役はどうしましょうか。,この指人形を使ってみてください。,Try using this finger puppet.,別の言い方,You could use this finger puppet.
+C132,ALT,手元のUSBケーブルでカメラをつなぐ。,How do I connect the camera?,カメラはどうつなぎますか。,このUSBケーブルを使ってください。,Please use this USB cable.,別の言い方,Connect it with this USB cable.
+C133,ALT,授業前に指導案を一緒に確認したい。,Can we go over the lesson before class?,授業前に流れを確認できますか。,一緒に指導案を見ましょう。,Let's look at the lesson plan together.,別の言い方,Let's go through the lesson plan.
+C134,ALT,スライドは手元のUSBメモリーに保存してある。,Where did you save the slides?,スライドはどこに保存しましたか。,このUSBメモリーに入っています。,They're on this USB drive.,別の言い方,I saved them on this USB drive.
+C135,ALT,職員室のテープレコーダーなら再生できる。,Can we still play these old tapes?,この古いテープはまだ再生できますか。,職員室にテープレコーダーがあります。,There's a cassette recorder in the staff room.,別の言い方,We have a cassette tape recorder in the staff room.
+C136,児童,動画の入ったデジタル教科書を開かせる。,Where can I watch the video?,動画はどこで見られますか。,デジタル教科書を開いてください。,Open your digital textbook.,別の言い方,You can watch it in your digital textbook.
+C137,ALT,CDプレーヤーは自分が用意すると伝える。,Do we have anything to play this CD on?,このCDを再生できるものはありますか。,私がCDプレーヤーを持ってきます。,I'll bring a CD player.,別の言い方,I can get a CD player for us.
+C138,ALT,全員に映せるデジタル絵本を選ぶ。,Which version of the story should we use?,どの版のお話を使いましょうか。,デジタル絵本を使いましょう。,Let's use the digital picture book.,別の言い方,We could use the digital picture book.
+C139,ALT,図書室にビデオデッキがあると伝える。,Is there a way to play this videotape?,このビデオテープを再生する方法はありますか。,図書室にビデオデッキがあります。,There's a VCR in the library.,別の言い方,We can use the video cassette recorder in the library.
+C140,ALT,得点を電子黒板に書いてもらう。,Where should I write the scores?,点数はどこに書きましょうか。,電子黒板に書いてください。,"Write them on the electronic whiteboard, please.",別の言い方,Please put the scores on the electronic whiteboard.
+C141,ALT,今日の1時間目は国語。,What do the children have first today?,今日の1時間目は何ですか。,1時間目は国語です。,They have Japanese first.,別の言い方,The first lesson is Japanese.
+C142,ALT,挨拶ゲームを外国語活動に取り入れたい。,When can we try this greeting game?,この挨拶ゲームはいつ試せますか。,外国語活動の時間に試しましょう。,Let's try it during foreign language activities.,別の言い方,We can use it in our foreign language activities class.
+C143,ALT,地図の読み方を社会で習うと伝える。,When do they learn to read maps?,地図の読み方はいつ習いますか。,社会で習います。,They learn that in social studies.,別の言い方,We cover that in social studies.
+C144,ALT,町の調査には総合的な学習の時間を使う。,When will they work on the town project?,町のプロジェクトにはいつ取り組みますか。,総合的な学習の時間に取り組みます。,They'll work on it during our period for integrated study.,別の言い方,We'll use our integrated study period for that.
+C145,ALT,この後の授業は算数。,What's their next class?,次の授業は何ですか。,次は算数です。,They have math next.,別の言い方,Math is next.
+C146,ALT,道徳の授業で親切について話し合いたい。,Where could we discuss kindness?,親切についてどの授業で話し合えますか。,道徳で話し合いましょう。,Let's discuss it in moral education class.,別の言い方,We could talk about it in moral education.
+C147,ALT,理科の時間に植物を観察する予定。,When will they look at the plants?,植物の観察はいつしますか。,理科で観察します。,They'll study them in science class.,別の言い方,They'll look at them in science.
+C148,ALT,学級会と特別活動の関係を説明する。,Where do class meetings fit in the curriculum?,学級会は教育課程のどの区分ですか。,学級会は特別活動の一部です。,Class meetings are part of special activities.,別の言い方,We include class meetings under special activities.
+C149,ALT,歌は音楽の授業で練習する。,When will they practice the song?,歌の練習はいつしますか。,音楽の授業で練習します。,They'll practice it in music class.,別の言い方,We'll sing it in music.
+C150,ALT,今日の授業後にはクラブ活動がある。,What's on the schedule after lessons today?,今日は授業の後に何がありますか。,今日はクラブ活動があります。,We have club activities today.,別の言い方,Today's a day for club activities.
+C151,ALT,飾ってあるお面は図画工作で作ったもの。,When did the children make these masks?,子どもたちはいつこのお面を作りましたか。,図画工作で作りました。,They made them in arts and crafts.,別の言い方,They made these in arts and crafts class.
+C152,ALT,委員会活動は毎週金曜日に行う。,When do the student committees meet?,児童の委員会はいつ集まりますか。,金曜日に委員会活動の時間があります。,We have time for student committee activities on Fridays.,別の言い方,Friday is our day for student committee activities.
+C153,ALT,次が体育なので児童は体操着を着ている。,Why are they wearing their sports clothes?,どうして体操着を着ているんですか。,この後は体育です。,They have physical education next.,略して言うなら,They have P.E. next.
+C154,ALT,水やりは児童の係の仕事になっている。,Who takes care of the plants?,誰が植物の世話をしていますか。,係の仕事の一つです。,It's one of our classroom jobs.,別の言い方,Watering the plants is a classroom job.
+C155,ALT,料理は家庭科で教えている。,When do they learn to cook?,料理はいつ習うのですか。,家庭科で習います。,They learn to cook in home economics.,別の言い方,We teach cooking in home economics class.
+C156,ALT,ルールの採決には次の学級会を使いたい。,When can the children vote on the rules?,子どもたちはいつルールの採決ができますか。,次の学級会でできます。,They can vote at the next class meeting.,別の言い方,Let's have a vote at our next class meeting.
+C157,ALT,二人で英語を教えるのは昼食後。,When do we teach this class together?,このクラスを一緒に教えるのはいつですか。,昼食後に英語があります。,We have English after lunch.,別の言い方,Our English lesson is after lunch.
+C158,ALT,歓迎行事を企画する児童会を紹介する。,Who's organizing the welcome event?,歓迎行事は誰が企画していますか。,児童会です。,The student council is organizing it.,別の言い方,It's run by the student council.
+C159,ALT,初めての相手を教室まで連れていく。,Where should we go for the lesson?,授業はどこへ行けばいいですか。,教室に一緒に行きましょう。,Let's go to the classroom together.,別の言い方,I'll take you to the classroom.
+C160,ALT,明日の相談は会議室で行いたい。,Where shall we meet to plan tomorrow's lesson?,明日の授業の相談はどこでしましょうか。,会議室で会いましょう。,Let's meet in the meeting room.,別の言い方,How about the meeting room?
+C161,児童,実験に使う理科室を案内する。,Where are we doing the experiment?,実験はどこですか。,理科室で行います。,We'll do it in the science room.,別の言い方,We're using the science room.
+C162,ALT,使い終わった箱を倉庫に戻してほしい。,Where should I put the boxes?,箱をどこに置けばいいですか。,倉庫に置いてください。,"Put them in the storage room, please.",別の言い方,Please leave the boxes in the storage room.
+C163,児童,今日は音楽室で合唱を練習する。,Where are we singing today?,今日はどこで歌いますか。,音楽室で歌います。,We'll sing in the music room.,別の言い方,We're going to the music room.
+C164,ALT,トイレは相手のすぐ右にある。,Is there a restroom nearby?,近くにトイレはありますか。,トイレはすぐ右です。,The restroom is just on your right.,別の言い方,There's a toilet on your right.
+C165,児童,調べ学習にはコンピュータ室を使いたい。,Where can we look this up online?,どこでインターネットで調べられますか。,コンピュータ室を使いましょう。,Let's use the computer room.,別の言い方,We can look it up in the computer room.
+C166,児童,男子トイレは階段の横にある。,Where's the boys' room?,男子トイレはどこですか。,男子トイレは階段の横です。,The boys' room is next to the stairs.,別の言い方,You'll find the boys' room by the stairs.
+C167,児童,調理実習の集合場所は家庭科室。,Where do we meet for cooking class?,調理実習はどこに集まりますか。,家庭科室に集合してください。,Meet in the home economics room.,別の言い方,Let's meet in the home economics room.
+C168,児童,女子トイレは廊下の突き当たりにある。,Where's the girls' room?,女子トイレはどこですか。,女子トイレは廊下の突き当たりです。,The girls' room is at the end of the hallway.,別の言い方,Go to the end of the hall for the girls' room.
+C169,ALT,図書室で読み聞かせをしたい。,Where should we read the story?,どこで読み聞かせをしましょうか。,図書室を使いましょう。,Let's use the library.,別の言い方,How about reading it in the library?
+C170,児童,給食前に手洗い場へ行ってもらう。,Where can I wash my hands?,どこで手を洗えますか。,手洗い場に行ってください。,"Go to the handwashing area, please.",別の言い方,Use the handwashing area over there.
+C171,ALT,雨なら体育館が使えると伝える。,Where can we play if it rains?,雨ならどこで遊べますか。,体育館が使えます。,We can use the gym.,別の言い方,The gym is available.
+C172,児童,移動する前に廊下で整列してほしい。,Where should we line up?,どこに並びますか。,廊下に並んでください。,"Line up in the hallway, please.",別の言い方,Make a line in the hallway.
+C173,児童,鬼ごっこは運動場でするよう伝える。,Where can we play tag?,どこで鬼ごっこができますか。,運動場で遊んでください。,"Play on the playground, please.",別の言い方,You can play tag on the playground.
+C174,ALT,左側の階段を上がるように案内する。,How do I get upstairs from here?,ここから上の階へはどう行けばいいですか。,左の階段を上がってください。,Take the stairs on your left.,別の言い方,Go up the stairs to your left.
+C175,児童,水泳の前にプールの前で集合する。,Where should we go for swimming?,水泳の時はどこに行けばいいですか。,プールの前に集合してください。,Meet in front of the swimming pool.,別の言い方,Let's meet outside the swimming pool.
+C176,児童,屋上へは教員と一緒に行く決まりがある。,Can we go up to the roof by ourselves?,自分たちだけで屋上へ行っていいですか。,屋上へは先生と一緒に行ってください。,"Go to the rooftop with a teacher, please.",別の言い方,Only go to the rooftop with a teacher.
+C177,ALT,中庭でクラスの写真を撮りたい。,Where can we take a class photo?,集合写真はどこで撮れますか。,中庭で撮りましょう。,Let's take it in the courtyard.,別の言い方,How about the courtyard?
+C178,ALT,事務室は米国式の1階にある。,Which floor is the school office on?,事務室は何階ですか。,1階にあります。,It's on the first floor.,英国式で地上階を案内するなら,It's on the ground floor.
+C179,児童,具合が悪い児童に付き添って保健室に行く。,I don't feel well. Can you come with me?,気分が悪いです。一緒に来てもらえますか。,一緒に保健室へ行きましょう。,Let's go to the nurse's office together.,別の言い方,I'll walk you to the nurse's office.
+C180,ALT,目的の部屋は米国式の2階にある。,Which floor is that on?,それは何階にありますか。,2階にあります。,It's on the second floor.,英国式で地上階の一つ上を案内するなら,It's on the first floor.
+C181,児童,お知らせの録音には放送室を使う。,Where do we record the announcement?,お知らせはどこで録音しますか。,放送室で録音します。,We'll record it in the broadcasting room.,別の言い方,Let's use the broadcasting room.
+C182,ALT,来校する相手を玄関で迎える。,Where will you meet me when I arrive?,着いたらどこで会えますか。,玄関で待っています。,I'll meet you at the entrance.,別の言い方,I'll be waiting by the entrance.
+C183,ALT,休み時間は職員室にいると伝える。,Where will you be during the break?,休み時間はどこにいますか。,職員室にいます。,I'll be in the staff room.,別の言い方,You can find me in the teachers' room.
+C184,ALT,学校の裏にある駐車場を案内する。,Where can I park my car?,車はどこに止められますか。,学校の裏の駐車場を使ってください。,Use the parking lot behind the school.,別の言い方,There's a parking lot behind the school.
+C185,ALT,校長室まで相手を案内する。,Where can I meet the principal?,校長先生にはどこで会えますか。,校長室にご案内します。,I'll take you to the principal's office.,別の言い方,Let me show you the way to the principal's office.
+C186,ALT,新しい時間割を貼った掲示板を案内する。,Where can I check the new timetable?,新しい時間割はどこで確認できますか。,掲示板にあります。,It's on the notice board.,別の言い方,Check the bulletin board.
+C187,ALT,初出勤の相手を校長先生に紹介したい。,Who should I meet first?,最初に誰に会えばいいですか。,校長先生を紹介します。,I'll introduce you to the principal.,別の言い方,Let's go and meet the principal.
+C188,児童,クラスに新しい外国語指導助手を紹介する。,Who's teaching English with you today?,今日は誰が先生と一緒に英語を教えますか。,新しい外国語指導助手の先生です。,Our new assistant language teacher is joining us.,別の言い方,Our new ALT is teaching with me today.
+C189,ALT,時間割変更の相談は教頭先生が担当する。,Who can I talk to about a timetable change?,時間割の変更は誰に相談できますか。,教頭先生に相談してください。,Please speak to the vice principal.,別の言い方,You can ask the vice principal.
+C190,ALT,用紙を学校事務員に渡してほしい。,Who should I give these forms to?,用紙は誰に渡せばいいですか。,学校事務員に渡してください。,Please give them to the school secretary.,別の言い方,The school secretary can take those.
+C191,ALT,自分がこのクラスの担任だと伝える。,What's your role in this class?,このクラスではどんな役割ですか。,私がこのクラスの担任です。,I'm the homeroom teacher for this class.,別の言い方,I'm their class teacher.
+C192,ALT,研修を主催するのは教育委員会。,Who's running the workshop?,研修はどこが主催ですか。,教育委員会です。,The board of education is running it.,別の言い方,It's organized by the board of education.
+C193,児童,困ったことは養護の先生に相談できる。,Who can I talk to in the nurse's office?,保健室では誰に相談できますか。,養護の先生に相談できます。,You can talk to the school nurse.,別の言い方,The school nurse can help you.
+C194,ALT,授業後は教育委員会の指導主事が助言する。,Who will give us feedback on the lesson?,授業について誰が助言してくれますか。,指導主事が助言してくれます。,A supervisor from the board of education will give us feedback.,別の言い方,An education supervisor will talk to us about the lesson.
+C195,ALT,朝の打ち合わせの開始は8時半。,What's first on the schedule today?,今日最初の予定は何ですか。,8時半に教職員の朝の打ち合わせがあります。,We have a morning staff meeting at eight thirty.,別の言い方,Our morning staff meeting starts at eight thirty.
+C196,ALT,子どもたちの作品は文化祭で展示する。,When will the children show their work?,子どもたちはいつ作品を展示しますか。,文化祭で展示します。,They'll show it at the school festival.,別の言い方,We'll display it at the school festival.
+C197,ALT,今日は体育館で全校の朝会がある。,Why is everyone going to the gym?,みんなどうして体育館へ行くのですか。,今日は朝会があります。,We have a morning assembly today.,別の言い方,Everyone's going to the morning assembly.
+C198,ALT,今日は学校の創立記念日。,What's the celebration for?,何のお祝いですか。,今日は学校の創立記念日です。,It's our school's anniversary today.,別の言い方,We're celebrating our school anniversary.
+C199,ALT,放課後は3時から職員会議がある。,Are you free right after school?,放課後すぐに時間がありますか。,3時から職員会議があります。,I have a staff meeting at three.,会議の後なら空いているとき,I'm free after the staff meeting.
+C200,ALT,明日は遠足なのでお弁当が必要。,Why do the children need packed lunches tomorrow?,なぜ明日はお弁当が必要なのですか。,遠足に行きます。,We're going on a field trip.,別の言い方,We have a field trip tomorrow.
+C201,ALT,休み時間に短い相談をしたい。,When can we talk about the game?,ゲームについていつ話せますか。,休み時間に話しましょう。,Let's talk during recess.,別の言い方,We can talk at break time.
+C202,ALT,6年生は修学旅行で学校にいない。,Where are the sixth graders this week?,今週は6年生はどこですか。,修学旅行に行っています。,They're on a school trip.,別の言い方,They've gone on their school trip.
+C203,ALT,新学期は始業式で始まる。,How does the new term start?,新学期は何から始まりますか。,始業式から始まります。,We start with an opening ceremony.,別の言い方,The term begins with an opening ceremony.
+C204,ALT,保護者が授業を参観しに来ている。,Why are there parents in the classroom?,どうして教室に保護者がいるのですか。,授業を参観しに来ています。,They're here to observe the class.,別の言い方,The parents are watching our lesson today.
+C205,ALT,金曜の朝には終業式がある。,What's happening on Friday morning?,金曜の朝は何がありますか。,終業式があります。,We have our end-of-term ceremony.,別の言い方,It's the ceremony to mark the end of term.
+C206,ALT,授業参観日は来週の水曜日。,When can families visit our class?,保護者はいつ授業を見に来られますか。,来週の水曜日が授業参観日です。,Next Wednesday is our open day for parents.,別の言い方,We're holding an open day for parents next Wednesday.
+C207,ALT,月曜日の入学式で新入生を迎える。,When do we welcome the new first graders?,新1年生はいつ迎えますか。,月曜日の入学式で迎えます。,We'll welcome them at Monday's entrance ceremony.,別の言い方,The entrance ceremony is on Monday.
+C208,ALT,他の教員が研究授業を見に来る。,Why are other teachers coming to watch?,他の先生方はなぜ見に来るのですか。,今日は研究授業を行います。,We're teaching a research lesson today.,別の言い方,Today's lesson is part of our lesson study.
+C209,ALT,卒業式は今週の金曜日。,When do we say goodbye to the sixth graders?,6年生とはいつお別れしますか。,金曜日に卒業式があります。,The graduation ceremony is on Friday.,別の言い方,We'll say goodbye at Friday's graduation ceremony.
+C210,ALT,児童と教室で給食を食べる。,Where do we eat with the children?,子どもたちとどこで昼食を食べますか。,給食は教室で食べます。,We have school lunch in the classroom.,別の言い方,We eat lunch with the class in their room.
+C211,ALT,挨拶を教えるのは1学期。,When do you teach greetings?,挨拶はいつ教えますか。,1学期に教えます。,We teach greetings in the first term.,別の言い方,We cover them during the first term.
+C212,ALT,給食の後は清掃の時間。,What do the children do after lunch?,給食後は子どもたちは何をしますか。,清掃の時間です。,It's time for cleaning.,別の言い方,They clean their classrooms.
+C213,ALT,児童の発表は2学期に行う。,When will they give their presentations?,発表はいつ行いますか。,2学期に行います。,They'll present in the second term.,別の言い方,The presentations are in the second term.
+C214,ALT,放課後に家庭訪問が入っている。,Why are you leaving early today?,今日はなぜ早く出るのですか。,今日は家庭訪問があります。,I have a home visit today.,別の言い方,I'm visiting a student's family at home today.
+C215,ALT,1年の復習は3学期に行う。,When do we review the year's work?,1年間の復習はいつしますか。,3学期に復習します。,We review it in the third term.,別の言い方,We'll go over it again during the third term.
+C216,ALT,4時に保護者との個人懇談がある。,Are you available at four?,4時は空いていますか。,4時に個人懇談があります。,I have a parent-teacher meeting at four.,別の言い方,I'm meeting a parent at four.
+C217,ALT,運動会に向けてリレーの練習をしている。,What are they practicing the relay for?,何のためにリレーの練習をしていますか。,運動会のためです。,They're practicing for sports day.,別の言い方,They're getting ready for our sports festival.
+C218,児童,授業の最初に端末を準備させる。,What should we do with our tablets first?,タブレットでまず何をしますか。,タブレットの電源を入れてください。,Please turn on your tablets.,別の言い方,Please switch on your tablets.
+C219,児童,配信したリンクをタップしてもらう。,How do we get to the activity?,どうやって活動のページに行きますか。,リンクをタップしてください。,Tap the link.,別の言い方,"Tap on the link, please."
+C220,児童,共有フォルダにある教材を開かせる。,Which file should we open?,どのファイルを開きますか。,共有フォルダにあるファイルを開いてください。,Open the file in the shared folder.,別の言い方,Open the file you'll find in the shared folder.
+C221,児童,原本に書き込む前に複製させる。,Can we write on the original?,元の用紙に書き込んでいいですか。,ワークシートのコピーを作ってください。,Make a copy of the worksheet.,原本を使ってよいとき,"Yes, you can write directly on it."
+C222,児童,作業内容が消えないように指示する。,I'm finished. Can I close the file?,できました。ファイルを閉じてもいいですか。,作業内容を保存してください。,Please save your work.,別の言い方,"Save your work first, please."
+C223,児童,画面を指しながら課題の提出先を示す。,Where do we turn it in?,どこに提出しますか。,ここに課題を提出してください。,Submit your assignment here.,別の言い方,"Hand in your work here, please."
+C224,児童,エラー画面を一緒に確認する。,I'm getting an error. Can you help?,エラーが出ます。手伝ってくれますか。,画面を見せてもらえますか。,Could you show me your screen?,別の言い方,Can I see your screen?
+C225,児童,タブレットを机に置いて、こちらを向いてほしい。,Do we still need our tablets?,まだタブレットを使いますか。,端末を机に置いて、こちらを向いてください。,"Put your tablets down and face me, please.",もう少し端末を使うとき,"Yes, keep your tablets out for now."
+C226,児童,オンライン授業で音声を確認する。,I just joined the call.,今、通話に入りました。,私の声が聞こえますか。,Can you hear me?,別の言い方,Can you hear my voice clearly?
+C227,児童,発表者の声が聞こえるよう雑音を減らす。,It's a little noisy here. What should I do?,ここは少しうるさいです。どうしたらいいですか。,マイクをミュートにしてください。,Please mute your microphone.,別の言い方,Please turn your microphone off.
+C228,児童,発表する児童のマイクが切れている。,It's my turn. My mic is off.,私の番です。マイクが切れています。,話す前にミュートを解除してください。,Please unmute yourself before you speak.,別の言い方,Turn on your microphone before you start.
+C229,児童,資料を全員に映すことを予告する。,Can you show us the pictures?,絵を見せてくれますか。,今から画面を共有します。,I'll share my screen now.,別の言い方,Let me share my screen.
+C230,児童,画面共有の後に表示を確かめる。,I can see your screen now.,画面が見えました。,スライドが見えますか。,Can you see the slides?,別の言い方,Are the slides visible to you?
+C231,児童,チャットで全員から回答を集める。,Where should we put our answers?,どこに答えを書きますか。,チャットに答えを入力してください。,Type your answer in the chat.,別の言い方,Write your answer in the chat box.
+C232,児童,オンラインで少人数の話し合いに移る。,Can we talk about our ideas in groups?,考えをグループで話してもいいですか。,小グループに分かれて話し合いましょう。,Let's discuss this in breakout rooms.,別の言い方,Let's move into breakout rooms to discuss it.
+C233,児童,接続が切れたら同じリンクで戻れると伝える。,What if I lose my connection?,接続が切れたらどうしたらいいですか。,接続が切れたら、同じリンクから入り直してください。,"If you get disconnected, rejoin using the same link.",別の言い方,Use the same link to come back if you get cut off.
+C234,児童,発表に緊張する児童にペア練習を提案する。,I'm nervous about speaking in front of everyone.,みんなの前で話すのが不安です。,まずペアで練習してもいいですよ。,You can practice with a partner first.,教師と先に練習するなら,Would you like to practice with me first?
+C235,児童,声に出すのが難しければ指さしでも答えられる。,"I know which one it is, but I can't say it.",どれか分かるけれど、言えません。,指さして答えてもいいですよ。,You can point to your answer.,書いても答えられるとき,You can write your answer down.
+C236,児童,考えをまとめている児童のペースを確かめる。,I'm still thinking.,まだ考えています。,考える時間がもう少し必要ですか。,Do you need a little more time to think?,別の言い方,Would a bit more time help?
+C237,児童,説明の後に最初の手順を確かめる。,I think I understand the steps now.,手順が分かったと思います。,最初に何をしますか。,What do we do first?,別の言い方,What's the first step?
+C238,児童,やり方が分からない児童に別の見本を示す。,I'm not sure how to do this.,やり方がよく分かりません。,もう一つ例を見てみましょう。,Let's look at another example.,別の言い方,Let's try one more example together.
+C239,児童,児童の選択について理由を聞く。,I chose the second picture.,2枚目の絵を選びました。,理由も教えてもらえますか。,Could you tell us why?,理由を伝える表現も示すなら,Can you finish this sentence? I chose it because...
+C240,ALT,戸惑う児童のために指示を一つずつ出すよう提案する。,They seem confused by all the steps. Any ideas?,手順が多くて戸惑っているようです。どうしましょうか。,指示を一つずつ出してみませんか。,Could we give one instruction at a time?,別の言い方,How about giving the instructions one at a time?
+C241,ALT,言葉だけで伝わりにくいルールを図で説明してほしい。,How can I make the rules clearer?,もっと分かりやすくルールを説明するにはどうしたらいいですか。,図を使って説明していただけますか。,Could you explain it with a diagram?,別の言い方,Could you use a diagram to show how it works?

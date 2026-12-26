@@ -10,6 +10,8 @@ import shutil
 import subprocess
 import tempfile
 
+from dialogues import attach_dialogues, synthesize
+
 ROOT = Path(__file__).resolve().parents[1]
 VOICE = "Samantha"
 UK_VOICE = "Daniel"
@@ -128,24 +130,30 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--check", action="store_true", help="Validate existing data/audio without network")
     parser.add_argument("--voice", default=VOICE)
+    parser.add_argument("--jobs", type=int, default=1, help="Parallel dialogue voice workers")
     parser.add_argument("--rate", type=int, default=RATE, help="Words per minute")
     args = parser.parse_args()
     data = catalog(voice=args.voice, rate=args.rate)
     output = ROOT
+    jobs = attach_dialogues(data, output)
+    missing = [j for j in jobs if not j[0].is_file() or j[0].stat().st_size <= 1024]
     path = output / "data.json"
     rendered = json.dumps(data, ensure_ascii=False, indent=2) + "\n"
     if args.check:
+        if missing:
+            raise SystemExit(f"Missing or empty audio: {missing[0][0]}")
         if not path.is_file() or path.read_text(encoding="utf-8") != rendered:
             raise SystemExit("data.json is out of date. Run: python scripts/build.py")
         for _, audio, _ in missing_audio(data, output):
             raise SystemExit(f"Missing or empty audio: {audio}")
     else:
         generate(data, output)
+        synthesize(missing, args.jobs)
         temporary = path.with_suffix(".part")
         temporary.write_text(rendered, encoding="utf-8")
         temporary.replace(path)
     count = sum(len(section["sentences"]) for section in data["sections"])
-    print(f"OK: {len(data['sections'])} sections, {count} entries and {count * 2} audio files")
+    print(f"OK: {len(data['sections'])} sections, {count} entries and {count * 2 + len(jobs)} audio files")
 
 
 if __name__ == "__main__":
