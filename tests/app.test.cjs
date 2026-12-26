@@ -19,6 +19,7 @@ async function app(settings = {}, saved = {}, storageBlocked = false) {
       } };
     }
     append(...items) { this.children.push(...items); }
+    get options() { return this.children; }
     get selectedOptions() { return this.children.filter(option => option.value === this.value); }
     replaceChildren(...items) { this.children = items; }
     setAttribute(key, value) { this.attrs[key] = value; }
@@ -31,14 +32,23 @@ async function app(settings = {}, saved = {}, storageBlocked = false) {
   const elements = Object.fromEntries([...fs.readFileSync(path.join(root, 'index.html'), 'utf8').matchAll(/<([a-z-]+)[^>]*\bid="([^"]+)"[^>]*>/g)].map((m) => [m[2], new Element(m[1])]));
   elements.sort.value = 'ordered';
   let now = 0, id = 0, mode = 'ok', release;
-  const preferences = { order: 'ordered', mode: 'challenge', ...settings };
+  const preferences = { mode: 'challenge', limit: '0', ...settings };
+  for (const [, id, body] of fs.readFileSync(path.join(root, 'index.html'), 'utf8').matchAll(/<select id="([^"]+)"[^>]*>([\s\S]*?)<\/select>/g)) {
+    for (const [, value, textContent] of body.matchAll(/<option value="([^"]*)"[^>]*>([^<]*)/g)) {
+      elements[id].append({value,textContent});
+    }
+  }
   const frames = new Map(), timers = new Map(), sources = [];
   const document = { hidden: false, body: new Element('body'), getElementById: (key) => elements[key], createElement: (tag) => new Element(tag),
-    querySelector: (selector) => ({ value: preferences[selector.match(/name="([^"]+)"/)[1]] }),
+    querySelector: selector => {
+      const name = selector.match(/name="([^"]+)"/)[1];
+      return { value: preferences[name], set checked(on) { if (on) preferences[name] = selector.match(/value="([^"]+)"/)[1]; } };
+    },
     addEventListener: (key, cb) => { document[key] = cb; } };
   elements.voice.value = settings.voice ?? 'us';
   elements.speed.value = settings.speed ?? '1';
   elements.delay.value = settings.delay ?? '3';
+  elements.advance.value = settings.advance ?? 'manual';
   class Audio {
     async play() {
       const node = { src: this.src, rate: this.playbackRate, finish: this.onended };
@@ -48,8 +58,9 @@ async function app(settings = {}, saved = {}, storageBlocked = false) {
     }
     pause() { if (sources.length) sources.at(-1).stopped = true; }
   }
-  const context = vm.createContext({ document, window: {}, Audio, console: { error() {} },
+  const context = vm.createContext({ document, window: { scrollTo() {}, addEventListener() {} }, Audio, console: { error() {} },
     localStorage: { getItem: (key) => { if (storageBlocked) throw Error('Blocked'); return saved[key] ?? null; },
+      removeItem: key => { if (storageBlocked) throw Error('Blocked'); delete saved[key]; },
       setItem: (key, value) => { if (storageBlocked) throw Error('Blocked'); saved[key] = value; } },
     confirm: () => true,
     performance: { now: () => now }, AbortSignal,
@@ -104,7 +115,7 @@ async function app(settings = {}, saved = {}, storageBlocked = false) {
   assert.equal(a.sources.at(-1).stopped, true);
   a.run('home()'); await a.step(20000); assert.equal(a.run('phase'), 'setup');
 
-  a = await app(); a.elements.auto.checked = true;
+  a = await app({advance: 'timed'});
   await a.run('start()'); await a.step(0); await a.step(3000);
   await a.step(5000); assert.equal(a.run('index'), 0, 'Wait for actual audio end');
   a.sources.at(-1).finish(); await a.step(1999); assert.equal(a.run('index'), 0);
@@ -145,7 +156,7 @@ async function app(settings = {}, saved = {}, storageBlocked = false) {
   assert.equal(a.run('index'), 0, 'Study has no time limit');
   assert.equal(a.sources.length, 1, 'No latent countdown replays the answer');
   await a.elements.replay.handlers.click(); assert.equal(a.sources.length, 2);
-  a.run('pause()'); assert.equal(a.elements.answer.hidden, true);
+  a.run('pause()'); assert.equal(a.elements.answer.hidden, false);
   await a.run('resume()'); assert.equal(a.elements.answer.hidden, false);
   assert.equal(a.run('phase'), 'answer');
   a.run('next()'); await flush();
@@ -167,14 +178,14 @@ async function app(settings = {}, saved = {}, storageBlocked = false) {
   a.run('home()'); a.preferences.mode = 'study'; await a.run('start()');
   assert.equal(a.elements.timer.hidden, true, 'Changing to study hides the timer again');
 
-  a = await app({ mode: 'study' }); a.elements.auto.checked = true;
+  a = await app({ mode: 'study', advance: 'timed' });
   await a.run('start()'); await a.step(10000);
   assert.equal(a.run('index'), 0);
   a.sources.at(-1).finish(); await a.step(1999); assert.equal(a.run('index'), 0);
   await a.step(1); assert.equal(a.run('index'), 1); assert.equal(a.run('phase'), 'answer');
   a.sources.at(-1).finish(); a.run('pause()'); await a.step(5000);
   assert.equal(a.run('index'), 1, 'Pausing cancels auto advance in study mode');
-  await a.run('resume()'); a.sources.at(-1).finish(); await a.step(2000);
+  await a.run('resume()'); await a.step(2000);
   assert.equal(a.run('index'), 2);
   a.run('index = queue.length - 1'); await a.run('showQuestion()');
   a.sources.at(-1).finish(); await a.step(2000); assert.equal(a.run('phase'), 'complete');
@@ -204,8 +215,9 @@ async function app(settings = {}, saved = {}, storageBlocked = false) {
   assert.equal(JSON.parse(a.saved.history)[key].length, 3, 'Replay, resume and flipping cannot inflate review counts');
   a.run('toggleFavorite()'); assert.equal(JSON.parse(a.saved.favorites).length, 0);
   a.run('next()'); assert.equal(a.run('phase'), 'complete');
-  await a.run('start()'); assert.equal(a.run('phase'), 'setup');
-  assert.equal(a.elements.start.disabled, true, 'Restart refreshes favorites after removal');
+  a.elements.again.click(); assert.equal(a.run('phase'), 'answer', 'Repeat preserves the actual round');
+  a.elements.back.click();
+  assert.equal(a.elements.start.disabled, true, 'Choosing a new round refreshes favorites after removal');
   a.elements.category.value = 'all'; a.elements.search.value = 'Good morning'; a.run('updateSelection()');
   assert.equal(a.run('selected.sentences.length'), 1);
   a.elements.category.value = data.sections[1].id; a.run('updateSelection()');
@@ -290,7 +302,7 @@ async function app(settings = {}, saved = {}, storageBlocked = false) {
   assert.deepEqual(JSON.parse(b.saved['ce-ratings']), {});
   assert.equal(b.run('allSentences.filter(isFavorite).length'),1);
   a = await app({ mode:'study',voice:'off' });
-  a.elements.category.value='04'; a.elements.auto.checked=true; a.run('start()');
+  a.elements.category.value='04'; a.elements.advance.value='timed'; a.run('start()');
   await a.step(6000); await a.step(6000);
   assert.equal(a.run('phase'),'complete');
   assert.equal(a.elements['count-none'].textContent,2);
@@ -332,5 +344,98 @@ async function app(settings = {}, saved = {}, storageBlocked = false) {
   assert.equal(a.document.activeElement,a.elements['setup-title']);
   a = await app({}, a.saved);
   assert.equal(a.elements['letter-keys'].checked,false);
-  console.log('PASS: timing, manual recall, self-rating, retry, import/export, both voices, silent mode, failure recovery, storage and legacy controls');
+
+  for (const [limit, expected] of [['5',5],['10',10],['0',241]]) {
+    a = await app({mode:'study', limit, voice:'off'});
+    a.elements.sort.value = 'random';
+    a.run('start()');
+    assert.equal(a.run('new Set(queue.map(item => item.id)).size'),expected);
+    assert.equal(a.elements['start-label'].textContent,expected+'問で始める');
+  }
+  a = await app({limit:'10', mode:'study', voice:'off', advance:'timed'});
+  a.elements.category.value = '04'; a.run('start()');
+  assert.equal(a.run('queue.length'),2,'Smaller categories do not repeat questions');
+  await a.step(4600);
+  assert.equal(a.elements['advance-clock'].textContent,'2秒');
+  a.elements.explanation.open = true;
+  a.elements.pause.click();
+  assert.equal(a.elements.answer.hidden,false);
+  assert.equal(a.elements.explanation.open,true);
+  assert.equal(a.elements['advance-clock'].hidden,true);
+  await a.step(20000);
+  a.elements.pause.click(); await a.step(1399); assert.equal(a.run('index'),0);
+  await a.step(1); assert.equal(a.run('index'),1);
+  assert.equal(a.elements.explanation.open,false);
+
+  a = await app({mode:'study', advance:'rated', voice:'uk'});
+  a.run('start()'); await flush();
+  a.elements.good.click(); await a.step(12000);
+  assert.equal(a.run('index'),0,'Ratings do not cut off the recording');
+  a.sources.at(-1).finish(); await a.step(1000);
+  assert.equal(a.run('index'),1);
+  a.sources.at(-1).finish(); await a.step(12000);
+  assert.equal(a.run('index'),1,'Waits for rating even after audio finishes');
+  a.elements.hard.click(); await a.step(500); a.elements.good.click();
+  await a.step(999); assert.equal(a.run('index'),1);
+  await a.step(1); assert.equal(a.run('index'),2);
+  a.elements.finish.click(); assert.equal(a.elements['count-good'].textContent,2);
+
+  a = await app({limit:'5', mode:'challenge', delay:'0', voice:'off', speed:'0.75'});
+  a.elements.category.value='01'; a.elements.sort.value='random';
+  a.run('start()');
+  const sequence = a.run('queue.map(x=>x.id).join()');
+  a.elements.show.click(); a.elements.hard.click(); a.elements.next.click();
+  a = await app({},a.saved);
+  assert.equal(a.elements['saved-session'].hidden,false);
+  assert.equal(a.sources.length,0);
+  a.elements.continue.click();
+  assert.equal(a.run('queue.map(x=>x.id).join()'),sequence);
+  assert.equal(a.run('index'),1);
+  assert.equal(a.run('phase'),'thinking');
+  assert.equal(a.elements.answer.hidden,true);
+  assert.equal(a.elements.category.value,'01');
+  assert.equal(a.preferences.limit,'5');
+  assert.equal(a.elements.speed.value,'0.75');
+  a.elements.show.click(); a.elements.good.click();
+  const originalHistory = a.saved.history;
+  a.elements.back.click();
+  a = await app({},a.saved); a.elements.continue.click();
+  assert.equal(a.saved.history,originalHistory,'Resuming does not record a second view');
+  assert.equal(a.elements.good.attrs['aria-pressed'],'true');
+  a.elements.finish.click();
+  assert.equal(a.elements['count-hard'].textContent,1);
+  assert.equal(a.elements['count-good'].textContent,1);
+  assert.equal(a.saved['ce-session-v1'],undefined);
+  a.elements.again.click();
+  assert.equal(a.run('queue.map(x=>x.id).join()'),sequence.split(',').slice(0,2).join());
+  a.elements.show.click(); a.elements.next.click(); a.elements.back.click();
+  a.elements.restart.click(); assert.equal(a.run('index'),0);
+  assert.equal(a.run('shownCount'),0);
+  a.elements.back.click();
+  a.elements.category.value='weak'; a.run('start()');
+  assert.equal(a.run('queue.length'),1);
+  const weakId = a.run('queue[0].id');
+  a.elements.show.click(); a.elements.good.click();
+  a = await app({},a.saved); a.elements.continue.click(); a.elements.next.click();
+  assert.match(a.elements['review-result'].textContent,/復習完了。要復習の1件/);
+  assert.equal(a.elements.review.hidden,true);
+  a.elements.again.click();
+  assert.equal(a.run('queue[0].id'),weakId,'Repeat survives clearing the last weak item');
+  assert.equal(a.run('phase'),'thinking');
+  a.elements.back.click(); assert.equal(a.elements.start.disabled,true);
+  a.elements['reset-history'].click();
+  assert.equal(a.elements['saved-session'].hidden,true);
+  assert.equal(a.saved['ce-session-v1'],undefined);
+
+  a = await app({delay:'5',voice:'off'});
+  a.run('start()'); await a.step(0); await a.step(3000); a.document.hidden=true; a.document.visibilitychange();
+  a = await app({}, a.saved); a.elements.continue.click(); await a.step(0); await a.step(1999);
+  assert.equal(a.run('phase'),'thinking'); await a.step(1);
+  assert.equal(a.run('phase'),'answer');
+  a.saved['ce-session-v1'] = JSON.stringify({...JSON.parse(a.saved['ce-session-v1']),ids:['unknown']});
+  a = await app({}, a.saved);
+  assert.equal(a.elements['saved-session'].hidden,true);
+  assert.equal(a.elements.start.disabled,false);
+  assert.equal(a.elements['storage-notice'].hidden,false);
+  console.log('PASS: short rounds, timers, audio, pause, recovery, self-rating, retry, import/export and legacy records');
 })().catch((error) => { console.error(error); process.exitCode = 1; });
