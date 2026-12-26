@@ -21,6 +21,10 @@ class CatalogTests(unittest.TestCase):
         self.assertEqual(len({path for path, _, _ in jobs}), len(jobs))
         for s in sections:
             scene = s["scene"]
+            guide = scene["guide"]
+            self.assertTrue(all(guide[k].strip() for k in ("label", "goal", "task", "example", "meaning")))
+            self.assertRegex(guide["goal"], r"^(3・4|5・6)年生")
+            self.assertRegex(guide["example"], r"[.!?]$")
             self.assertTrue(3 <= len(scene["turns"]) <= 7)
             self.assertNotEqual(scene["audio"], scene["audioUK"])
             self.assertTrue({t["id"] for t in scene["turns"]} & {c["id"] for c in s["sentences"]})

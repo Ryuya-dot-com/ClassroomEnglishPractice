@@ -13,6 +13,15 @@ async function checkWidth(browser, width, height) {
   page.on("pageerror", error => errors.push(error.message));
   await page.goto(base);
   await page.waitForSelector("#start:enabled");
+  await page.evaluate(() => {
+    const guide = document.getElementById("guide-open");
+    const rect = guide.getBoundingClientRect();
+    const start = document.querySelector(".start-row").getBoundingClientRect();
+    const hit = document.elementFromPoint(rect.left + rect.width / 2, rect.bottom - 2);
+    if (rect.height < 48 || rect.top < 0 || rect.bottom > start.top || !guide.contains(hit)) {
+      throw Error("Guide is obscured on the initial screen");
+    }
+  });
   await page.tap("input[value=response]");
   await page.tap('input[name=limit][value="0"]');
   await page.tap("#play-options summary");
@@ -54,6 +63,23 @@ async function checkWidth(browser, width, height) {
     const select = el("scene-select");
     const ids = Array.from(select.options, opt => opt.value);
     if (ids.length !== 27) throw Error("Missing conversation");
+    const guide = el("guide-select");
+    if (guide.options.length !== 27) throw Error("Wrong number of topics");
+    for (const option of Array.from(guide.options)) {
+      el("guide-open").click();
+      guide.value = option.value;
+      guide.dispatchEvent(new Event("change", {bubbles:true}));
+      const dialog = el("guide-dialog");
+      if (!dialog.open || dialog.scrollWidth > dialog.clientWidth + 1
+          || el("guide-label").textContent !== option.textContent || !el("guide-goal").textContent)
+        throw Error("Guide preview " + guide.value);
+      const preview = el("guide-scene").textContent;
+      if (document.querySelectorAll("#guide-sources a[href^='https://www.mext.go.jp/'][rel~=noreferrer]").length !== 4)
+        throw Error("Missing Ministry resources");
+      el("guide-use").click();
+      if (select.value !== option.value || !preview.startsWith(el("selection").textContent)
+          || !el("practice").hidden || dialog.open) throw Error("Guide selection " + option.value);
+    }
     let total = 0;
     for (const id of ids) {
       select.value = id;
@@ -67,6 +93,13 @@ async function checkWidth(browser, width, height) {
         total++;
       }
       if (el("closing").hidden || !el("goodbye").textContent || el("count-good").textContent !== String(count)) throw Error("No ending " + id);
+      const withTask = Array.from(el("guide-select").options).some(opt => opt.value === id);
+      if (withTask === el("follow-up").hidden) throw Error("Wrong extension task for " + id);
+      if (withTask) {
+        if (el("follow-answer").open || !el("follow-task").textContent || !el("follow-example").textContent
+            || !el("follow-meaning").textContent) throw Error("Extension task missing for " + id);
+        el("follow-answer").open = true;
+      }
       el("choose").click();
     }
     if (total !== 110) throw Error("Wrong conversation total " + total);

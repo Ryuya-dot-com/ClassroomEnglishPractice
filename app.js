@@ -306,7 +306,46 @@ function conversation(section) {
   return {title: scene.title, scene, sceneId: section.id, sentences};
 }
 
-function updateSelection() {
+function showGuide(id) {
+  const section = sections.find(s => s.id === id);
+  const { guide, title, turns } = section.scene;
+  $("guide-select").value = id;
+  $("guide-label").textContent = guide.label;
+  $("guide-goal").textContent = guide.goal;
+  $("guide-scene").textContent = title + "（" + turns.length + "往復）";
+}
+
+$("guide-open").addEventListener("click", () => {
+  stopPreview();
+  const id = isScene() ? selected.sceneId : $("category").value;
+  showGuide(sections.find(s => s.id === id && s.scene.guide)?.id || $("guide-select").value);
+  $("guide-dialog").showModal();
+  $("guide-dialog").scrollTop = 0;
+});
+$("guide-select").addEventListener("change", () => showGuide($("guide-select").value));
+$("guide-use").addEventListener("click", () => {
+  // Let the learner confirm the selection before replacing an interrupted session.
+  const id = $("guide-select").value;
+  $("guide-dialog").close();
+  document.querySelector('input[name="mode"][value="conversation"]').checked = true;
+  $("search").value = "";
+  $("category").value = "all";
+  updateSettings();
+  updateSelection(id);
+  $("scene-select").focus({preventScroll: true});
+  $("scene-field").scrollIntoView({block: "center"});
+});
+
+function followUp(guide) {
+  $("follow-up").hidden = !guide;
+  if (!guide) return;
+  $("follow-answer").open = false;
+  $("follow-task").textContent = guide.task;
+  $("follow-example").textContent = guide.example;
+  $("follow-meaning").textContent = guide.meaning;
+}
+
+function updateSelection(preferredScene) {
   stopPreview();
   const category = $("category").value;
   const section = sections.find(item => item.id === category);
@@ -322,7 +361,7 @@ function updateSelection() {
   const sceneMode = isScene();
   if (sceneMode) {
     const picker = $("scene-select");
-    const last = picker.value;
+    const last = preferredScene || picker.value;
     const matchedIds = new Set(items.map(item => item.id));
     const choices = sections.filter(s => (!section || section === s) &&
       s.scene.turns.some(turn => matchedIds.has(turn.id)));
@@ -342,6 +381,9 @@ function updateSelection() {
     }
     selected = picked ? conversation(picked) : {title:"", sentences:[]};
   }
+  const guide = selected.scene?.guide;
+  $("guide-caption").hidden = !guide;
+  $("guide-caption").textContent = guide ? guide.goal : "";
   const count = sceneMode ? selected.sentences.length : Math.min(Number(choice("limit")) || items.length, items.length);
   $("range").textContent = sceneMode && count ? `${selected.title} · ${count}往復を順番に練習`
     : count ? `${items.length}件から${count}問を出題`
@@ -574,6 +616,9 @@ function reveal() {
   $("phase-label").textContent = responseMode ? "会話の例" : studyMode ? "日本語と英語" : "解答例";
   $("english").textContent = responseMode ? item.reply : item.english;
   $("note").textContent = item.note;
+  const scene = selected.scene || sections.find(s => s.id === item.section).scene;
+  $("teaching-goal").hidden = !scene.turns.some(turn => turn.id === item.id);
+  $("teaching-goal").textContent = "授業のねらいの例　" + scene.guide.goal;
   const showUsage = !responseMode && item.reply !== item.english;
   $("explanation-title").textContent = responseMode ? "別の返し方・解説" : "使い方・解説";
   $("variant").textContent = showUsage ? item.replyJa : item.variant;
@@ -701,6 +746,7 @@ function finish() {
   $("complete-detail").textContent = selected.title + " · " + modes[choice("mode")][0] + " " + shownCount + (isScene() ? "往復" : "件");
   const completed = isScene() && shownCount === queue.length;
   $("closing").hidden = !completed;
+  followUp(completed ? selected.scene.guide : null);
   if (completed) {
     $("goodbye").textContent = selected.scene.closing;
     $("goodbye-ja").textContent = selected.scene.translation;
@@ -899,7 +945,7 @@ $("hint").addEventListener("click", () => {
   fitLine(hintOpen ? "japanese" : "cue", "role");
   saveSession();
 });
-$("search").addEventListener("input", updateSelection);
+$("search").addEventListener("input", () => updateSelection());
 $("retry-line").addEventListener("click", () => playLine(false, "promptAudio"));
 $("answer-audio").addEventListener("click", () => playLine(false,"manualAudio"));
 $("hear-alt").addEventListener("click", () => {
@@ -1058,7 +1104,7 @@ async function init() {
   $("loading").classList.toggle("error", false);
   updateSettings();
   try {
-    const response = await fetch("data.json?v=5", { cache: "no-cache", signal: window.AbortSignal?.timeout?.(15000) });
+    const response = await fetch("data.json?v=6", { cache: "no-cache", signal: window.AbortSignal?.timeout?.(15000) });
     if (!response.ok) throw new Error(`Data HTTP ${response.status}`);
     const data = await response.json();
     sections = data.sections;
@@ -1074,6 +1120,16 @@ async function init() {
       return section.sentences;
     });
     byId = new Map(allSentences.map(item => [item.id,item]));
+    $("guide-select").replaceChildren();
+    for (const section of sections) {
+      if (!section.scene.guide) continue;
+      const option = document.createElement("option");
+      option.value = section.id;
+      option.textContent = section.scene.guide.label;
+      $("guide-select").append(option);
+    }
+    $("guide-select").value = "07";
+    $("guide-open").hidden = false;
     $("quick").hidden = false;
     $("category").replaceChildren();
     for (const [value, title] of [["all", "すべてのカテゴリ"], ["weak", "要復習"], ["favorites", "お気に入り"]]) {

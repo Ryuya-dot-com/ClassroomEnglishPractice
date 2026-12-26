@@ -7,8 +7,8 @@
   <meta name="description" content="授業やALTとの打ち合わせに使う英語241項目。例文確認、日本語からの発話、応答練習、27場面の連続会話に対応しています。">
   <title>授業で使う英語表現の練習 | Classroom English</title>
   <link rel="icon" href="icon.svg?v=5" type="image/svg+xml">
-  <link rel="stylesheet" href="style.css?v=7">
-  <script src="app.js?v=7" defer></script>
+  <link rel="stylesheet" href="style.css?v=8">
+  <script src="app.js?v=8" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">本文へ移動</a>
@@ -97,6 +97,12 @@
             <span class="select"><select id="scene-select"></select><span class="choice" id="scene-select-value" aria-hidden="true"></span></span>
             <small>教師役で順に答えます。相手の台詞は応答例に沿って続きます。</small>
           </label>
+          <p id="guide-caption" class="muted" hidden></p>
+          <button type="button" id="guide-open" aria-haspopup="dialog" aria-controls="guide-dialog" hidden>
+            <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 5c3-1 6-1 9 1 3-2 6-2 9-1v14c-3-1-6-1-9 1-3-2-6-2-9-1Z"/><path d="M12 6v14"/></svg>
+            授業のねらいから選ぶ
+            <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg>
+          </button>
           <label class="row switch-row" id="listen-choice" hidden>
             <span><strong>会話の音声を自動再生</strong><small id="listen-help"></small></span>
             <input type="checkbox" id="listen-auto" role="switch" aria-label="会話の音声を自動再生" aria-describedby="listen-help">
@@ -207,6 +213,7 @@
               <p id="alternative" lang="en"></p>
               <button id="hear-alt" type="button" class="plain">別の例を聞く</button>
               <p id="note"></p>
+              <p id="teaching-goal"></p>
             </details>
           </div>
           <p id="playback-status" role="status"></p>
@@ -288,6 +295,15 @@
           <div><dt id="hard-title">言えなかった</dt><dd id="count-hard"></dd></div>
           <div><dt>未評価</dt><dd id="count-none"></dd></div>
         </dl>
+        <section id="follow-up" aria-labelledby="follow-title" hidden>
+          <h2 id="follow-title">模擬授業でもう一言</h2>
+          <p id="follow-task"></p>
+          <details id="follow-answer" class="explanation">
+            <summary>英語の一例を見る</summary>
+            <p id="follow-example" lang="en"></p>
+            <p id="follow-meaning"></p>
+          </details>
+        </section>
         <div class="actions">
           <button id="review" type="button" class="primary" hidden></button>
           <button id="again" class="secondary" type="button">今回の表現をもう一度練習</button>
@@ -297,6 +313,36 @@
     </section>
     <noscript><p class="error">ブラウザのJavaScriptを有効にしてください。</p></noscript>
   </main>
+  <dialog id="guide-dialog" aria-labelledby="guide-title">
+    <form method="dialog" class="guide-heading">
+      <h2 id="guide-title">授業のねらいから選ぶ</h2>
+      <button class="plain" aria-label="閉じる" autofocus>閉じる</button>
+    </form>
+    <label>模擬授業のテーマ
+      <span class="select"><select id="guide-select"></select><span class="choice" id="guide-label" aria-hidden="true"></span></span>
+    </label>
+    <div aria-live="polite">
+      <p id="guide-goal"></p>
+      <div class="guide-preview">
+        <small>教師役で練習する会話</small>
+        <strong id="guide-scene"></strong>
+      </div>
+    </div>
+    <button id="guide-use" type="button" class="primary">この会話を選ぶ</button>
+    <small>検索と範囲を解除します。練習は次の画面で開始します。</small>
+    <details id="guide-sources" class="explanation">
+      <summary>学習指導要領と授業づくり</summary>
+      <p><strong>現行の学習指導要領</strong></p>
+      <p>3・4年の外国語活動では、動作や教師の支援を手がかりに伝え合います。5・6年の外国語科では、相手の答えに合わせてその場で質問する経験も大切にします。</p>
+      <a href="https://www.mext.go.jp/content/1413522_001.pdf#page=175" target="_blank" rel="noopener noreferrer">外国語活動の目標（3・4年、PDF）</a>
+      <a href="https://www.mext.go.jp/content/1413522_001.pdf#page=158" target="_blank" rel="noopener noreferrer">外国語の目標（5・6年、PDF）</a>
+      <a href="https://www.mext.go.jp/component/a_menu/education/micro_detail/__icsFiles/afieldfile/2019/03/18/1387017_011.pdf" target="_blank" rel="noopener noreferrer">外国語活動・外国語編の解説（PDF）</a>
+      <p><strong>改訂に向けた検討案</strong></p>
+      <p>外国語ワーキンググループでは、伝え合う活動と、それを支える練習の関係が検討されています。ここでは表現を練習した後に、児童の反応に応じて教師の言葉を選び直します。</p>
+      <a href="https://www.mext.go.jp/b_menu/shingi/chukyo/chukyo3/108/mext_02389.html" target="_blank" rel="noopener noreferrer">外国語ワーキンググループ取りまとめ（案）</a>
+      <small>文部科学省の資料を別タブで開きます。学年設定と英語例は教員養成用に作成した一例です。</small>
+    </details>
+  </dialog>
   <dialog id="play-dialog" aria-labelledby="play-heading">
     <h2 id="play-heading">音声・速度・自動送り</h2>
     <div id="dialog-fields"></div>
