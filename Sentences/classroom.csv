@@ -1,264 +1,261 @@
-﻿id,section,section_title,japanese,english,note
-C001,01,授業の始まり,おはようございます。,Good morning.,
-C002,01,授業の始まり,こんにちは。,Hello. / Good afternoon.,
-C003,01,授業の始まり,みなさん、こんにちは。,"Hello, everyone.",
-C004,01,授業の始まり,英語の時間です。,It's time for English class.,
-C005,01,授業の始まり,"元気ですか。
-今日の調子はどうですか。",How are you? / How are you today?,
-C006,01,授業の始まり,準備はいいですか,Are you ready?,
-C007,01,授業の始まり,始めましょう。,Let's begin. / Shall we begin?,
-C008,01,授業の始まり,立ちなさい。,Stand up.,
-C009,01,授業の始まり,座りなさい。,Sit down.,
-C010,02,活動の始まり,ゲームをしましょう。,Let's play a game.,
-C011,02,活動の始まり,歌を歌いましょう。,Let's sing a song.,
-C012,02,活動の始まり,[テキスト/ワークシート]を取り出しなさい。,Take out your [textbook/worksheet].,
-C013,03,活動中,こちらに来なさい,Come here.,
-C014,03,活動中,ペアになりなさい。,Make pairs. / Get into pairs.,
-C015,03,活動中,円になりなさい。,Make a circle.,
-C016,03,活動中,あなたの番です。,It's your turn. / You're next.,
-C017,03,活動中,質問はありますか。,Do you have any questions?,
-C018,04,聞く活動,(CDを)聞きなさい。,Listen (to the CD).,
-C019,04,聞く活動,よく聞いて、点と点を線で結びなさい。,Listen carefully and connect the dots.,
-C020,05,指示,手伝ってくれますか。,Can you help me?,
-C021,05,指示,テキストの6ページを開きなさい,Open your textbook to page six.,
-C022,05,指示,絵を指差しなさい。,Point at the picture.,
-C023,05,指示,もう一度言ってください,Pardon me? / Could you say that again?,
-C024,05,指示,[大きな声で/ゆっくり] 話しなさい,Speak more [loudly/slowly].,
-C025,05,指示,[私/相手]を見なさい。,Look at [me/your partner].,
-C026,05,指示,手を挙げなさい。,Raise your hands.,
-C027,05,指示,静かにしなさい。,Be quiet.,
-C028,05,指示,鉛筆を置きなさい。,Put your pencil down.,
-C029,06,授業の終わり,今日はこれで終わります。,That's all for today. / We're finished.,
-C030,06,授業の終わり,片付けなさい。,Put your things away. / Clean up.,
-C031,06,授業の終わり,さようなら。,Goodbye.,
-C032,06,授業の終わり,また[次回]会いましょう,See you [next time].,
-C033,07,ほめる,正解です!,That's right!,
-C034,07,ほめる,よくできました!,Good! / Great! / Good job! / Well done!,
-C035,07,ほめる,素晴らしい!,Wonderful! / Excellent! / Fantastic! / Super! / Perfect!,
-C036,08,励ます,心配しないで。,Don't worry.,
-C037,08,励ます,惜しい!,Close! / Almost!,
-C038,08,励ます,もう一度 [やりなさい/言いなさい]。,[Try/Say] it again. / Once more. / One more time.,
-C039,08,励ます,君ならできるよ。,You can do it.,
-C040,08,励ます,恥ずかしがらないで。,Don't be shy.,
-C041,09,ALTの考えを聞く,クラスのみんなに自己紹介をしてください。,Could you introduce yourself to the class?,
-C042,09,ALTの考えを聞く,"児童にあなたの国と日本との違いや
-同じところを話していただけませんか。","Could you tell the students about the
-differences and similarities between the
-country you're from and Japan?",
-C043,09,ALTの考えを聞く,今日の授業はどうでしたか,How was today's class?,
-C044,09,ALTの考えを聞く,児童にアドバイスしてください。,Please give the students some advice.,
-C045,10,ALTとゲーム等の説明,私たちにゲームのルールを説明してください。,Please explain the rules of the game.,
-C046,10,ALTとゲーム等の説明,スキットをやってみせましょう。,Let's demonstrate the skit to the class.,
-C047,10,ALTとゲーム等の説明,"「ポケットに何を持っていますか」と
-私にたずねてください。","Please ask me the question, ""What do you
-have in your pocket?""",
-C048,10,ALTとゲーム等の説明,あなたはAをしてください。私はBをします,"You'll be A, and I'll be B.",
-C049,10,ALTとゲーム等の説明,やりたい人がいるかたずねてください。,Could you ask for volunteers?,
-C050,10,ALTとゲーム等の説明,ゲームをする2人を選んでください。,Please choose two students for the game.,
-C051,11,ALTに依頼する,もう一度言ってください。,"Say it again, please.",
-C052,11,ALTに依頼する,(もう少し) ゆっくり言ってください。,"(A little more) Slowly, please.",
-C053,11,ALTに依頼する,英語で言ってくれませんか,Could you say that in English?,
-C054,11,ALTに依頼する,黒板に絵を描いてください。,Please draw the picture on the blackboard.,
-C055,11,ALTに依頼する,歩いて回って児童を手伝ってください。,Please walk around and help the students.,
-C056,11,ALTに依頼する,手伝ってくれますか。,Could you help me?,
-C057,11,ALTに依頼する,少し(作業を中断させて)いいですか,May I interrupt you for a moment?,
-C058,12,時間について(ALTへ),時間です。終了しなければなりません。,Time's up. We have to finish now.,
-C059,12,時間について(ALTへ),あと5分あります。,We have five more minutes.,
-C060,12,時間について(ALTへ),十分な時間はありません。,We don't have enough time.,
-C061,13,スケジュール(打ち合わせ),A小学校に9時に来てください。,"Please come to A Elementary School by
-9 o'clock.",
-C062,13,スケジュール(打ち合わせ),今日のスケジュールを変更しました。,Today's schedule has changed.,
-C063,13,スケジュール(打ち合わせ),今日は4時間授業があります。,You have four classes today.,
-C064,13,スケジュール(打ち合わせ),2、3、5、6時間目に授業があります。,"You have classes in the second, third, fifth
-and sixth periods.",
-C065,13,スケジュール(打ち合わせ),[6年生/6年2組]の授業は2時間目です。,"[Grade six/Grade six, class two] will be in
-the second period.",
-C066,13,スケジュール(打ち合わせ),今日の授業は40分です。,The classes are forty minutes long today.,
-C067,13,スケジュール(打ち合わせ),10分後に授業が始まります。,The class will start in ten minutes.,
-C068,13,スケジュール(打ち合わせ),12時25分に授業が終わります,The class will finish at twelve twenty-five.,
-C069,13,スケジュール(打ち合わせ),これが [今年/今月] のスケジュールです。,This is the schedule for this [year/month].,
-C070,14,場所(打ち合わせ),今日は図書室で授業をします。,"Today, we will have class in the library.",
-C071,14,場所(打ち合わせ),今日は児童を外に連れて行きましょう。,Let's take the students outside today.,
-C072,15,授業計画(打ち合わせ),これは5年生のカリキュラムです。,This is the curriculum for the fifth grade.,
-C073,15,授業計画(打ち合わせ),これは今日の指導案です。,This is today's lesson plan.,
-C074,15,授業計画(打ち合わせ),この単元では [色/買い物] について学びます。,"The students are going to learn about
-[colors/shopping] in this unit.",
-C075,15,授業計画(打ち合わせ),児童にこれらの基本表現を使ってほしいです。,"We want the students to use these basic
-phrases.",
-C076,15,授業計画(打ち合わせ),「はい、どうぞ」という表現を教えたいのですが。,"I'd like to teach the phrase, ""Here you are.""",
-C077,15,授業計画(打ち合わせ),"この単元の最後には自己紹介ができるように
-なってほしいです。","At the end of this unit we want the students
-to be able to introduce themselves.",
-C078,15,授業計画(打ち合わせ),"児童は世界中の伝統的な衣装について
-学びたいと思っています。","The students would like to learn about
-traditional clothes from around the world.",
-C079,15,授業計画(打ち合わせ),これらの単語を「使いたい/教えたい」です,I want to [use/teach] these words.,
-C080,15,授業計画(打ち合わせ),児童はこれらの単語を知っています。,The students know these words.,
-C081,15,授業計画(打ち合わせ),"児童はこれらの単語を知りません。
-新出単語です。","The students don't know these words.
-These are new words.",
-C082,15,授業計画(打ち合わせ),どう綴るのですか。,How do you spell it?,
-C083,15,授業計画(打ち合わせ),どう発音するのですか。,How do you pronounce it?,
-C084,15,授業計画(打ち合わせ),"児童は “What animals do you like?""
-""I like dogs.”の表現を学んでいます。","The students are learning the expressions,
-""What animals do you like?"" ""I like dogs.""",
-C085,15,授業計画(打ち合わせ),"あなたの国の動物について
-話してもらえませんか。","Could you talk about animals found in your
-country?",
-C086,15,授業計画(打ち合わせ),動物の名前を使ったゲームを知っていますか。,Do you know any games using animal names?,
-C087,15,授業計画(打ち合わせ),動物の歌を知っていますか。,Do you know any songs about animals?,
-C088,15,授業計画(打ち合わせ),何か提案はありませんか。,Do you have any suggestions?,
-C089,15,授業計画(打ち合わせ),一緒にクイズをしましょう。,Let's do the quiz together.,
-C090,15,授業計画(打ち合わせ),"児童に [会話/対話] のモデルを
-やって見せます。","We will show the students a model of the
-[conversation/dialog].",
-C091,15,授業計画(打ち合わせ),歌った後、ゲームをしたいです,"After the song, I want to play a game.",
-C092,15,授業計画(打ち合わせ),"サイモン・セズ・ゲームをした後、
-歌を歌いましょう。","After playing Simon Says, let's sing a song.",
-C093,15,授業計画(打ち合わせ),"私がピアノを弾いている間、
-児童と歌を歌ってくれませんか。","While I am playing the piano, could you
-sing with the students?",
-C094,15,授業計画(打ち合わせ),"あなたがサイモン・セズ・ゲームをしている間
-私は歌の用意をします。","While you are playing Simon Says,
-I will get the music ready.",
-C095,15,授業計画(打ち合わせ),この方法でゲームをしてみましょう。,Maybe we can play the game this way.,
-C096,16,授業評価(打ち合わせ),今日の授業についてどう思いましたか。,What did you think of today's lesson?,
-C097,16,授業評価(打ち合わせ),"今日の授業は「とてもよかった/
-そんなによくなかった」です。","Today's lesson was [very good/
-not so good].",
-C098,16,授業評価(打ち合わせ),もっと(児童に)ゆっくり話す必要があります。,You need to speak more slowly (to the students).,
-C099,16,授業評価(打ち合わせ),"もう少し [ゆっくり/大きな声で]
-言っていただけませんか。","Could you speak [more slowly/in a louder
-voice]?",
-C100,16,授業評価(打ち合わせ),もう少し簡単な英語で言っていただけませんか,Could you speak in simpler English?,
-C101,16,授業評価(打ち合わせ),よいアイディアですが･･･。,"That's a good idea, but...",
-C102,16,授業評価(打ち合わせ),はっきりとはわかりません。,I'm not sure.,
-C103,16,授業評価(打ち合わせ),大丈夫です。,No problem.,
-C104,16,授業評価(打ち合わせ),なるほど。,I see.,
-C105,16,授業評価(打ち合わせ),ゲームを変えた方がよいと思います。,I think we should change the game.,
-C106,16,授業評価(打ち合わせ),5年生にとってはよくないと思います。,I don't think it's good for the fifth graders.,
-C107,16,授業評価(打ち合わせ),6年生にとってはその方がよいと思います。,I think it's better for the sixth graders.,
-C108,16,授業評価(打ち合わせ),"授業をもっとよくするための提案は
-ありませんか。","Do you have any suggestions to make the
-class better?",
-C109,17,次時以降(打ち合わせ),これは次の時間の指導案です。,This is the lesson plan for the next class.,
-C110,17,次時以降(打ち合わせ),次の時間では新しい活動を始めます。,We will start a new activity in the next class.,
-C111,17,次時以降(打ち合わせ),"次の時間はいろいろな言葉での挨拶について
-学びます。","In the next class, we will learn about
-greetings in many languages.",
-C112,18,教材作成(打ち合わせ),"コンピュータでワークシートを
-作ってくださいませんか。","Could you make a worksheet on the
-computer?",
-C113,18,教材作成(打ち合わせ),このワークシートをコピーしていいですか。,May I make copies of this worksheet?,
-C114,18,教材作成(打ち合わせ),コンピュータにデータを入力しましょう。,Let's put the data into the computer.,
-C115,18,教材作成(打ち合わせ),"あなたのUSBメモリースティックを使う前に
-(このように) ウイルスチェックをしてください","Please do a virus check (like this) before
-you use your USB memory stick.",
-C116,18,教材作成(打ち合わせ),練習用のビデオを作りましょう。,Let's make a practice video.,
-C117,18,教材作成(打ち合わせ),絵カードを作らなければなりません。,We need to make picture cards.,
-C118,19,授業以外(打ち合わせ),児童と一緒に昼食を食べられますか。,Could you have lunch with the students?,
-C119,19,授業以外(打ち合わせ),この児童には特別な支援が必要です。,This student has special needs.,
-C120,19,授業以外(打ち合わせ),"この児童は[自閉症です/耳に障害があります/
-目に障害があります]。","This student has [autism/trouble hearing/
-trouble seeing].",
-C121,20,教材・教具,テキスト,textbook,
-C122,20,教材・教具,DVDプレーヤー,DVD player,
-C123,20,教材・教具,ワークシート,worksheet,
-C124,20,教材・教具,OHC,overhead camera,
-C125,20,教材・教具,絵カード,picture card,
-C126,20,教材・教具,液晶プロジェクター,projector,
-C127,20,教材・教具,絵本,picture book,
-C128,20,教材・教具,パソコン,PC/personal computer,
-C129,20,教材・教具,サイコロ,dice,
-C130,20,教材・教具,タブレットパソコン,tablet,
-C131,20,教材・教具,指人形,[finger/hand] puppet,
-C132,20,教材・教具,USBケーブル,USB cable,
-C133,20,教材・教具,指導案,lesson plan,
-C134,20,教材・教具,USBメモリースティック,USB memory stick,
-C135,20,教材・教具,テープレコーダー,cassette-tape recorder,
-C136,20,教材・教具,デジタル教科書,digital textbook,
-C137,20,教材・教具,CDプレーヤー,CD player,
-C138,20,教材・教具,デジタル絵本,digital picture book,
-C139,20,教材・教具,ビデオデッキ,VCR/video cassette recorder,
-C140,20,教材・教具,電子黒板,electronic whiteboard,
-C141,21,科目,国語,Japanese,
-C142,21,科目,外国語活動,foreign language activities,
-C143,21,科目,社会,social studies,
-C144,21,科目,総合的な学習の時間,period for integrated study,
-C145,21,科目,算数,math/mathematics,
-C146,21,科目,道徳,moral education,
-C147,21,科目,理科,science,
-C148,21,科目,特別活動,special activities,
-C149,21,科目,音楽,music,
-C150,21,科目,クラブ活動,club activities,
-C151,21,科目,図画工作,arts and crafts,
-C152,21,科目,委員会活動,student committee activities,
-C153,21,科目,体育,P.E./physical education,
-C154,21,科目,係活動,class monitor duties,
-C155,21,科目,家庭,home economics,
-C156,21,科目,学級会,homeroom,
-C157,21,科目,英語,English,
-C158,21,科目,児童会,student council,
-C159,22,部屋・場所,教室,classroom,
-C160,22,部屋・場所,会議室,meeting room,
-C161,22,部屋・場所,理科室,science room,
-C162,22,部屋・場所,倉庫,storage room,
-C163,22,部屋・場所,音楽室,music room,
-C164,22,部屋・場所,トイレ,restroom/washroom,
-C165,22,部屋・場所,コンピュータ室,computer room,
-C166,22,部屋・場所,男子トイレ,boys' room,
-C167,22,部屋・場所,家庭科室,cooking room,
-C168,22,部屋・場所,女子トイレ,girls' room,
-C169,22,部屋・場所,図書室,library,
-C170,22,部屋・場所,手洗い場,hand washing [area/sink],
-C171,22,部屋・場所,体育館,gym,
-C172,22,部屋・場所,廊下,hallway,
-C173,22,部屋・場所,運動場,playground,
-C174,22,部屋・場所,階段,stairs,
-C175,22,部屋・場所,プール,swimming pool,
-C176,22,部屋・場所,屋上,rooftop,
-C177,22,部屋・場所,中庭,courtyard,
-C178,22,部屋・場所,1階,first floor,
-C179,22,部屋・場所,保健室,nurse's office,
-C180,22,部屋・場所,2階,second floor,
-C181,22,部屋・場所,放送室,broadcasting room,
-C182,22,部屋・場所,玄関,entrance,
-C183,22,部屋・場所,職員室,teachers' office,
-C184,22,部屋・場所,駐車場,parking lot,
-C185,22,部屋・場所,校長室,principal's office,
-C186,22,部屋・場所,掲示板,notice board/bulletin board,
-C187,23,職員,校長,principal,
-C188,23,職員,英語指導助手,"ALT/Assistant Language
-Teacher",
-C189,23,職員,教頭/副校長,vice principal,
-C190,23,職員,学校事務員,school secretary,
-C191,23,職員,教師,teacher,
-C192,23,職員,教育委員会,board of education,
-C193,23,職員,養護教諭,school nurse,
-C194,23,職員,指導主事,supervisor of school education,
-C195,24,学校行事,(教師の)朝会,"morning meeting for
-teachers",
-C196,24,学校行事,文化祭,Cultural Festival,
-C197,24,学校行事,(児童の)朝会,morning assembly,
-C198,24,学校行事,創立記念日,School Foundation Day,
-C199,24,学校行事,職員会議,staff meeting,
-C200,24,学校行事,遠足,field trip,
-C201,24,学校行事,休み時間,recess,
-C202,24,学校行事,修学旅行,school trip,
-C203,24,学校行事,始業式,Opening Ceremony,
-C204,24,学校行事,授業参観,open [school/house],
-C205,24,学校行事,終業式,Closing Ceremony,
-C206,24,学校行事,参観日,"Parent Visitation Day/
-Open Day",
-C207,24,学校行事,入学式,Entrance Ceremony,
-C208,24,学校行事,研究授業,"[observation/demonstration]
-lesson",
-C209,24,学校行事,卒業式,Graduation Ceremony,
-C210,24,学校行事,給食,school lunch,
-C211,24,学校行事,1学期,first term,
-C212,24,学校行事,清掃,cleaning,
-C213,24,学校行事,2学期,second term,
-C214,24,学校行事,家庭訪問,home visit,
-C215,24,学校行事,3学期,third term,
-C216,24,学校行事,個人懇談,parent-teacher meeting,
-C217,24,学校行事,運動会,Sports [Day/Festival],
+﻿id,section,section_title,japanese,english,note,spoken,legacy_japanese
+C001,01,授業の始まり,おはようございます。,Good morning.,"朝のあいさつです。児童全員に呼びかけるときは Good morning, everyone. と言えます。",,
+C002,01,授業の始まり,こんにちは。,Hello. / Good afternoon.,Hello. は時間帯を問わず使えます。Good afternoon. は午後のあいさつです。,,
+C003,01,授業の始まり,みなさん、こんにちは。,"Hello, everyone.","everyone は全員への呼びかけです。グループごとなら Hello, team. も使えます。",,
+C004,01,授業の始まり,英語の時間です。,It's time for English class.,教科名を入れ替えて使えます。活動に移るときは It's time for a game. と言えます。,,
+C005,01,授業の始まり,元気ですか。今日はどうですか。,How are you? / How are you today?,today を加えると、今日の様子を尋ねられます。返事を待ってから次の活動に移ります。,,"元気ですか。
+今日の調子はどうですか。"
+C006,01,授業の始まり,準備はいいですか。,Are you ready?,全員に確認した後、準備に時間が必要な児童には Do you need more time? と聞けます。,,準備はいいですか
+C007,01,授業の始まり,始めましょう。,Let's begin. / Shall we begin?,Let's begin. は開始の合図、Shall we begin? は相手の意向も確かめる言い方です。,,
+C008,01,授業の始まり,立ってください。,Please stand up.,立つ動作を示しながら伝えます。座ったまま参加できる場合は You can stay seated. と添えます。,,立ちなさい。
+C009,01,授業の始まり,座ってください。,Please sit down.,"着席を促す場面です。席に戻る場合は Go back to your seats, please. が使えます。",,座りなさい。
+C010,02,活動の始まり,ゲームをしましょう。,Let's play a game.,ゲームを紹介するときに使います。名前が決まっていれば Let's play bingo. と言えます。,,
+C011,02,活動の始まり,歌を歌いましょう。,Let's sing a song.,曲名を伝える場合は Let's sing の後に曲名を続けます。,,
+C012,02,活動の始まり,[教科書/ワークシート]を出してください。,Take out your [textbook/worksheet].,教科書なら textbook、配布したプリントなら worksheet を選びます。実物を見せると伝わりやすくなります。,,[テキスト/ワークシート]を取り出しなさい。
+C013,03,活動中,こちらに来てください。,"Come here, please.","一人を近くに呼ぶときの表現です。全員を集めるときは Gather around, please. と言えます。",,こちらに来なさい
+C014,03,活動中,ペアになってください。,Get into pairs. / Find a partner.,Get into pairs. は二人組を作る指示です。自分で相手を探すときは Find a partner. が使えます。,,ペアになりなさい。
+C015,03,活動中,円になってください。,Make a circle.,一つの輪を作る指示です。二つの輪に分かれるなら Make two circles. と伝えます。,,円になりなさい。
+C016,03,活動中,あなたの番です。,It's your turn.,今が相手の番です。次の順番を予告するときは You're next. と言います。,,
+C017,03,活動中,質問はありますか。,Do you have any questions?,質問を受け付けるときに使います。理解を確かめるには What do we do first? など具体的に尋ねます。,,
+C018,04,聞く活動,音声を聞いてください。,Listen to the recording.,"録音した音声を指します。教師の発話を聞いてほしいときは Listen to me, please. と言います。",,(CDを)聞きなさい。
+C019,04,聞く活動,よく聞いて、点と点を線で結んでください。,Listen carefully and connect the dots.,connect the dots は点つなぎの指示です。最初の二点を結んで見せると手順を示せます。,,よく聞いて、点と点を線で結びなさい。
+C020,05,指示,手伝ってくれますか。,Can you help me?,身近な相手への依頼です。何を頼むかは Can you help me with this? のように加えられます。,,
+C021,05,指示,教科書の6ページを開いてください。,Open your textbook to page six.,ページ数を入れ替えて使います。既に本を開いているなら Turn to page six. と言えます。,,テキストの6ページを開きなさい
+C022,05,指示,絵を指さしてください。,Point to the picture.,絵が複数あるなら Point to the dog. のように対象を具体的に伝えます。,,絵を指差しなさい。
+C023,05,指示,もう一度言ってもらえますか。,Could you say that again?,聞き取れなかった部分をもう一度言ってもらう依頼です。もう少しゆっくりなら more slowly を添えます。,,もう一度言ってください
+C024,05,指示,もう少し[大きな声で/ゆっくり]話してください。,Please speak [a little louder/a little more slowly].,声の大きさは louder、話す速さは more slowly で調整を頼みます。,,[大きな声で/ゆっくり] 話しなさい
+C025,05,指示,[私/ペアの相手]の方を向いてください。,Please face [me/your partner].,face は体や顔を相手の方に向けることです。視線を合わせることまでは求めません。,,[私/相手]を見なさい。
+C026,05,指示,手を挙げてください。,"Raise your hand, please.",児童一人ひとりが片手を挙げる場面では、全員への指示でも your hand と言えます。,,手を挙げなさい。
+C027,05,指示,静かにしてください。,"Quiet, please.",短い合図です。何をしてほしいかを示すなら Let's listen to our classmates. と言えます。,,静かにしなさい。
+C028,05,指示,鉛筆を置いてください。,Put your pencil down.,書く作業を止めるときの合図です。続きを書いてよいときは You can keep writing. と伝えます。,,鉛筆を置きなさい。
+C029,06,授業の終わり,今日はこれで終わります。,That's all for today. / We're finished.,授業を終える合図です。That's all for today. は今日の範囲が終わったことを伝えます。,,
+C030,06,授業の終わり,片付けてください。,Put your things away. / Clean up.,Put your things away. は自分の物をしまう指示です。Clean up. は周りの片付けも含みます。,,片付けなさい。
+C031,06,授業の終わり,さようなら。,Goodbye.,"別れのあいさつです。日常的な場面では Bye, everyone. も使えます。",,
+C032,06,授業の終わり,また次回会いましょう。,See you next time.,次に会う日が決まっていれば See you on Friday. のように曜日を伝えます。,,また[次回]会いましょう
+C033,07,ほめる,正解です!,That's right!,答えの内容が合っていることを伝えます。続けて How did you know? と理由を尋ねられます。,,
+C034,07,ほめる,よくできました!,Good! / Great! / Good job! / Well done!,一つ選んで使います。I could hear every word. など、よかった点を具体的に加えられます。,,
+C035,07,ほめる,素晴らしい!,Wonderful! / Excellent! / Fantastic! / Super! / Perfect!,強くほめる表現です。Perfect! は特に、求めていたことがすべてできたときに使えます。,,
+C036,08,励ます,心配しないで。,Don't worry.,失敗を心配している相手に使います。We can try again. と添えると次の行動を示せます。,,
+C037,08,励ます,惜しい!,Close! / Almost!,正解に近い場合の声かけです。続けてヒントを一つ出すと再挑戦しやすくなります。,,
+C038,08,励ます,もう一度[やって/言って]みましょう。,Let's [try it/say it] again.,活動をやり直すなら try it、言葉を繰り返すなら say it を選びます。,,もう一度 [やりなさい/言いなさい]。
+C039,08,励ます,君ならできるよ。,You can do it.,挑戦を後押しする言葉です。必要に応じて Let's do it together. と支援も提案できます。,,
+C040,08,励ます,ゆっくりでいいですよ。,Take your time.,答えを急がなくてよいと伝えます。相手を恥ずかしがり屋と決めつけずに待つ表現です。,,恥ずかしがらないで。
+C041,09,ALTの考えを聞く,クラスのみんなに自己紹介をしてください。,Could you introduce yourself to the class?,ALTにクラス全体への自己紹介を頼む表現です。時間の目安は in a minute or two と添えられます。,,
+C042,09,ALTの考えを聞く,出身の国と日本の共通点や違いを児童に話していただけますか。,Could you tell the students about the differences and similarities between the country you're from and Japan?,出身地の話を頼む前に、どの地域や経験について話したいかを本人に確認します。,,"児童にあなたの国と日本との違いや
+同じところを話していただけませんか。"
+C043,09,ALTの考えを聞く,今日の授業はどうでしたか。,How was today's class?,授業直後に感想を尋ねる短い問いです。活動に絞るなら How was the game? と聞けます。,,今日の授業はどうでしたか
+C044,09,ALTの考えを聞く,児童にアドバイスしてください。,Please give the students some advice.,助言の対象を絞るなら some advice on pronunciation のように on の後に内容を続けます。,,
+C045,10,ALTとゲーム等の説明,ゲームのルールを説明してください。,Please explain the rules of the game.,説明する相手を加える場合は explain the rules to the students の語順を使います。,,私たちにゲームのルールを説明してください。
+C046,10,ALTとゲーム等の説明,スキットをやってみせましょう。,Let's demonstrate the skit to the class.,短い劇を二人で実演する提案です。読み合わせだけなら Let's read through the script. と言えます。,,
+C047,10,ALTとゲーム等の説明,「ポケットに何が入っていますか」と私にたずねてください。,"Please ask me, “What do you have in your pocket?”",引用部分がALTに言ってほしい質問です。先に自分が答える役だと伝えておきます。,"Please ask me, What do you have in your pocket?","「ポケットに何を持っていますか」と
+私にたずねてください。"
+C048,10,ALTとゲーム等の説明,あなたはA役をお願いします。私はB役をします。,"You'll be A, and I'll be B.",台本の役割分担を伝えます。相手に選んでもらうなら Which part would you like? と尋ねます。,,あなたはAをしてください。私はBをします
+C049,10,ALTとゲーム等の説明,やりたい人がいるかたずねてください。,Could you ask for volunteers?,この場面の volunteers は自分からやってみたい人です。児童には Who wants to try? と聞けます。,,
+C050,10,ALTとゲーム等の説明,ゲームをする2人を選んでください。,Please choose two students for the game.,人数に応じて two を変えます。立候補した人から選ぶ場合は from the volunteers と加えます。,,
+C051,11,ALTに依頼する,もう一度言ってください。,"Could you repeat that, please?",聞き取れなかった言葉を繰り返してもらう丁寧な依頼です。that は直前の発言を指します。,,
+C052,11,ALTに依頼する,もう少しゆっくり言っていただけますか。,Could you say that a little more slowly?,a little を添えて、話す速度を少し落としてほしいと依頼しています。,,(もう少し) ゆっくり言ってください。
+C053,11,ALTに依頼する,英語で言ってもらえますか。,Could you say that in English?,that は今話題にしている言葉や内容を指します。表現を尋ねる場合は How do you say this in English? も使えます。,,英語で言ってくれませんか
+C054,11,ALTに依頼する,黒板に絵を描いてください。,Please draw the picture on the blackboard.,どの絵を描くか共有できている場合の表現です。自由に一枚描いてもらうなら a picture を使います。,,
+C055,11,ALTに依頼する,教室を回って児童を手伝ってください。,Please walk around and help the students.,教室内を巡回しながら支援してもらう依頼です。担当の列やグループも伝えられます。,,歩いて回って児童を手伝ってください。
+C056,11,ALTに依頼する,手伝ってくれますか。,Could you help me?,Could you ...? で丁寧に依頼します。続けて I need a hand with these cards. など、内容を伝えます。,,
+C057,11,ALTに依頼する,作業中にすみません。今、少しいいですか。,Sorry to interrupt. Do you have a moment?,作業中の相手に、今話せるか確認します。後でよければ It can wait. と付け加えます。,,少し(作業を中断させて)いいですか
+C058,12,時間について(ALTへ),時間です。終了しなければなりません。,Time's up. We have to finish now.,Time's up. は制限時間が終わった合図です。活動を終わらせる必要も続けて伝えています。,,
+C059,12,時間について(ALTへ),あと5分あります。,We have five more minutes.,残り時間を伝えます。five more minutes は、文脈によって追加の5分を指すこともあります。,,
+C060,12,時間について(ALTへ),十分な時間はありません。,We don't have enough time.,何をする時間が足りないかは enough time to play another game のように続けます。,,
+C061,13,スケジュール(打ち合わせ),A小学校に9時に来てください。,Please come to A Elementary School at 9 o'clock.,at nine は9時に、by nine は9時までに、という違いがあります。A は実際の学校名に置き換えます。,,
+C062,13,スケジュール(打ち合わせ),今日の予定が変わりました。,Today's schedule has changed.,変更があったことを伝える表現です。続けて変更後の時刻や教室を伝えます。,,今日のスケジュールを変更しました。
+C063,13,スケジュール(打ち合わせ),今日は授業が4コマあります。,You have four classes today.,four classes は授業のコマ数です。合計4時間という長さを表すなら four hours と言います。,,今日は4時間授業があります。
+C064,13,スケジュール(打ち合わせ),2、3、5、6時間目に授業があります。,"You have classes in the second, third, fifth and sixth periods.",授業の順番を表すため、two や three ではなく second や third などの序数を使います。,,
+C065,13,スケジュール(打ち合わせ),[6年生/6年2組]の英語の授業は2時間目です。,"[Grade six/Grade six, class two] has English in the second period.","学年全体なら Grade six、組まで示すなら Grade six, class two を使います。",,[6年生/6年2組]の授業は2時間目です。
+C066,13,スケジュール(打ち合わせ),今日の授業は1コマ40分です。,The classes are forty minutes long today.,forty minutes long は一コマの長さです。授業の開始時刻と区別しましょう。,,今日の授業は40分です。
+C067,13,スケジュール(打ち合わせ),10分後に授業が始まります。,The class will start in ten minutes.,in ten minutes は今から10分後です。10分間続くと言うときは for ten minutes を使います。,,
+C068,13,スケジュール(打ち合わせ),12時25分に授業が終わります。,The class will finish at twelve twenty-five.,時刻を数字の順に読みます。午後の12時25分と明示するなら p.m. を添えます。,,12時25分に授業が終わります
+C069,13,スケジュール(打ち合わせ),これが [今年/今月] のスケジュールです。,This is the schedule for this [year/month].,年間予定には year、月間予定には month を選びます。,,
+C070,14,場所(打ち合わせ),今日は図書室で授業をします。,"Today, we will have class in the library.",授業の場所を案内します。教室変更なら in the library instead of our classroom と言えます。,,
+C071,14,場所(打ち合わせ),今日は児童を外に連れて行きましょう。,Let's take the students outside today.,屋外での活動を提案します。校庭に限定するなら outside を to the playground に替えます。,,
+C072,15,授業計画(打ち合わせ),これは5年生のカリキュラムです。,This is the curriculum for the fifth grade.,curriculum は教育課程や学習内容全体を指します。1回分の授業の計画は lesson plan です。,,
+C073,15,授業計画(打ち合わせ),これは今日の指導案です。,This is today's lesson plan.,その日の授業の流れを共有するときに使います。該当箇所を示しながら説明します。,,
+C074,15,授業計画(打ち合わせ),この単元では [色/買い物] について学びます。,The students are going to learn about [colors/shopping] in this unit.,単元で取り上げるテーマを about の後に入れます。例は色と買い物です。,,
+C075,15,授業計画(打ち合わせ),児童にこれらの基本表現を使ってほしいです。,We want the students to use these basic phrases.,want の後に、誰に何をしてほしいかを the students to use ... の順で示します。,,
+C076,15,授業計画(打ち合わせ),「はい、どうぞ」という表現を教えたいのですが。,"I'd like to teach the phrase, ""Here you are.""",Here you are. は物を手渡すときの表現です。引用部分を教えたい言い回しに置き換えます。,"I'd like to teach the phrase, Here you are.",
+C077,15,授業計画(打ち合わせ),この単元の最後には自己紹介ができるようになってほしいです。,At the end of this unit we want the students to be able to introduce themselves.,単元の目標を伝えます。be able to の後に児童ができるようになる行動を置きます。,,"この単元の最後には自己紹介ができるように
+なってほしいです。"
+C078,15,授業計画(打ち合わせ),児童は世界中の伝統的な衣装について学びたいと思っています。,The students would like to learn about traditional clothes from around the world.,would like to は児童の希望を伝えます。教師の指導目標と区別して使います。,,"児童は世界中の伝統的な衣装について
+学びたいと思っています。"
+C079,15,授業計画(打ち合わせ),これらの単語を[使いたい/教えたい]です。,I want to [use/teach] these words.,授業中に使う場合は use、学習対象として教える場合は teach を選びます。,,これらの単語を「使いたい/教えたい」です
+C080,15,授業計画(打ち合わせ),児童はこれらの単語を知っています。,The students know these words.,既に知っている語彙を示します。児童が自力で使えるかどうかは別に確認します。,,
+C081,15,授業計画(打ち合わせ),児童はこれらの単語を初めて学びます。,These words are new to the students.,new to the students は、児童にとって初めての内容という意味です。,,"児童はこれらの単語を知りません。
+新出単語です。"
+C082,15,授業計画(打ち合わせ),どう綴るのですか。,How do you spell it?,つづりを一文字ずつ確認したいときの質問です。it を単語に置き換えることもできます。,,
+C083,15,授業計画(打ち合わせ),どう発音するのですか。,How do you pronounce it?,発音の見本を聞きたいときに使います。文字を示して this word と言っても伝わります。,,
+C084,15,授業計画(打ち合わせ),児童は「好きな動物は何ですか」「犬が好きです」という表現を学んでいます。,The students are learning “What animals do you like?” and “I like dogs.”,質問と返答を一組で紹介しています。実演では二人で役割を分けます。,"The students are learning, What animals do you like? And, I like dogs.","児童は “What animals do you like?""
+""I like dogs.”の表現を学んでいます。"
+C085,15,授業計画(打ち合わせ),出身の国にいる動物について話してもらえますか。,Could you talk about animals found in your country?,動物の話を依頼します。地域を限定したい場合は in your area も使えます。,,"あなたの国の動物について
+話してもらえませんか。"
+C086,15,授業計画(打ち合わせ),動物の名前を使ったゲームを知っていますか。,Do you know any games using animal names?,animal names は動物の名前です。題材を変えるときは colors や numbers に置き換えます。,,
+C087,15,授業計画(打ち合わせ),動物の歌を知っていますか。,Do you know any songs about animals?,about の後に歌の題材を置きます。特定の単語を含む歌なら songs with the word ... と言えます。,,
+C088,15,授業計画(打ち合わせ),何か提案はありませんか。,Do you have any suggestions?,相手の提案を広く求めます。for the next lesson と加えると相談の範囲を絞れます。,,
+C089,15,授業計画(打ち合わせ),一緒にクイズをしましょう。,Let's do the quiz together.,一緒にクイズに取り組む提案です。クイズを作る場合は make a quiz を使います。,,
+C090,15,授業計画(打ち合わせ),児童に会話の見本を見せます。,We'll model the conversation for the students.,model はここでは動詞で、児童がまねできるように実演することです。,,"児童に [会話/対話] のモデルを
+やって見せます。"
+C091,15,授業計画(打ち合わせ),歌の後にゲームをしたいです。,"After the song, I want to play a game.",活動の順序を相談します。相手に提案する形なら How about a game after the song? と言えます。,,歌った後、ゲームをしたいです
+C092,15,授業計画(打ち合わせ),サイモン・セズ・ゲームをした後、歌を歌いましょう。,"After playing Simon Says, let's sing a song.",after の直後に動作を置く場合は playing の形を使います。Simon Says はゲームの名前です。,,"サイモン・セズ・ゲームをした後、
+歌を歌いましょう。"
+C093,15,授業計画(打ち合わせ),私がピアノを弾いている間、児童と歌を歌ってくれませんか。,"While I am playing the piano, could you sing with the students?",while で同時に行う二つの動作をつなぎ、ピアノと歌の役割を分けています。,,"私がピアノを弾いている間、
+児童と歌を歌ってくれませんか。"
+C094,15,授業計画(打ち合わせ),あなたがサイモン・セズ・ゲームをしている間に、私が音楽の準備をします。,"While you are playing Simon Says, I will get the music ready.",役割を分担するときの表現です。get ... ready は必要なものを準備するという意味です。,,"あなたがサイモン・セズ・ゲームをしている間
+私は歌の用意をします。"
+C095,15,授業計画(打ち合わせ),この方法でゲームをしてみるのはどうでしょう。,Maybe we can play the game this way.,Maybe we can ... は、ほかの案も受け入れる余地を残した提案です。,,この方法でゲームをしてみましょう。
+C096,16,授業評価(打ち合わせ),今日の授業についてどう思いましたか。,What did you think of today's lesson?,具体的な感想を求める質問です。lesson を pair work に替えるとペア活動に絞れます。,,
+C097,16,授業評価(打ち合わせ),今日の授業は[とてもうまくいきました/あまりうまくいきませんでした]。,Today's lesson [went very well/didn't go so well].,went well は物事がうまく進んだことを表します。理由や改善案も続けて伝えます。,,"今日の授業は「とてもよかった/
+そんなによくなかった」です。"
+C098,16,授業評価(打ち合わせ),次は、児童にもう少しゆっくり話してみませんか。,Could we try speaking a little more slowly to the students next time?,we を使い、二人で試す改善策として提案します。相手個人に頼む場合は Could you ...? が使えます。,,もっと(児童に)ゆっくり話す必要があります。
+C099,16,授業評価(打ち合わせ),もう少し[ゆっくり/大きな声で]言っていただけませんか。,Could you speak [more slowly/in a louder voice]?,速度なら more slowly、声量なら in a louder voice を選びます。どの場面かも伝えると具体的です。,,"もう少し [ゆっくり/大きな声で]
+言っていただけませんか。"
+C100,16,授業評価(打ち合わせ),もう少し簡単な英語で言っていただけませんか。,Could you speak in simpler English?,simpler は語彙や文の構造を分かりやすくすることです。話す速度とは別の依頼です。,,もう少し簡単な英語で言っていただけませんか
+C101,16,授業評価(打ち合わせ),よい考えですね。一つ気になることがあります。,That's a good idea. I have one concern.,提案のよい点を認めた上で、気になる点を一つ取り上げます。続けてその内容を説明します。,,よいアイディアですが･･･。
+C102,16,授業評価(打ち合わせ),はっきりとはわかりません。,I'm not sure.,まだ判断がつかないときの表現です。Let me check. と続けると、確認する意思を伝えられます。,,
+C103,16,授業評価(打ち合わせ),大丈夫です。,No problem.,依頼を快く受けたり、お礼に応じたりするときに使います。体調が大丈夫という意味なら I'm fine. です。,,
+C104,16,授業評価(打ち合わせ),なるほど。,I see.,相手の説明を理解したことを伝えます。賛成を明示するなら I agree. と言います。,,
+C105,16,授業評価(打ち合わせ),ゲームを変えた方がよいと思います。,I think we should change the game.,change the game はゲームの変更です。ルールだけ変えるなら change the rules と言います。,,
+C106,16,授業評価(打ち合わせ),5年生には少し難しいかもしれません。,It might be a bit difficult for the fifth graders.,難しさを断定せずに伝えます。どの部分を簡単にするとよいかも提案できます。,,5年生にとってはよくないと思います。
+C107,16,授業評価(打ち合わせ),6年生にとってはその方がよいと思います。,I think it's better for the sixth graders.,better は二つの案を比べるときに使います。it がどの案かを示して話します。,,
+C108,16,授業評価(打ち合わせ),授業をもっとよくするための提案はありませんか。,Do you have any suggestions to make the class better?,授業全体の改善案を尋ねます。活動に絞る場合は the class を the activity に替えます。,,"授業をもっとよくするための提案は
+ありませんか。"
+C109,17,次時以降(打ち合わせ),これは次の時間の指導案です。,This is the lesson plan for the next class.,次の授業の指導案を共有するときに使います。next class は次に行う授業を指します。,,
+C110,17,次時以降(打ち合わせ),次の時間では新しい活動を始めます。,We will start a new activity in the next class.,初めての活動を予告します。活動名が決まっていれば a new activity を具体的な名前に替えます。,,
+C111,17,次時以降(打ち合わせ),次の時間はいろいろな言葉での挨拶について学びます。,"In the next class, we will learn about greetings in many languages.",greetings はあいさつの表現です。使用する言語が決まっていれば言語名を挙げます。,,"次の時間はいろいろな言葉での挨拶について
+学びます。"
+C112,18,教材作成(打ち合わせ),ワークシートを作っていただけますか。,Could you make a worksheet?,教材作成を依頼します。期限を相談するなら Would Friday work for you? と聞けます。,,"コンピュータでワークシートを
+作ってくださいませんか。"
+C113,18,教材作成(打ち合わせ),このワークシートをコピーしていいですか。,May I make copies of this worksheet?,コピーしてよいか許可を求めます。必要な部数を伝えるなら make thirty copies などと言います。,,
+C114,18,教材作成(打ち合わせ),コンピュータにデータを入力しましょう。,Let's put the data into the computer.,入力先を具体的にする場合は enter the data into the spreadsheet と言えます。,,
+C115,18,教材作成(打ち合わせ),USBメモリーを使う前にウイルスチェックをしてください。,Please scan the USB drive for viruses before you use it.,scan ... for viruses はウイルスの有無を調べることです。機器を示しながら依頼します。,Please scan the U S B drive for viruses before you use it.,"あなたのUSBメモリースティックを使う前に
+(このように) ウイルスチェックをしてください"
+C116,18,教材作成(打ち合わせ),練習用のビデオを作りましょう。,Let's make a practice video.,児童が練習に使う動画を作る提案です。手本を撮るなら Let's record a demonstration. と言えます。,,
+C117,18,教材作成(打ち合わせ),絵カードを作らなければなりません。,We need to make picture cards.,picture cards は絵を見せるカードです。枚数が決まっていれば make ten picture cards と言えます。,,
+C118,19,授業以外(打ち合わせ),児童と一緒に昼食を食べられますか。,Could you have lunch with the students?,昼食への誘いです。参加できるか予定を尋ねるなら Are you free for lunch? も使えます。,,
+C119,19,授業以外(打ち合わせ),この児童には少し手助けが必要です。,This student needs a little extra support.,個別の相談では、必要な支援を具体的に伝えます。例は More time would help. です。,,この児童には特別な支援が必要です。
+C120,19,授業以外(打ち合わせ),この児童には、指示を文字でも示すと伝わりやすいです。,Written instructions help this student follow along.,児童の診断名に頼らず、授業で役立つ具体的な方法を共有する例です。,,"この児童は[自閉症です/耳に障害があります/
+目に障害があります]。"
+C121,20,教材・教具,教科書,textbook,教科書を開く指示は Open your textbook. です。書き込み用の問題集は workbook と呼びます。,,テキスト
+C122,20,教材・教具,DVDプレーヤー,DVD player,DVDを再生する機器です。具体的な操作は Press play. と言えます。,,
+C123,20,教材・教具,ワークシート,worksheet,配布して記入する学習用紙です。Please pass out the worksheets. は配布の依頼です。,,
+C124,20,教材・教具,実物投影機（書画カメラ）,document camera,手元の教材や実物を画面に映す機器です。英国では visualiser とも呼ばれます。,,OHC
+C125,20,教材・教具,絵カード,picture card,絵を示して What's this? と尋ねる活動で使えます。文字のみのカードは word card です。,,
+C126,20,教材・教具,液晶プロジェクター,projector,投影機を広く指します。液晶式と明示する場合は LCD projector と言います。,,
+C127,20,教材・教具,絵本,picture book,絵本を読む活動では Let's read a picture book. と言えます。,,
+C128,20,教材・教具,パソコン,computer / PC,PC は personal computer の略です。ノートパソコンを指定するなら laptop が使えます。,,
+C129,20,教材・教具,サイコロ,dice,サイコロを一つ振る指示は Roll the die. です。複数なら Roll the dice. と言えます。,,
+C130,20,教材・教具,タブレットパソコン,tablet,授業では tablet computer を短く tablet と呼べます。タップする操作は tap です。,,
+C131,20,教材・教具,指人形,finger puppet,指にはめる人形です。手全体を入れて動かす人形は hand puppet と呼び分けます。,,
+C132,20,教材・教具,USBケーブル,USB cable,接続する場合は Plug in the USB cable. と言えます。端子の種類は USB-C などと補います。,,
+C133,20,教材・教具,指導案,lesson plan,一回の授業の目標や手順をまとめたものです。単元全体の計画は unit plan と呼べます。,,
+C134,20,教材・教具,USBメモリー,USB drive,USB flash drive とも言います。ファイルを保存する場合は Save it to the USB drive. が使えます。,U S B drive.,USBメモリースティック
+C135,20,教材・教具,テープレコーダー,cassette-tape recorder,カセットテープを使う録音機です。デジタル式の録音機なら digital voice recorder と言います。,,
+C136,20,教材・教具,デジタル教科書,digital textbook,教科書のデジタル版です。Open your digital textbook. と伝えてからページを指定できます。,,
+C137,20,教材・教具,CDプレーヤー,CD player,CDを再生する機器です。端末上の音声ファイルを再生する場合は Play the audio file. と言います。,,
+C138,20,教材・教具,デジタル絵本,digital picture book,電子版の絵本です。ページをめくる操作は Go to the next page. と伝えられます。,,
+C139,20,教材・教具,ビデオデッキ,VCR/video cassette recorder,VCR はビデオテープ用の機器です。動画ファイルの再生には Play the video. を使います。,,
+C140,20,教材・教具,電子黒板,electronic whiteboard,操作できる電子黒板は interactive whiteboard とも呼ばれます。,,
+C141,21,科目,国語,Japanese,教科名としての Japanese です。日本語の読み書きを扱うことを補うなら Japanese language arts と説明できます。,,
+C142,21,科目,外国語活動,foreign language activities,日本の小学校の「外国語活動」を説明する語です。英語に限定するなら English activities と言えます。,,
+C143,21,科目,社会,social studies,語尾に s が付きます。教科としては Social studies is ... と単数扱いできます。,,
+C144,21,科目,総合的な学習の時間,period for integrated study,時間割を説明するときは、実際に調べるテーマも添えると内容が伝わります。,,
+C145,21,科目,算数,math/mathematics,米国では math、英国では maths もよく使います。mathematics は省略しない形です。,,
+C146,21,科目,道徳,moral education,道徳の授業で何を話し合うかは Today we're talking about kindness. などと説明できます。,,
+C147,21,科目,理科,science,科目名の science と、教室名の science room を区別します。,,
+C148,21,科目,特別活動,special activities,日本の学校での区分を伝える場合は、学級活動や学校行事などの例も添えます。,,
+C149,21,科目,音楽,music,音楽の授業は music class です。We have music today. と時間割を伝えられます。,,
+C150,21,科目,クラブ活動,club activities,小学校のクラブ活動について説明するときは、活動の内容や時間帯も添えます。,,
+C151,21,科目,図画工作,arts and crafts,工作を含む活動の表現です。絵画など美術全般の科目なら art とも言います。,,
+C152,21,科目,委員会活動,student committee activities,学校で担当する委員会の活動です。具体例として library committee は図書委員会を指します。,,
+C153,21,科目,体育,P.E. / physical education,P.E. は physical education の略です。時間割の説明には We have P.E. next. が使えます。,P E. Physical education.,
+C154,21,科目,係の仕事,classroom jobs,学級で分担する仕事を指します。例は watering the plants や handing out worksheets です。,,係活動
+C155,21,科目,家庭,home economics,調理や裁縫などを扱う教科です。調理だけを伝えるなら cooking class と言えます。,,
+C156,21,科目,学級会,class meeting,学級で議題を話し合う会を指します。学級で集まる時間全般を表す場合には homeroom も使います。,,
+C157,21,科目,英語,English,英語の授業は English class です。英語で話す場合には in English を使います。,,
+C158,21,科目,児童会,student council,児童の代表が話し合う組織です。学校ごとに役割が違うため、活動例を添えると伝わります。,,
+C159,22,部屋・場所,教室,classroom,場所を伝えるときは in the classroom、移動なら Let's go back to the classroom. と言えます。,,
+C160,22,部屋・場所,会議室,meeting room,会議の場所を知らせる表現は We'll meet in the meeting room. です。,,
+C161,22,部屋・場所,理科室,science room,実験設備のある部屋なら science lab とも言えます。,,
+C162,22,部屋・場所,倉庫,storage room,教材や用具を保管する部屋です。小さな収納スペースなら storage closet とも言います。,,
+C163,22,部屋・場所,音楽室,music room,音楽の授業をする教室です。Meet me in the music room. と集合場所を指定できます。,,
+C164,22,部屋・場所,トイレ,restroom / toilet,米国では restroom、英国では toilet も使われます。案内する相手に応じて選びます。,,
+C165,22,部屋・場所,コンピュータ室,computer room,コンピュータを複数備えた教室です。computer lab とも呼ばれます。,,
+C166,22,部屋・場所,男子トイレ,boys' room,校内で男子用のトイレを案内する表現です。場所だけ伝えるなら The restroom is over there. とも言えます。,,
+C167,22,部屋・場所,家庭科室,home economics room,家庭科の実習室です。調理専用なら cooking room、裁縫専用なら sewing room と具体化できます。,,
+C168,22,部屋・場所,女子トイレ,girls' room,校内で女子用のトイレを案内する表現です。girls は複数形で、その後にアポストロフィを置きます。,,
+C169,22,部屋・場所,図書室,library,学校の図書室は school library とも言います。図書室内の場所は in the library です。,,
+C170,22,部屋・場所,手洗い場,handwashing area,手を洗う場所全体です。個々の流し台は sink と呼びます。,,
+C171,22,部屋・場所,体育館,gym,gymnasium を短くした言い方です。体育館に集合するなら Let's meet in the gym. と言えます。,,
+C172,22,部屋・場所,廊下,hallway,校内の通路です。英国では corridor も使われます。廊下を歩くよう促すなら Please walk in the hallway. です。,,
+C173,22,部屋・場所,運動場,playground,遊ぶ場所としての校庭です。運動競技用の場所なら sports field が適しています。,,
+C174,22,部屋・場所,階段,stairs,階段を使う場合は Take the stairs. と複数形で言います。一段は step です。,,
+C175,22,部屋・場所,プール,swimming pool,水泳用と明示する場合は swimming pool と言います。プールサイドは poolside です。,,
+C176,22,部屋・場所,屋上,rooftop,建物の屋上です。屋上にいる場合は on the rooftop と言います。,,
+C177,22,部屋・場所,中庭,courtyard,建物に囲まれた屋外スペースを指します。集合場所なら in the courtyard です。,,
+C178,22,部屋・場所,1階,first floor,米国式の階の数え方です。英国式では地上階を ground floor と呼びます。,,
+C179,22,部屋・場所,保健室,nurse's office,米国の学校で使われる呼び方です。学校の保健室の機能を説明するなら health room も使えます。,,
+C180,22,部屋・場所,2階,second floor,米国式で地上階の一つ上です。英国式では同じ階が first floor になるので案内時に確認します。,,
+C181,22,部屋・場所,放送室,broadcasting room,校内放送のための部屋です。放送する内容は school announcements と言えます。,,
+C182,22,部屋・場所,玄関,entrance,正面玄関を指定するときは main entrance と言います。待ち合わせには at the entrance を使います。,,
+C183,22,部屋・場所,職員室,staff room / teachers' room,教職員のための部屋です。日本の学校で教員の机がある仕事場だと説明するときは teachers' office も使えます。,,
+C184,22,部屋・場所,駐車場,parking lot,米国での言い方です。英国では car park がよく使われます。,,
+C185,22,部屋・場所,校長室,principal's office,principal の後の 's は「校長の」を表します。部屋に入る場合は go into the principal's office です。,,
+C186,22,部屋・場所,掲示板,notice board / bulletin board,お知らせを掲示する板です。notice board は英国、bulletin board は米国でよく使われます。,,
+C187,23,職員,校長,principal,学校の責任者です。英国では headteacher という呼び方もあります。,,
+C188,23,職員,外国語指導助手,ALT / Assistant Language Teacher,日本の学校で使う職名の略称です。初めて紹介するときは省略しない名称も伝えます。,A L T. Assistant Language Teacher.,英語指導助手
+C189,23,職員,教頭・副校長,vice principal,校長を補佐する職です。役職名は学校により異なり、deputy headteacher などの表現もあります。,,教頭/副校長
+C190,23,職員,学校事務員,school secretary,事務を担当する職員です。担当業務を限定しない場合は school office staff とも言えます。,,
+C191,23,職員,教師,teacher,担任の先生を指す場合は homeroom teacher や class teacher と言えます。,,
+C192,23,職員,教育委員会,board of education,教育行政の組織を指します。市の教育委員会なら the city's board of education と説明できます。,,
+C193,23,職員,養護教諭,school nurse,学校で健康管理を担う人を示す近い表現です。日本の養護教諭の職務は具体的に補足します。,,
+C194,23,職員,指導主事,supervisor of school education,教育委員会で学校や教員に指導・助言をする役職です。職名に加えて担当を説明すると伝わります。,,
+C195,24,学校行事,教職員の朝の打ち合わせ,morning staff meeting,教職員が朝に集まる打ち合わせです。全校児童の集会なら morning assembly を使います。,,(教師の)朝会
+C196,24,学校行事,文化祭,school festival,学校のお祭り全般を指します。文化活動の発表が中心なら cultural festival とも言えます。,,
+C197,24,学校行事,児童の朝会,morning assembly,児童が朝に集まる会です。全校集会なら school assembly とも言えます。,,(児童の)朝会
+C198,24,学校行事,創立記念日,school anniversary,学校の創立を記念する日です。創立何周年かを加えるなら our school's 50th anniversary のように言います。,,
+C199,24,学校行事,職員会議,staff meeting,教職員が参加する会議です。We have a staff meeting after school. と予定を伝えられます。,,
+C200,24,学校行事,遠足,field trip,学習を目的とする校外活動です。行き先は a field trip to the zoo のように続けます。,,
+C201,24,学校行事,休み時間,recess,米国でよく使う学校の休憩時間です。英国では break time とも言います。,,
+C202,24,学校行事,修学旅行,school trip,学校で行く旅行全般を指します。宿泊する場合は an overnight school trip と言えます。,,
+C203,24,学校行事,始業式,opening ceremony,新学期の始まりを明確にするなら the opening ceremony for the new term と説明します。,,
+C204,24,学校行事,授業参観,class observation by parents,保護者が授業を見る活動です。文章では Parents come to observe a class. とも説明できます。,,
+C205,24,学校行事,終業式,end-of-term ceremony,学期の終わりの式です。卒業を祝う式は graduation ceremony です。,,
+C206,24,学校行事,授業参観日,open day for parents,保護者に授業を公開する日です。行事の内容は Parents can visit classes. と説明できます。,,参観日
+C207,24,学校行事,入学式,entrance ceremony,入学を祝う式です。新入生のための行事であることを伝えると分かりやすくなります。,,
+C208,24,学校行事,研究授業,research lesson,授業研究のために計画し、観察して検討する授業です。実演を見せる公開授業なら demonstration lesson とも言えます。,,
+C209,24,学校行事,卒業式,graduation ceremony,卒業を祝う式です。graduate は動詞としても使えます。,,
+C210,24,学校行事,給食,school lunch,学校で提供される昼食です。給食の時間を強調する場合は lunchtime を使います。,,
+C211,24,学校行事,1学期,first term,三学期制を説明するときは We have three terms. と先に伝えられます。,,
+C212,24,学校行事,清掃,cleaning,学校で児童が清掃する時間なら cleaning time と言えます。当番は cleaning duty です。,,
+C213,24,学校行事,2学期,second term,学期の期間は The second term starts in ... の後に月を入れて説明できます。,,
+C214,24,学校行事,家庭訪問,home visit,教師が家庭を訪問することです。家庭訪問を行う場合は make a home visit と言えます。,,
+C215,24,学校行事,3学期,third term,年度内の三つ目の学期を指します。最後の学期を強調するときは the final term とも言えます。,,
+C216,24,学校行事,個人懇談,parent-teacher meeting,保護者と教師の面談です。一対一であることを示す場合は an individual meeting with a parent と言えます。,,
+C217,24,学校行事,運動会,sports day / sports festival,競技を行う学校行事です。米国の学校の行事を例に説明するなら field day も参考になります。,,
+C218,25,端末の操作・教材の共有,タブレットの電源を入れてください。,Please turn on your tablets.,画面のロックを解除する場合は Unlock your tablets. と伝えます。,,
+C219,25,端末の操作・教材の共有,リンクをタップしてください。,Tap the link.,マウスを使う場合は Click the link. と言います。,,
+C220,25,端末の操作・教材の共有,共有フォルダにあるファイルを開いてください。,Open the file in the shared folder.,ファイル名も伝えると、児童が迷わず探せます。,,
+C221,25,端末の操作・教材の共有,ワークシートのコピーを作ってください。,Make a copy of the worksheet.,元のファイルに直接書き込まず、各自で編集するときに使います。,,
+C222,25,端末の操作・教材の共有,作業内容を保存してください。,Please save your work.,保存した後に閉じる場合は Then close the file. と続けます。,,
+C223,25,端末の操作・教材の共有,ここに課題を提出してください。,Submit your assignment here.,提出先を画面に示して伝えます。手渡しなら Hand it in here. も使えます。,,
+C224,25,端末の操作・教材の共有,画面を見せてもらえますか。,Could you show me your screen?,個別に端末の様子を確認するときの依頼です。,,
+C225,25,端末の操作・教材の共有,端末を机に置いて、こちらを向いてください。,"Put your tablets down and face me, please.",活動を止めて説明を聞いてほしいときに使います。,,
+C226,26,オンライン授業,私の声が聞こえますか。,Can you hear me?,声が途切れる場合は Your audio is cutting out. と伝えます。,,
+C227,26,オンライン授業,マイクをミュートにしてください。,Please mute your microphone.,"発言する人以外に頼むときは Unless you're speaking, と前置きできます。",,
+C228,26,オンライン授業,話す前にミュートを解除してください。,Please unmute yourself before you speak.,個別に知らせる場合は You're on mute. と言えます。,,
+C229,26,オンライン授業,今から画面を共有します。,I'll share my screen now.,共有を終えるときは I'll stop sharing now. と言います。,,
+C230,26,オンライン授業,スライドが見えますか。,Can you see the slides?,共有した内容が相手に見えているかを確認します。,,
+C231,26,オンライン授業,チャットに答えを入力してください。,Type your answer in the chat.,送信を待ってほしいときは Don't send it yet. と続けます。,,
+C232,26,オンライン授業,小グループに分かれて話し合いましょう。,Let's discuss this in breakout rooms.,オンライン会議のグループ用の部屋を breakout rooms と呼びます。,,
+C233,26,オンライン授業,接続が切れたら、同じリンクから入り直してください。,"If you get disconnected, rejoin using the same link.",授業の初めに再入室の方法を説明するときに使います。,,
+C234,27,参加の支援・理解の確認,まずペアで練習してもいいですよ。,You can practice with a partner first.,全員の前で話す前に、リハーサルの機会を設けます。,,
+C235,27,参加の支援・理解の確認,指さして答えてもいいですよ。,You can point to your answer.,発話以外にも、理解したことを示せる選択肢を伝えます。,,
+C236,27,参加の支援・理解の確認,考える時間がもう少し必要ですか。,Do you need a little more time to think?,問いかけた後は、返事を待つ時間を取ります。,,
+C237,27,参加の支援・理解の確認,最初に何をしますか。,What do we do first?,活動の説明後に、最初の手順を児童の言葉で確認します。,,
+C238,27,参加の支援・理解の確認,もう一つ例を見てみましょう。,Let's look at another example.,説明の繰り返しに加えて、別の具体例を示します。,,
+C239,27,参加の支援・理解の確認,理由も教えてもらえますか。,Could you tell us why?,考えを深めたいときの問いかけです。答えを急がせずに待ちます。,,
+C240,27,参加の支援・理解の確認,指示を一つずつ出してみませんか。,Could we give one instruction at a time?,ALTと、児童が活動を始めやすい説明の仕方を相談します。,,
+C241,27,参加の支援・理解の確認,図を使って説明していただけますか。,Could you explain it with a diagram?,ALTに、言葉に視覚的な手がかりを添えてほしいときの依頼です。,,

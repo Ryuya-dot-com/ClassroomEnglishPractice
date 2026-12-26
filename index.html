@@ -4,11 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#244dd8">
-  <meta name="description" content="授業やALTとの打ち合わせで使う英語を、音声と一緒に練習。学習モードと3秒チャレンジで、授業のひと言を身につけましょう。">
-  <title>Classroom English — 授業のひと言を、英語に。</title>
+  <meta name="description" content="授業やALTとの打ち合わせに使う英語の例文と語彙を、場面別に練習できます。音声、使い方の解説、自己評価による復習に対応しています。">
+  <title>授業で使う英語表現の練習 | Classroom English</title>
   <link rel="icon" href="icon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="style.css?v=3">
-  <script src="app.js?v=3" defer></script>
+  <link rel="stylesheet" href="style.css?v=4">
+  <script src="app.js?v=4" defer></script>
 </head>
 <body>
   <header class="header">
@@ -17,49 +17,121 @@
   </header>
   <main>
     <section id="setup" aria-labelledby="setup-title">
-      <div class="intro"><p class="eyebrow">CLASSROOM ENGLISH PRACTICE</p><h1 id="setup-title">授業のひと言を、英語に。</h1><p>初めての表現は「学習」で、英文と音声を確認。<br>慣れてきたら「3秒チャレンジ」で声に出してみましょう。</p></div>
+      <div class="intro">
+        <h1 id="setup-title">授業で使う英語表現の練習</h1>
+        <p>児童への声かけやALTとの打ち合わせで使う表現を、場面別に練習できます。</p>
+      </div>
       <form id="settings">
-        <fieldset class="mode-picker"><legend>練習モード</legend><div class="segmented"><label><input type="radio" name="mode" value="study" checked><span><strong>学習</strong><small>英文と音声で確認・時間制限なし</small></span></label><label><input type="radio" name="mode" value="challenge"><span><strong>3秒チャレンジ</strong><small>日本語を見て、3秒で答える</small></span></label></div></fieldset>
-        <div class="section-heading"><h2>練習する表現を選ぶ</h2><span id="total" class="muted"></span></div>
+        <fieldset class="mode-picker">
+          <legend>練習方法</legend>
+          <div class="segmented">
+            <label><input type="radio" name="mode" value="study" checked><span><strong>例文を確認する</strong><small>日英を同時に表示</small></span></label>
+            <label><input type="radio" name="mode" value="challenge"><span><strong>日本語を見て答える</strong><small>英語を後から表示</small></span></label>
+          </div>
+        </fieldset>
+        <div id="timing" hidden>
+          <label>英語を表示するタイミング
+            <select id="delay">
+              <option value="0">自分で表示（時間制限なし）</option>
+              <option value="3">3秒後</option><option value="5">5秒後</option><option value="10">10秒後</option>
+            </select>
+          </label>
+          <p class="muted">時間内に言い終える必要はありません。長い文には「自分で表示」が使えます。</p>
+        </div>
+        <div class="section-heading"><h2>練習する表現</h2><span id="total" class="muted"></span></div>
         <div class="filter-grid">
           <label>カテゴリ<select id="category" disabled><option value="all">すべてのカテゴリ</option></select></label>
-          <label>フレーズを検索<input id="search" type="search" placeholder="日本語・英語で検索" disabled></label>
+          <label>検索<input id="search" type="search" placeholder="日本語・英語で検索" disabled></label>
         </div>
         <p id="loading" class="muted" role="status">教材を読み込んでいます…</p>
-        <div class="settings-row">
-          <label class="sort-setting">出題順<select id="sort"><option value="random">ランダム</option><option value="ordered">掲載順</option><option value="alpha">アルファベット順</option><option value="learning-level">復習回数が少ない順</option></select></label>
-          <label class="auto-setting"><span><strong>自動で次へ</strong><small>音声の終了から2秒後に進みます</small></span><input id="auto" type="checkbox" role="switch"><span class="switch" aria-hidden="true"></span></label>
+        <div class="options">
+          <label>出題順<select id="sort">
+            <option value="random">ランダム</option><option value="ordered">掲載順</option>
+            <option value="weak">苦手な順</option><option value="learning-level">表示回数が少ない順</option>
+            <option value="alpha">アルファベット順</option>
+          </select></label>
+          <label>音声<select id="voice">
+            <option value="off">音声なし</option><option value="us">米国英語</option><option value="uk">英国英語</option>
+          </select></label>
+          <label>再生速度<select id="speed" disabled>
+            <option value="0.75">0.75倍</option><option value="1" selected>標準（1倍）</option><option value="1.25">1.25倍</option>
+          </select></label>
         </div>
-        <div class="start-row"><p id="selection" class="muted">場面を選んで始めましょう</p><button id="start" class="primary" type="submit" disabled>練習を始める <span aria-hidden="true">→</span></button></div>
+        <label class="auto-setting"><span><strong>自動で次へ</strong><small id="auto-note">英語の表示から6秒後に進みます</small></span><input id="auto" type="checkbox" role="switch"><span class="switch" aria-hidden="true"></span></label>
+        <div class="start-row"><p id="selection" aria-live="polite">教材を選択してください</p><button id="start" class="primary" type="submit" disabled>練習を始める <span aria-hidden="true">→</span></button></div>
       </form>
-      <p class="footnote">音声が流れます。端末の音量を確認してから始めてください。</p>
-      <div class="saved-info"><p>お気に入り・復習回数は、このブラウザに保存されます。</p><button id="reset-history" class="text-button" type="button">復習履歴をリセット</button></div>
+      <details class="saved-info">
+        <summary>学習記録の保存・引き継ぎ</summary>
+        <p>お気に入り・英語の表示回数・自己評価はこのブラウザに保存されます。録音や自動採点、教員への送信は行いません。</p>
+        <p>別の端末では、ここで保存したファイルを読み込んでください。お気に入りは統合し、表示回数は多い方、自己評価は新しい方を使います。</p>
+        <div class="data-actions">
+          <button type="button" id="export" class="secondary" disabled>ファイルに保存</button>
+          <button type="button" id="import" class="secondary" disabled>ファイルを読み込む</button>
+          <input type="file" id="file" accept=".json,application/json" hidden>
+          <button type="button" id="reset-history" class="text-button">表示回数と自己評価を消去</button>
+        </div>
+        <p role="status" id="transfer-status"></p>
+      </details>
     </section>
 
     <section id="practice" hidden aria-labelledby="practice-title">
-      <div class="practice-heading"><button id="back" class="text-button" type="button">← 選び直す</button><span id="position" class="counter"></span></div>
+      <div class="practice-heading">
+        <button id="back" class="text-button" type="button">← 選び直す</button>
+        <span id="position" class="counter"></span>
+        <button id="finish" class="text-button" type="button" disabled>ここまでで終了</button>
+      </div>
       <div class="section-heading"><h1 id="practice-title" class="practice-title" tabindex="-1"></h1><span id="order-label" class="tag"></span></div>
-      <progress id="session-progress" class="session-progress" value="0" max="1" aria-label="セッションの進み具合"></progress>
+      <progress id="session-progress" class="session-progress" value="0" max="1" aria-label="練習の進み具合"></progress>
       <div class="phrase-meta"><span id="phrase-category"></span><span id="review-count"></span></div>
       <div id="study-card" class="study-card">
-        <div class="card-top"><span id="phase-label" class="eyebrow" role="status">準備中</span><span id="timer-number" class="timer-number"><strong id="seconds">3.0</strong><span>秒</span></span></div>
-        <div class="timer-track" id="timer" role="progressbar" aria-label="答えるまでの残り時間" aria-valuemin="0" aria-valuemax="3" aria-valuenow="3"><div id="timer-fill"></div></div>
-        <div class="question-area"><p id="japanese" class="japanese"></p><p id="prompt" class="muted">英語を声に出してみましょう</p></div>
-        <div id="answer" class="answer" hidden><p id="answer-label" class="eyebrow">ANSWER</p><p id="english" class="english" lang="en"></p><p id="note" class="note" hidden></p></div>
-        <div id="paused" class="pause-notice" hidden><strong>一時停止中</strong><p>「再開する」で練習に戻れます。</p></div>
-        <div id="audio-error" class="error" role="alert" hidden><p id="audio-error-text"></p><button id="retry" class="secondary" type="button">もう一度読み込む</button></div>
+        <div class="card-top"><span id="phase-label" class="eyebrow" role="status"></span><span id="timer-number" class="timer-number"><strong id="seconds"></strong>秒</span></div>
+        <div class="timer-track" id="timer" role="progressbar" aria-label="英語が表示されるまでの残り時間" aria-valuemin="0"><div id="timer-fill"></div></div>
+        <div class="question-area"><p id="japanese" class="japanese" aria-live="polite"></p></div>
+        <button id="show" class="primary" type="button" hidden>英語を表示</button>
+        <div id="answer" class="answer" hidden>
+          <p id="english" class="english" lang="en" aria-live="polite"></p>
+          <p id="note" class="note" hidden></p>
+          <fieldset class="assessment">
+            <legend>自己評価（任意）</legend>
+            <div class="rating-options">
+              <button id="good" type="button" aria-pressed="false">言えた</button>
+              <button id="unsure" type="button" aria-pressed="false">少し迷った</button>
+              <button id="hard" type="button" aria-pressed="false">言えなかった</button>
+            </div>
+            <p id="rating-note" role="status"></p>
+          </fieldset>
+        </div>
+        <div id="paused" class="pause-notice" hidden><strong>一時停止中</strong></div>
       </div>
-      <div class="practice-actions"><button id="pause" class="secondary" type="button" disabled>一時停止</button><div class="answer-actions"><button id="replay" class="secondary" type="button" disabled>もう一度聞く</button><button id="next" class="primary" type="button" disabled>次へ <span aria-hidden="true">→</span></button></div></div>
-      <div class="extra-actions"><button id="previous" class="text-button" type="button" disabled>← 前の文</button><button id="toggle-answer" class="text-button" type="button" disabled>英文を隠す</button><button id="favorite" class="text-button" type="button" aria-pressed="false" disabled>☆ お気に入りに追加</button></div>
       <p id="playback-status" class="footnote" role="status"></p>
-      <details class="shortcuts"><summary>キーボード操作</summary><p><kbd>←</kbd> 前の文　<kbd>→</kbd> 次の文　<kbd>S</kbd> もう一度聞く　<kbd>F</kbd> お気に入り　<kbd>P</kbd> 一時停止・再開</p><p><kbd>Space</kbd> 学習：英文の表示・非表示／チャレンジ：一時停止・再開</p></details>
+      <div class="practice-actions">
+        <button id="pause" class="secondary" type="button">一時停止</button>
+        <div class="answer-actions"><button id="replay" class="secondary" type="button">もう一度聞く</button><button id="next" class="primary" type="button">次へ</button></div>
+      </div>
+      <div class="extra-actions">
+        <button id="previous" class="text-button" type="button">← 前の表現</button>
+        <button id="toggle-answer" class="text-button" type="button">英語を隠す</button>
+        <button id="mute" class="text-button" type="button">音声をオフ</button>
+        <button id="favorite" class="text-button" type="button" aria-pressed="false">☆ お気に入りに追加</button>
+      </div>
+      <details class="shortcuts"><summary>キーボード操作</summary><p><kbd>←</kbd> 前の表現　<kbd>→</kbd> 次へ　<kbd>S</kbd> 再生　<kbd>F</kbd> お気に入り　<kbd>P</kbd> 一時停止・再開</p><p><kbd>Space</kbd> 英語を表示・非表示</p></details>
     </section>
 
-    <section id="complete" class="complete" hidden aria-labelledby="complete-title"><span class="complete-mark" aria-hidden="true">✓</span><p class="eyebrow">SESSION COMPLETE</p><h1 id="complete-title" tabindex="-1">ひと区切り、おつかれさま。</h1><p id="complete-detail"></p><div class="complete-actions"><button id="again" class="primary" type="button">もう一度練習する</button><button id="choose" class="secondary" type="button">別の場面を選ぶ</button></div></section>
-    <p id="fatal" class="error" role="alert" hidden></p>
+    <section id="complete" class="complete" hidden aria-labelledby="complete-title">
+      <h1 id="complete-title" tabindex="-1">練習結果</h1>
+      <p id="complete-detail"></p>
+      <dl class="results">
+        <div><dt>言えた</dt><dd id="count-good"></dd></div>
+        <div><dt>少し迷った</dt><dd id="count-unsure"></dd></div>
+        <div><dt>言えなかった</dt><dd id="count-hard"></dd></div>
+        <div><dt>未評価</dt><dd id="count-none"></dd></div>
+      </dl>
+      <button id="review" type="button" class="primary" hidden></button>
+      <div class="complete-actions"><button id="again" class="secondary" type="button">もう一度練習する</button><button id="choose" class="secondary" type="button">別の表現を選ぶ</button></div>
+    </section>
     <p id="storage-notice" class="error" role="status" hidden></p>
-    <noscript><p class="error">このアプリを使うには、ブラウザのJavaScriptを有効にしてください。</p></noscript>
+    <noscript><p class="error">ブラウザのJavaScriptを有効にしてください。</p></noscript>
   </main>
-  <footer><span>Classroom English</span><span>教材出典：クラスルームイングリッシュ.pdf</span></footer>
+  <footer><span>Classroom English</span><span>『クラスルームイングリッシュ』をもとに改訂・加筆</span></footer>
 </body>
 </html>

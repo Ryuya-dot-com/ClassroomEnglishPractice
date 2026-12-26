@@ -5,10 +5,23 @@ import tempfile
 import unittest
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
-from build import catalog, spoken_text
+from build import catalog, spoken_text, missing_audio
 
 
 class CatalogTests(unittest.TestCase):
+    def test_published_catalog(self):
+        data = catalog()
+        cards = {c["id"]: c for s in data["sections"] for c in s["sentences"]}
+        self.assertIn("at 9 o'clock", cards["C061"]["spoken"])
+        self.assertEqual(cards["C131"]["spoken"], "finger puppet.")
+        self.assertIn("screen", cards["C229"]["spoken"])
+        self.assertEqual(cards["C008"]["legacyJapanese"], "立ちなさい。")
+        for c in cards.values():
+            self.assertTrue(c["note"], c["id"])
+            self.assertNotEqual(c["audio"], c["audioUK"])
+        with tempfile.TemporaryDirectory() as folder:
+            self.assertEqual(len(list(missing_audio(data, Path(folder)))), 2 * len(cards))
+
     def test_spoken_alternatives(self):
         self.assertEqual(spoken_text("Take out your [textbook/worksheet]."),
                          "Take out your textbook. Take out your worksheet.")

@@ -23,6 +23,7 @@ async function app(settings = {}, saved = {}, storageBlocked = false) {
     setAttribute(key, value) { this.attrs[key] = value; }
     addEventListener(key, callback) { this.handlers[key] = callback; }
     focus() {}
+    getBoundingClientRect() { return { top: 0 }; }
     click() { if (!this.disabled) return this.handlers.click?.(); }
     matches(selectors) { return selectors.split(',').some(s => s.trim() === this.tag); }
   }
@@ -34,17 +35,19 @@ async function app(settings = {}, saved = {}, storageBlocked = false) {
   const document = { hidden: false, body: new Element('body'), getElementById: (key) => elements[key], createElement: (tag) => new Element(tag),
     querySelector: (selector) => ({ value: preferences[selector.match(/name="([^"]+)"/)[1]] }),
     addEventListener: (key, cb) => { document[key] = cb; } };
-  class AudioContext {
-    state = 'running';
-    destination = {};
-    async resume() { this.state = 'running'; }
-    async decodeAudioData() { return {}; }
-    createBufferSource() {
-      const node = { connect() {}, disconnect() {}, start() { node.started = true; }, stop() { node.stopped = true; }, finish() { node.onended?.(); } };
-      sources.push(node); return node;
+  elements.voice.value = settings.voice ?? 'us';
+  elements.speed.value = settings.speed ?? '1';
+  elements.delay.value = settings.delay ?? '3';
+  class Audio {
+    async play() {
+      const node = { src: this.src, rate: this.playbackRate, finish: this.onended };
+      sources.push(node);
+      if (mode === 'fail') throw Error('Playback unavailable');
+      if (mode === 'hold') await new Promise(resolve => { release = resolve; });
     }
+    pause() { if (sources.length) sources.at(-1).stopped = true; }
   }
-  const context = vm.createContext({ document, window: { AudioContext }, console: { error() {} },
+  const context = vm.createContext({ document, window: {}, Audio, console: { error() {} },
     localStorage: { getItem: (key) => { if (storageBlocked) throw Error('Blocked'); return saved[key] ?? null; },
       setItem: (key, value) => { if (storageBlocked) throw Error('Blocked'); saved[key] = value; } },
     confirm: () => true,
@@ -54,10 +57,8 @@ async function app(settings = {}, saved = {}, storageBlocked = false) {
     setTimeout: (cb, delay) => { timers.set(++id, { cb, at: now + delay }); return id; },
     clearTimeout: (key) => timers.delete(key),
     fetch: async (url) => {
-      if (url === 'data.json') return { ok: true, json: async () => data };
-      if (mode === 'fail') throw new Error('Offline');
-      if (mode === 'hold') await new Promise((resolve) => { release = resolve; });
-      return { ok: true, arrayBuffer: async () => new ArrayBuffer(8) };
+      assert.match(url, /^data\.json/);
+      return { ok: true, json: async () => data };
     },
   });
   vm.runInContext(code, context);
@@ -79,7 +80,7 @@ async function app(settings = {}, saved = {}, storageBlocked = false) {
 
 (async () => {
   let a = await app();
-  assert.equal(a.elements.category.children.length, 26);
+  assert.equal(a.elements.category.children.length, data.sections.length + 3);
   await a.run('start()'); await a.step(0);
   assert.equal(a.elements.japanese.textContent, data.sections[0].sentences[0].japanese);
   assert.equal(a.elements.english.textContent, '');
@@ -113,19 +114,22 @@ async function app(settings = {}, saved = {}, storageBlocked = false) {
   assert.equal(a.run('index'), 2, 'Manual next cancels old auto timer');
 
   a = await app(); a.mode('fail'); await a.run('start()');
-  assert.equal(a.run('phase'), 'error'); assert.equal(a.sources.length, 0);
-  a.mode('ok'); await a.run('showQuestion()'); await a.step(0);
-  assert.equal(a.run('phase'), 'thinking');
-  a.run('home()'); a.mode('hold'); const pending = a.run('start()'); await flush();
-  a.run('home()'); a.mode('ok'); a.release(); await pending;
-  assert.equal(a.run('phase'), 'setup', 'A stale fetch must not reopen practice');
+  await a.step(0); await a.step(3000);
+  assert.equal(a.run('phase'), 'answer');
+  assert.match(a.elements['playback-status'].textContent, /再生できません/);
+  assert.equal(a.elements.next.disabled, false);
+  a.mode('ok'); await a.elements.replay.click();
+  assert.equal(a.sources.length, 2);
+  a.mode('hold'); const pending = a.elements.replay.click();
+  a.run('home()'); a.release(); await pending;
+  assert.equal(a.run('phase'), 'setup', 'A late playback event must not reopen practice');
 
   a = await app(); a.run('$("category").value = sections[3].id; updateSelection()'); await a.run('start()');
   assert.equal(a.run('queue.length'), data.sections[3].sentences.length);
   assert.deepEqual(Array.from(a.run('shuffle(queue).map(x => x.id).sort()')), data.sections[3].sentences.map(x => x.id).sort());
   a.run('index = queue.length - 1'); await a.run('showQuestion()'); await a.step(0); await a.step(3000);
   a.run('next()'); assert.equal(a.run('phase'), 'complete');
-  assert.ok(a.elements['complete-detail'].textContent.includes(data.sections[3].sentences.length + 'フレーズ'));
+  assert.ok(a.elements['complete-detail'].textContent.includes(data.sections[3].sentences.length + '件'));
   await a.run('start()'); assert.equal(a.run('index'), 0);
 
   a = await app({ mode: 'study' }); await a.run('start()');
@@ -145,13 +149,14 @@ async function app(settings = {}, saved = {}, storageBlocked = false) {
   assert.equal(a.run('phase'), 'answer');
   a.run('next()'); await flush();
   assert.equal(a.elements.english.textContent, data.sections[0].sentences[1].english);
-  a.run('home()'); a.mode('hold'); const studyPending = a.run('start()'); await flush();
+  a.run('home()'); a.document.hidden = true;
   const beforeBackgroundLoad = a.sources.length;
-  a.document.hidden = true; a.mode('ok'); a.release(); await studyPending;
+  await a.run('start()');
   assert.equal(a.run('phase'), 'paused', 'Background loading cannot start study audio');
   assert.equal(a.sources.length, beforeBackgroundLoad);
   a.document.hidden = false; await a.run('resume()');
   assert.equal(a.sources.length, beforeBackgroundLoad + 1);
+
   a.run('home()'); a.preferences.mode = 'challenge'; await a.run('start()'); await a.step(0);
   assert.equal(a.elements.timer.hidden, false, 'Changing back restores the timer');
   assert.equal(a.elements['timer-number'].hidden, false);
@@ -174,9 +179,11 @@ async function app(settings = {}, saved = {}, storageBlocked = false) {
   a.sources.at(-1).finish(); await a.step(2000); assert.equal(a.run('phase'), 'complete');
 
   a = await app({ mode: 'study' }); a.mode('fail'); await a.run('start()');
-  assert.equal(a.run('phase'), 'error');
-  assert.doesNotMatch(a.elements['audio-error-text'].textContent, /タイマー/);
-  a.mode('ok'); await a.run('showQuestion()'); assert.equal(a.run('phase'), 'answer');
+  await flush();
+  assert.equal(a.run('phase'), 'answer');
+  assert.equal(a.elements.answer.hidden, false);
+  assert.equal(a.elements.next.disabled, false);
+  a.elements.next.click(); assert.equal(a.run('index'), 1);
 
   const first = { ...data.sections[0].sentences[0], category: data.sections[0].title };
   const key = `${first.category}-${first.japanese}`;
@@ -189,10 +196,10 @@ async function app(settings = {}, saved = {}, storageBlocked = false) {
   await a.run('start()');
   assert.equal(JSON.parse(a.saved.history)[key].length, 3, 'Existing history is retained and incremented once');
   await a.elements.replay.click(); a.run('pause()'); await a.run('resume()');
-  a.run('toggleAnswer()'); assert.equal(a.elements.answer.hidden, true);
+  a.elements['toggle-answer'].click(); assert.equal(a.elements.answer.hidden, true);
   a.run('pause()'); await a.run('resume()');
   assert.equal(a.elements.answer.hidden, true, 'Pause/resume retains a deliberately hidden answer');
-  a.run('toggleAnswer()'); assert.equal(a.elements.answer.hidden, false);
+  a.elements.show.click(); assert.equal(a.elements.answer.hidden, false);
   assert.equal(JSON.parse(a.saved.history)[key].length, 3, 'Replay, resume and flipping cannot inflate review counts');
   a.run('toggleFavorite()'); assert.equal(JSON.parse(a.saved.favorites).length, 0);
   a.run('next()'); assert.equal(a.run('phase'), 'complete');
@@ -236,5 +243,71 @@ async function app(settings = {}, saved = {}, storageBlocked = false) {
   a.run('home()'); a.elements.sort.value = 'alpha'; await a.run('start()');
   assert.deepEqual(Array.from(a.run('queue.map(p => p.english)')),
     data.sections.flatMap(s => s.sentences.map(p => p.english)).sort((a, b) => a.localeCompare(b)));
-  console.log('PASS: both modes, timing, replay, navigation, pause/background, auto advance, load errors, stale requests, completion, legacy favorites/history/theme, honest review counts, filters, sorting, keyboard typing and blocked storage');
+  for (const seconds of [5, 10]) {
+    a = await app({ delay: String(seconds), voice: 'off' });
+    a.run('start()'); await a.step(0); await a.step(seconds * 1000 - 1);
+    assert.equal(a.run('phase'), 'thinking');
+    assert.equal(a.elements.timer.attrs['aria-valuemax'], String(seconds));
+    await a.step(1); assert.equal(a.run('phase'), 'answer');
+    assert.equal(a.sources.length, 0);
+  }
+  a = await app({ delay: '0', voice: 'off' });
+  a.elements.category.value = '02';
+  a.run('start()'); await a.step(120000);
+  assert.equal(a.elements.timer.hidden, true);
+  assert.equal(a.elements.answer.hidden, true);
+  assert.equal(a.saved.history, undefined);
+  a.elements.show.click();
+  assert.ok(a.elements.note.textContent);
+  assert.doesNotMatch(a.elements['review-count'].textContent, /★/);
+  a.elements.good.click(); a.elements.unsure.click(); a.elements.next.click();
+  assert.equal(a.elements.answer.hidden, true, 'Next prompt must start concealed too');
+  a.elements.show.click(); a.elements.hard.click(); a.elements.favorite.click(); a.elements.next.click();
+  a.elements.show.click(); a.elements.next.click();
+  assert.equal(a.sources.length, 0);
+  assert.equal(a.run('phase'), 'complete');
+  assert.deepEqual(['good','unsure','hard','none'].map(k => a.elements['count-'+k].textContent),[0,1,1,1]);
+  a.elements.review.click();
+  assert.deepEqual(Array.from(a.run('queue.map(x => x.id)')),['C011','C010']);
+  a.elements.show.click(); a.elements.good.click();
+  assert.equal(a.run('queue.length'), 2, 'A rating must not alter an active queue');
+  a.run('home()'); a.elements.category.value='weak'; a.run('updateSelection()');
+  assert.equal(a.run('selected.sentences.length'),1);
+  const backup = a.run('JSON.stringify(exportRecords())');
+  const b = await app({ mode: 'study', voice: 'uk', speed: '0.75' });
+  b.run('importRecords(' + backup + ')'); b.run('importRecords(' + backup + ')');
+  assert.equal(b.run('JSON.stringify(exportRecords())'), backup, 'Import is idempotent');
+  const bad = JSON.parse(backup); bad.entries.push({id:'invalid'});
+  assert.throws(() => b.run('importRecords(' + JSON.stringify(bad) + ')'));
+  assert.equal(b.run('JSON.stringify(exportRecords())'), backup);
+  b.elements.sort.value='weak'; b.run('start()');
+  assert.equal(b.run('queue[0].id'), 'C010');
+  assert.equal(b.sources[0].src,data.sections[1].sentences[0].audioUK);
+  assert.equal(b.sources[0].rate,0.75);
+  b.elements.mute.click(); b.elements.next.click(); assert.equal(b.sources.length,1);
+  b.run('home()'); b.elements['reset-history'].click();
+  assert.deepEqual(JSON.parse(b.saved['ce-ratings']), {});
+  assert.equal(b.run('allSentences.filter(isFavorite).length'),1);
+  a = await app({ mode:'study',voice:'off' });
+  a.elements.category.value='04'; a.elements.auto.checked=true; a.run('start()');
+  await a.step(6000); await a.step(6000);
+  assert.equal(a.run('phase'),'complete');
+  assert.equal(a.elements['count-none'].textContent,2);
+  assert.equal(a.elements.review.hidden,true);
+  a = await app({ mode:'study' }, {favorites:JSON.stringify([{category:'授業の始まり',japanese:'立ちなさい。',english:'Stand up.'}]),
+    history:JSON.stringify({'授業の始まり-立ちなさい。':['2026-01-01']})});
+  a.elements.category.value='favorites'; a.run('start()');
+  assert.equal(a.run('queue[0].english'),'Please stand up.');
+  assert.equal(a.run('reviewCount(queue[0])'),2);
+  a = await app({ voice:'off', delay:'0' });
+  a.run('start()');
+  assert.equal(a.elements.finish.disabled,true);
+  a.elements.show.click(); a.elements.hard.click(); a.elements.next.click();
+  a.elements.finish.click();
+  assert.equal(a.elements['count-none'].textContent,0);
+  assert.equal(a.elements['count-hard'].textContent,1);
+  a.elements.review.click(); a.elements.mute.click();
+  assert.equal(a.sources.length,0,'Switching sound on should not disclose the answer');
+  a.elements.show.click(); assert.equal(a.sources.length,1);
+  console.log('PASS: timing, manual recall, self-rating, retry, import/export, both voices, silent mode, failure recovery, storage and legacy controls');
 })().catch((error) => { console.error(error); process.exitCode = 1; });

@@ -1,5 +1,6 @@
 {
   "voice": "Samantha",
+  "voiceUK": "Daniel",
   "rate": 175,
   "sections": [
     {
@@ -10,73 +11,86 @@
           "id": "C001",
           "japanese": "おはようございます。",
           "english": "Good morning.",
-          "note": "",
+          "note": "朝のあいさつです。児童全員に呼びかけるときは Good morning, everyone. と言えます。",
           "spoken": "Good morning.",
-          "audio": "audio/C001-02a7b2f6ac51.mp3"
+          "audio": "audio/C001-02a7b2f6ac51.mp3",
+          "audioUK": "audio/C001-0db6edeefd6d.mp3"
         },
         {
           "id": "C002",
           "japanese": "こんにちは。",
           "english": "Hello. / Good afternoon.",
-          "note": "",
+          "note": "Hello. は時間帯を問わず使えます。Good afternoon. は午後のあいさつです。",
           "spoken": "Hello. Good afternoon.",
-          "audio": "audio/C002-534f7c9d7cff.mp3"
+          "audio": "audio/C002-534f7c9d7cff.mp3",
+          "audioUK": "audio/C002-5df6e7ce5577.mp3"
         },
         {
           "id": "C003",
           "japanese": "みなさん、こんにちは。",
           "english": "Hello, everyone.",
-          "note": "",
+          "note": "everyone は全員への呼びかけです。グループごとなら Hello, team. も使えます。",
           "spoken": "Hello, everyone.",
-          "audio": "audio/C003-ac16f72f0cde.mp3"
+          "audio": "audio/C003-ac16f72f0cde.mp3",
+          "audioUK": "audio/C003-2fd5a9ef6eb6.mp3"
         },
         {
           "id": "C004",
           "japanese": "英語の時間です。",
           "english": "It's time for English class.",
-          "note": "",
+          "note": "教科名を入れ替えて使えます。活動に移るときは It's time for a game. と言えます。",
           "spoken": "It's time for English class.",
-          "audio": "audio/C004-5a15df55d071.mp3"
+          "audio": "audio/C004-5a15df55d071.mp3",
+          "audioUK": "audio/C004-2a61ce7352d2.mp3"
         },
         {
           "id": "C005",
-          "japanese": "元気ですか。\n今日の調子はどうですか。",
+          "japanese": "元気ですか。今日はどうですか。",
           "english": "How are you? / How are you today?",
-          "note": "",
+          "note": "today を加えると、今日の様子を尋ねられます。返事を待ってから次の活動に移ります。",
           "spoken": "How are you? How are you today?",
-          "audio": "audio/C005-8b46a1bf4d38.mp3"
+          "audio": "audio/C005-8b46a1bf4d38.mp3",
+          "audioUK": "audio/C005-bd1560b39103.mp3",
+          "legacyJapanese": "元気ですか。\n今日の調子はどうですか。"
         },
         {
           "id": "C006",
-          "japanese": "準備はいいですか",
+          "japanese": "準備はいいですか。",
           "english": "Are you ready?",
-          "note": "",
+          "note": "全員に確認した後、準備に時間が必要な児童には Do you need more time? と聞けます。",
           "spoken": "Are you ready?",
-          "audio": "audio/C006-f0059abbd867.mp3"
+          "audio": "audio/C006-f0059abbd867.mp3",
+          "audioUK": "audio/C006-687eff69a04f.mp3",
+          "legacyJapanese": "準備はいいですか"
         },
         {
           "id": "C007",
           "japanese": "始めましょう。",
           "english": "Let's begin. / Shall we begin?",
-          "note": "",
+          "note": "Let's begin. は開始の合図、Shall we begin? は相手の意向も確かめる言い方です。",
           "spoken": "Let's begin. Shall we begin?",
-          "audio": "audio/C007-87a4208e361b.mp3"
+          "audio": "audio/C007-87a4208e361b.mp3",
+          "audioUK": "audio/C007-576b024f4d03.mp3"
         },
         {
           "id": "C008",
-          "japanese": "立ちなさい。",
-          "english": "Stand up.",
-          "note": "",
-          "spoken": "Stand up.",
-          "audio": "audio/C008-a916264f96ad.mp3"
+          "japanese": "立ってください。",
+          "english": "Please stand up.",
+          "note": "立つ動作を示しながら伝えます。座ったまま参加できる場合は You can stay seated. と添えます。",
+          "spoken": "Please stand up.",
+          "audio": "audio/C008-5824e1ff2767.mp3",
+          "audioUK": "audio/C008-30dfa30a24b2.mp3",
+          "legacyJapanese": "立ちなさい。"
         },
         {
           "id": "C009",
-          "japanese": "座りなさい。",
-          "english": "Sit down.",
-          "note": "",
-          "spoken": "Sit down.",
-          "audio": "audio/C009-62d7a08f0d5a.mp3"
+          "japanese": "座ってください。",
+          "english": "Please sit down.",
+          "note": "着席を促す場面です。席に戻る場合は Go back to your seats, please. が使えます。",
+          "spoken": "Please sit down.",
+          "audio": "audio/C009-5d8fb37ae152.mp3",
+          "audioUK": "audio/C009-c34161baab16.mp3",
+          "legacyJapanese": "座りなさい。"
         }
       ]
     },
@@ -88,25 +102,29 @@
           "id": "C010",
           "japanese": "ゲームをしましょう。",
           "english": "Let's play a game.",
-          "note": "",
+          "note": "ゲームを紹介するときに使います。名前が決まっていれば Let's play bingo. と言えます。",
           "spoken": "Let's play a game.",
-          "audio": "audio/C010-9a14dcc8bb76.mp3"
+          "audio": "audio/C010-9a14dcc8bb76.mp3",
+          "audioUK": "audio/C010-d221d7a628cd.mp3"
         },
         {
           "id": "C011",
           "japanese": "歌を歌いましょう。",
           "english": "Let's sing a song.",
-          "note": "",
+          "note": "曲名を伝える場合は Let's sing の後に曲名を続けます。",
           "spoken": "Let's sing a song.",
-          "audio": "audio/C011-4f38acae263e.mp3"
+          "audio": "audio/C011-4f38acae263e.mp3",
+          "audioUK": "audio/C011-7d4655e507b8.mp3"
         },
         {
           "id": "C012",
-          "japanese": "[テキスト/ワークシート]を取り出しなさい。",
+          "japanese": "[教科書/ワークシート]を出してください。",
           "english": "Take out your [textbook/worksheet].",
-          "note": "",
+          "note": "教科書なら textbook、配布したプリントなら worksheet を選びます。実物を見せると伝わりやすくなります。",
           "spoken": "Take out your textbook. Take out your worksheet.",
-          "audio": "audio/C012-0853c3e50a7d.mp3"
+          "audio": "audio/C012-0853c3e50a7d.mp3",
+          "audioUK": "audio/C012-03ff35fdce01.mp3",
+          "legacyJapanese": "[テキスト/ワークシート]を取り出しなさい。"
         }
       ]
     },
@@ -116,43 +134,51 @@
       "sentences": [
         {
           "id": "C013",
-          "japanese": "こちらに来なさい",
-          "english": "Come here.",
-          "note": "",
-          "spoken": "Come here.",
-          "audio": "audio/C013-2a65c69eec69.mp3"
+          "japanese": "こちらに来てください。",
+          "english": "Come here, please.",
+          "note": "一人を近くに呼ぶときの表現です。全員を集めるときは Gather around, please. と言えます。",
+          "spoken": "Come here, please.",
+          "audio": "audio/C013-29f9626eeb5c.mp3",
+          "audioUK": "audio/C013-fb143b45d4ad.mp3",
+          "legacyJapanese": "こちらに来なさい"
         },
         {
           "id": "C014",
-          "japanese": "ペアになりなさい。",
-          "english": "Make pairs. / Get into pairs.",
-          "note": "",
-          "spoken": "Make pairs. Get into pairs.",
-          "audio": "audio/C014-17e70213cf50.mp3"
+          "japanese": "ペアになってください。",
+          "english": "Get into pairs. / Find a partner.",
+          "note": "Get into pairs. は二人組を作る指示です。自分で相手を探すときは Find a partner. が使えます。",
+          "spoken": "Get into pairs. Find a partner.",
+          "audio": "audio/C014-72b2cbbd588a.mp3",
+          "audioUK": "audio/C014-63265cb867d5.mp3",
+          "legacyJapanese": "ペアになりなさい。"
         },
         {
           "id": "C015",
-          "japanese": "円になりなさい。",
+          "japanese": "円になってください。",
           "english": "Make a circle.",
-          "note": "",
+          "note": "一つの輪を作る指示です。二つの輪に分かれるなら Make two circles. と伝えます。",
           "spoken": "Make a circle.",
-          "audio": "audio/C015-f6527612997b.mp3"
+          "audio": "audio/C015-f6527612997b.mp3",
+          "audioUK": "audio/C015-18976dedbb5e.mp3",
+          "legacyJapanese": "円になりなさい。"
         },
         {
           "id": "C016",
           "japanese": "あなたの番です。",
-          "english": "It's your turn. / You're next.",
-          "note": "",
-          "spoken": "It's your turn. You're next.",
-          "audio": "audio/C016-b237bdcf7a6c.mp3"
+          "english": "It's your turn.",
+          "note": "今が相手の番です。次の順番を予告するときは You're next. と言います。",
+          "spoken": "It's your turn.",
+          "audio": "audio/C016-8f357f4eabd5.mp3",
+          "audioUK": "audio/C016-f49d410ce1c6.mp3"
         },
         {
           "id": "C017",
           "japanese": "質問はありますか。",
           "english": "Do you have any questions?",
-          "note": "",
+          "note": "質問を受け付けるときに使います。理解を確かめるには What do we do first? など具体的に尋ねます。",
           "spoken": "Do you have any questions?",
-          "audio": "audio/C017-8579b2676c7c.mp3"
+          "audio": "audio/C017-8579b2676c7c.mp3",
+          "audioUK": "audio/C017-9ba394dffc5f.mp3"
         }
       ]
     },
@@ -162,19 +188,23 @@
       "sentences": [
         {
           "id": "C018",
-          "japanese": "(CDを)聞きなさい。",
-          "english": "Listen (to the CD).",
-          "note": "",
-          "spoken": "Listen to the CD.",
-          "audio": "audio/C018-46564cbcf63c.mp3"
+          "japanese": "音声を聞いてください。",
+          "english": "Listen to the recording.",
+          "note": "録音した音声を指します。教師の発話を聞いてほしいときは Listen to me, please. と言います。",
+          "spoken": "Listen to the recording.",
+          "audio": "audio/C018-ae7cd65c7d34.mp3",
+          "audioUK": "audio/C018-79418b7840b3.mp3",
+          "legacyJapanese": "(CDを)聞きなさい。"
         },
         {
           "id": "C019",
-          "japanese": "よく聞いて、点と点を線で結びなさい。",
+          "japanese": "よく聞いて、点と点を線で結んでください。",
           "english": "Listen carefully and connect the dots.",
-          "note": "",
+          "note": "connect the dots は点つなぎの指示です。最初の二点を結んで見せると手順を示せます。",
           "spoken": "Listen carefully and connect the dots.",
-          "audio": "audio/C019-ada452e39bc8.mp3"
+          "audio": "audio/C019-ada452e39bc8.mp3",
+          "audioUK": "audio/C019-d3e44480ad55.mp3",
+          "legacyJapanese": "よく聞いて、点と点を線で結びなさい。"
         }
       ]
     },
@@ -186,73 +216,90 @@
           "id": "C020",
           "japanese": "手伝ってくれますか。",
           "english": "Can you help me?",
-          "note": "",
+          "note": "身近な相手への依頼です。何を頼むかは Can you help me with this? のように加えられます。",
           "spoken": "Can you help me?",
-          "audio": "audio/C020-13b1ae0eb8a9.mp3"
+          "audio": "audio/C020-13b1ae0eb8a9.mp3",
+          "audioUK": "audio/C020-2c14e852cc3d.mp3"
         },
         {
           "id": "C021",
-          "japanese": "テキストの6ページを開きなさい",
+          "japanese": "教科書の6ページを開いてください。",
           "english": "Open your textbook to page six.",
-          "note": "",
+          "note": "ページ数を入れ替えて使います。既に本を開いているなら Turn to page six. と言えます。",
           "spoken": "Open your textbook to page six.",
-          "audio": "audio/C021-8cff2b642669.mp3"
+          "audio": "audio/C021-8cff2b642669.mp3",
+          "audioUK": "audio/C021-f80e7e0f17cb.mp3",
+          "legacyJapanese": "テキストの6ページを開きなさい"
         },
         {
           "id": "C022",
-          "japanese": "絵を指差しなさい。",
-          "english": "Point at the picture.",
-          "note": "",
-          "spoken": "Point at the picture.",
-          "audio": "audio/C022-ded0c4d28b73.mp3"
+          "japanese": "絵を指さしてください。",
+          "english": "Point to the picture.",
+          "note": "絵が複数あるなら Point to the dog. のように対象を具体的に伝えます。",
+          "spoken": "Point to the picture.",
+          "audio": "audio/C022-e295f1a7ea65.mp3",
+          "audioUK": "audio/C022-c5c85f62aef4.mp3",
+          "legacyJapanese": "絵を指差しなさい。"
         },
         {
           "id": "C023",
-          "japanese": "もう一度言ってください",
-          "english": "Pardon me? / Could you say that again?",
-          "note": "",
-          "spoken": "Pardon me? Could you say that again?",
-          "audio": "audio/C023-098eda53807b.mp3"
+          "japanese": "もう一度言ってもらえますか。",
+          "english": "Could you say that again?",
+          "note": "聞き取れなかった部分をもう一度言ってもらう依頼です。もう少しゆっくりなら more slowly を添えます。",
+          "spoken": "Could you say that again?",
+          "audio": "audio/C023-efc327e3bc9e.mp3",
+          "audioUK": "audio/C023-006307123537.mp3",
+          "legacyJapanese": "もう一度言ってください"
         },
         {
           "id": "C024",
-          "japanese": "[大きな声で/ゆっくり] 話しなさい",
-          "english": "Speak more [loudly/slowly].",
-          "note": "",
-          "spoken": "Speak more loudly. Speak more slowly.",
-          "audio": "audio/C024-414c65114f0b.mp3"
+          "japanese": "もう少し[大きな声で/ゆっくり]話してください。",
+          "english": "Please speak [a little louder/a little more slowly].",
+          "note": "声の大きさは louder、話す速さは more slowly で調整を頼みます。",
+          "spoken": "Please speak a little louder. Please speak a little more slowly.",
+          "audio": "audio/C024-c1a958e2f7b8.mp3",
+          "audioUK": "audio/C024-f7c761528a8f.mp3",
+          "legacyJapanese": "[大きな声で/ゆっくり] 話しなさい"
         },
         {
           "id": "C025",
-          "japanese": "[私/相手]を見なさい。",
-          "english": "Look at [me/your partner].",
-          "note": "",
-          "spoken": "Look at me. Look at your partner.",
-          "audio": "audio/C025-8c37b02107e6.mp3"
+          "japanese": "[私/ペアの相手]の方を向いてください。",
+          "english": "Please face [me/your partner].",
+          "note": "face は体や顔を相手の方に向けることです。視線を合わせることまでは求めません。",
+          "spoken": "Please face me. Please face your partner.",
+          "audio": "audio/C025-bc13dd24a775.mp3",
+          "audioUK": "audio/C025-45d42d60a051.mp3",
+          "legacyJapanese": "[私/相手]を見なさい。"
         },
         {
           "id": "C026",
-          "japanese": "手を挙げなさい。",
-          "english": "Raise your hands.",
-          "note": "",
-          "spoken": "Raise your hands.",
-          "audio": "audio/C026-c30e028e13a6.mp3"
+          "japanese": "手を挙げてください。",
+          "english": "Raise your hand, please.",
+          "note": "児童一人ひとりが片手を挙げる場面では、全員への指示でも your hand と言えます。",
+          "spoken": "Raise your hand, please.",
+          "audio": "audio/C026-fb0a10b28f78.mp3",
+          "audioUK": "audio/C026-5ac27d4e9312.mp3",
+          "legacyJapanese": "手を挙げなさい。"
         },
         {
           "id": "C027",
-          "japanese": "静かにしなさい。",
-          "english": "Be quiet.",
-          "note": "",
-          "spoken": "Be quiet.",
-          "audio": "audio/C027-2a9a84eb9977.mp3"
+          "japanese": "静かにしてください。",
+          "english": "Quiet, please.",
+          "note": "短い合図です。何をしてほしいかを示すなら Let's listen to our classmates. と言えます。",
+          "spoken": "Quiet, please.",
+          "audio": "audio/C027-d21a8b49a5ec.mp3",
+          "audioUK": "audio/C027-b59f8bdf170d.mp3",
+          "legacyJapanese": "静かにしなさい。"
         },
         {
           "id": "C028",
-          "japanese": "鉛筆を置きなさい。",
+          "japanese": "鉛筆を置いてください。",
           "english": "Put your pencil down.",
-          "note": "",
+          "note": "書く作業を止めるときの合図です。続きを書いてよいときは You can keep writing. と伝えます。",
           "spoken": "Put your pencil down.",
-          "audio": "audio/C028-e30cca5a32fd.mp3"
+          "audio": "audio/C028-e30cca5a32fd.mp3",
+          "audioUK": "audio/C028-e03744343153.mp3",
+          "legacyJapanese": "鉛筆を置きなさい。"
         }
       ]
     },
@@ -264,33 +311,39 @@
           "id": "C029",
           "japanese": "今日はこれで終わります。",
           "english": "That's all for today. / We're finished.",
-          "note": "",
+          "note": "授業を終える合図です。That's all for today. は今日の範囲が終わったことを伝えます。",
           "spoken": "That's all for today. We're finished.",
-          "audio": "audio/C029-e3df4825a68f.mp3"
+          "audio": "audio/C029-e3df4825a68f.mp3",
+          "audioUK": "audio/C029-83a62710a06c.mp3"
         },
         {
           "id": "C030",
-          "japanese": "片付けなさい。",
+          "japanese": "片付けてください。",
           "english": "Put your things away. / Clean up.",
-          "note": "",
+          "note": "Put your things away. は自分の物をしまう指示です。Clean up. は周りの片付けも含みます。",
           "spoken": "Put your things away. Clean up.",
-          "audio": "audio/C030-d2c4ea5c4fa3.mp3"
+          "audio": "audio/C030-d2c4ea5c4fa3.mp3",
+          "audioUK": "audio/C030-232ede3c1e51.mp3",
+          "legacyJapanese": "片付けなさい。"
         },
         {
           "id": "C031",
           "japanese": "さようなら。",
           "english": "Goodbye.",
-          "note": "",
+          "note": "別れのあいさつです。日常的な場面では Bye, everyone. も使えます。",
           "spoken": "Goodbye.",
-          "audio": "audio/C031-c4abd76eba67.mp3"
+          "audio": "audio/C031-c4abd76eba67.mp3",
+          "audioUK": "audio/C031-4b51caecbe0a.mp3"
         },
         {
           "id": "C032",
-          "japanese": "また[次回]会いましょう",
-          "english": "See you [next time].",
-          "note": "",
+          "japanese": "また次回会いましょう。",
+          "english": "See you next time.",
+          "note": "次に会う日が決まっていれば See you on Friday. のように曜日を伝えます。",
           "spoken": "See you next time.",
-          "audio": "audio/C032-34bcabcda10e.mp3"
+          "audio": "audio/C032-34bcabcda10e.mp3",
+          "audioUK": "audio/C032-d12a518cbefa.mp3",
+          "legacyJapanese": "また[次回]会いましょう"
         }
       ]
     },
@@ -302,25 +355,28 @@
           "id": "C033",
           "japanese": "正解です!",
           "english": "That's right!",
-          "note": "",
+          "note": "答えの内容が合っていることを伝えます。続けて How did you know? と理由を尋ねられます。",
           "spoken": "That's right!",
-          "audio": "audio/C033-18e8ffeb771c.mp3"
+          "audio": "audio/C033-18e8ffeb771c.mp3",
+          "audioUK": "audio/C033-e927d9343185.mp3"
         },
         {
           "id": "C034",
           "japanese": "よくできました!",
           "english": "Good! / Great! / Good job! / Well done!",
-          "note": "",
+          "note": "一つ選んで使います。I could hear every word. など、よかった点を具体的に加えられます。",
           "spoken": "Good! Great! Good job! Well done!",
-          "audio": "audio/C034-a1a1e9198e35.mp3"
+          "audio": "audio/C034-a1a1e9198e35.mp3",
+          "audioUK": "audio/C034-eefd8b7e2740.mp3"
         },
         {
           "id": "C035",
           "japanese": "素晴らしい!",
           "english": "Wonderful! / Excellent! / Fantastic! / Super! / Perfect!",
-          "note": "",
+          "note": "強くほめる表現です。Perfect! は特に、求めていたことがすべてできたときに使えます。",
           "spoken": "Wonderful! Excellent! Fantastic! Super! Perfect!",
-          "audio": "audio/C035-ebac4026d31d.mp3"
+          "audio": "audio/C035-ebac4026d31d.mp3",
+          "audioUK": "audio/C035-a971204562c6.mp3"
         }
       ]
     },
@@ -332,41 +388,48 @@
           "id": "C036",
           "japanese": "心配しないで。",
           "english": "Don't worry.",
-          "note": "",
+          "note": "失敗を心配している相手に使います。We can try again. と添えると次の行動を示せます。",
           "spoken": "Don't worry.",
-          "audio": "audio/C036-659ad0604a86.mp3"
+          "audio": "audio/C036-659ad0604a86.mp3",
+          "audioUK": "audio/C036-9fcf65fde5fc.mp3"
         },
         {
           "id": "C037",
           "japanese": "惜しい!",
           "english": "Close! / Almost!",
-          "note": "",
+          "note": "正解に近い場合の声かけです。続けてヒントを一つ出すと再挑戦しやすくなります。",
           "spoken": "Close! Almost!",
-          "audio": "audio/C037-b021100c0c24.mp3"
+          "audio": "audio/C037-b021100c0c24.mp3",
+          "audioUK": "audio/C037-cdd415667d38.mp3"
         },
         {
           "id": "C038",
-          "japanese": "もう一度 [やりなさい/言いなさい]。",
-          "english": "[Try/Say] it again. / Once more. / One more time.",
-          "note": "",
-          "spoken": "Try it again. Say it again. Once more. One more time.",
-          "audio": "audio/C038-369a8144463f.mp3"
+          "japanese": "もう一度[やって/言って]みましょう。",
+          "english": "Let's [try it/say it] again.",
+          "note": "活動をやり直すなら try it、言葉を繰り返すなら say it を選びます。",
+          "spoken": "Let's try it again. Let's say it again.",
+          "audio": "audio/C038-5cf0cd6d9e20.mp3",
+          "audioUK": "audio/C038-5151e4e44793.mp3",
+          "legacyJapanese": "もう一度 [やりなさい/言いなさい]。"
         },
         {
           "id": "C039",
           "japanese": "君ならできるよ。",
           "english": "You can do it.",
-          "note": "",
+          "note": "挑戦を後押しする言葉です。必要に応じて Let's do it together. と支援も提案できます。",
           "spoken": "You can do it.",
-          "audio": "audio/C039-246c3abc1087.mp3"
+          "audio": "audio/C039-246c3abc1087.mp3",
+          "audioUK": "audio/C039-918523205ee1.mp3"
         },
         {
           "id": "C040",
-          "japanese": "恥ずかしがらないで。",
-          "english": "Don't be shy.",
-          "note": "",
-          "spoken": "Don't be shy.",
-          "audio": "audio/C040-6a29370113f4.mp3"
+          "japanese": "ゆっくりでいいですよ。",
+          "english": "Take your time.",
+          "note": "答えを急がなくてよいと伝えます。相手を恥ずかしがり屋と決めつけずに待つ表現です。",
+          "spoken": "Take your time.",
+          "audio": "audio/C040-1c47109260a5.mp3",
+          "audioUK": "audio/C040-15599621be78.mp3",
+          "legacyJapanese": "恥ずかしがらないで。"
         }
       ]
     },
@@ -378,33 +441,39 @@
           "id": "C041",
           "japanese": "クラスのみんなに自己紹介をしてください。",
           "english": "Could you introduce yourself to the class?",
-          "note": "",
+          "note": "ALTにクラス全体への自己紹介を頼む表現です。時間の目安は in a minute or two と添えられます。",
           "spoken": "Could you introduce yourself to the class?",
-          "audio": "audio/C041-b12eddce2bf0.mp3"
+          "audio": "audio/C041-b12eddce2bf0.mp3",
+          "audioUK": "audio/C041-bfbab74ae6fc.mp3"
         },
         {
           "id": "C042",
-          "japanese": "児童にあなたの国と日本との違いや\n同じところを話していただけませんか。",
-          "english": "Could you tell the students about the\ndifferences and similarities between the\ncountry you're from and Japan?",
-          "note": "",
+          "japanese": "出身の国と日本の共通点や違いを児童に話していただけますか。",
+          "english": "Could you tell the students about the differences and similarities between the country you're from and Japan?",
+          "note": "出身地の話を頼む前に、どの地域や経験について話したいかを本人に確認します。",
           "spoken": "Could you tell the students about the differences and similarities between the country you're from and Japan?",
-          "audio": "audio/C042-7cb4981f2745.mp3"
+          "audio": "audio/C042-7cb4981f2745.mp3",
+          "audioUK": "audio/C042-d2a11f108ada.mp3",
+          "legacyJapanese": "児童にあなたの国と日本との違いや\n同じところを話していただけませんか。"
         },
         {
           "id": "C043",
-          "japanese": "今日の授業はどうでしたか",
+          "japanese": "今日の授業はどうでしたか。",
           "english": "How was today's class?",
-          "note": "",
+          "note": "授業直後に感想を尋ねる短い問いです。活動に絞るなら How was the game? と聞けます。",
           "spoken": "How was today's class?",
-          "audio": "audio/C043-6b9f49bb5eb3.mp3"
+          "audio": "audio/C043-6b9f49bb5eb3.mp3",
+          "audioUK": "audio/C043-20be82317fc7.mp3",
+          "legacyJapanese": "今日の授業はどうでしたか"
         },
         {
           "id": "C044",
           "japanese": "児童にアドバイスしてください。",
           "english": "Please give the students some advice.",
-          "note": "",
+          "note": "助言の対象を絞るなら some advice on pronunciation のように on の後に内容を続けます。",
           "spoken": "Please give the students some advice.",
-          "audio": "audio/C044-76688cf29bb3.mp3"
+          "audio": "audio/C044-76688cf29bb3.mp3",
+          "audioUK": "audio/C044-27a511bd13ab.mp3"
         }
       ]
     },
@@ -414,51 +483,60 @@
       "sentences": [
         {
           "id": "C045",
-          "japanese": "私たちにゲームのルールを説明してください。",
+          "japanese": "ゲームのルールを説明してください。",
           "english": "Please explain the rules of the game.",
-          "note": "",
+          "note": "説明する相手を加える場合は explain the rules to the students の語順を使います。",
           "spoken": "Please explain the rules of the game.",
-          "audio": "audio/C045-944592268e3d.mp3"
+          "audio": "audio/C045-944592268e3d.mp3",
+          "audioUK": "audio/C045-510b61a4c5cf.mp3",
+          "legacyJapanese": "私たちにゲームのルールを説明してください。"
         },
         {
           "id": "C046",
           "japanese": "スキットをやってみせましょう。",
           "english": "Let's demonstrate the skit to the class.",
-          "note": "",
+          "note": "短い劇を二人で実演する提案です。読み合わせだけなら Let's read through the script. と言えます。",
           "spoken": "Let's demonstrate the skit to the class.",
-          "audio": "audio/C046-45ca52efa444.mp3"
+          "audio": "audio/C046-45ca52efa444.mp3",
+          "audioUK": "audio/C046-c9972fff9a44.mp3"
         },
         {
           "id": "C047",
-          "japanese": "「ポケットに何を持っていますか」と\n私にたずねてください。",
-          "english": "Please ask me the question, \"What do you\nhave in your pocket?\"",
-          "note": "",
-          "spoken": "Please ask me the question, \"What do you have in your pocket?\".",
-          "audio": "audio/C047-c394d51b27fc.mp3"
+          "japanese": "「ポケットに何が入っていますか」と私にたずねてください。",
+          "english": "Please ask me, “What do you have in your pocket?”",
+          "note": "引用部分がALTに言ってほしい質問です。先に自分が答える役だと伝えておきます。",
+          "spoken": "Please ask me, What do you have in your pocket?",
+          "audio": "audio/C047-5c949a86d92b.mp3",
+          "audioUK": "audio/C047-3d0f6765ef6c.mp3",
+          "legacyJapanese": "「ポケットに何を持っていますか」と\n私にたずねてください。"
         },
         {
           "id": "C048",
-          "japanese": "あなたはAをしてください。私はBをします",
+          "japanese": "あなたはA役をお願いします。私はB役をします。",
           "english": "You'll be A, and I'll be B.",
-          "note": "",
+          "note": "台本の役割分担を伝えます。相手に選んでもらうなら Which part would you like? と尋ねます。",
           "spoken": "You'll be A, and I'll be B.",
-          "audio": "audio/C048-84145c15a4e6.mp3"
+          "audio": "audio/C048-84145c15a4e6.mp3",
+          "audioUK": "audio/C048-edfd12d122c5.mp3",
+          "legacyJapanese": "あなたはAをしてください。私はBをします"
         },
         {
           "id": "C049",
           "japanese": "やりたい人がいるかたずねてください。",
           "english": "Could you ask for volunteers?",
-          "note": "",
+          "note": "この場面の volunteers は自分からやってみたい人です。児童には Who wants to try? と聞けます。",
           "spoken": "Could you ask for volunteers?",
-          "audio": "audio/C049-15ade06889d4.mp3"
+          "audio": "audio/C049-15ade06889d4.mp3",
+          "audioUK": "audio/C049-760f80757d59.mp3"
         },
         {
           "id": "C050",
           "japanese": "ゲームをする2人を選んでください。",
           "english": "Please choose two students for the game.",
-          "note": "",
+          "note": "人数に応じて two を変えます。立候補した人から選ぶ場合は from the volunteers と加えます。",
           "spoken": "Please choose two students for the game.",
-          "audio": "audio/C050-712afb61558a.mp3"
+          "audio": "audio/C050-712afb61558a.mp3",
+          "audioUK": "audio/C050-a5f0d4ffab62.mp3"
         }
       ]
     },
@@ -469,58 +547,69 @@
         {
           "id": "C051",
           "japanese": "もう一度言ってください。",
-          "english": "Say it again, please.",
-          "note": "",
-          "spoken": "Say it again, please.",
-          "audio": "audio/C051-6d9e778e87a2.mp3"
+          "english": "Could you repeat that, please?",
+          "note": "聞き取れなかった言葉を繰り返してもらう丁寧な依頼です。that は直前の発言を指します。",
+          "spoken": "Could you repeat that, please?",
+          "audio": "audio/C051-1cc465328dfb.mp3",
+          "audioUK": "audio/C051-8efd8e6afbfd.mp3"
         },
         {
           "id": "C052",
-          "japanese": "(もう少し) ゆっくり言ってください。",
-          "english": "(A little more) Slowly, please.",
-          "note": "",
-          "spoken": "A little more Slowly, please.",
-          "audio": "audio/C052-ecab80f2d305.mp3"
+          "japanese": "もう少しゆっくり言っていただけますか。",
+          "english": "Could you say that a little more slowly?",
+          "note": "a little を添えて、話す速度を少し落としてほしいと依頼しています。",
+          "spoken": "Could you say that a little more slowly?",
+          "audio": "audio/C052-794916ed9f0c.mp3",
+          "audioUK": "audio/C052-aac82b859076.mp3",
+          "legacyJapanese": "(もう少し) ゆっくり言ってください。"
         },
         {
           "id": "C053",
-          "japanese": "英語で言ってくれませんか",
+          "japanese": "英語で言ってもらえますか。",
           "english": "Could you say that in English?",
-          "note": "",
+          "note": "that は今話題にしている言葉や内容を指します。表現を尋ねる場合は How do you say this in English? も使えます。",
           "spoken": "Could you say that in English?",
-          "audio": "audio/C053-7d6e989f528c.mp3"
+          "audio": "audio/C053-7d6e989f528c.mp3",
+          "audioUK": "audio/C053-08623e3875df.mp3",
+          "legacyJapanese": "英語で言ってくれませんか"
         },
         {
           "id": "C054",
           "japanese": "黒板に絵を描いてください。",
           "english": "Please draw the picture on the blackboard.",
-          "note": "",
+          "note": "どの絵を描くか共有できている場合の表現です。自由に一枚描いてもらうなら a picture を使います。",
           "spoken": "Please draw the picture on the blackboard.",
-          "audio": "audio/C054-ad89787823ac.mp3"
+          "audio": "audio/C054-ad89787823ac.mp3",
+          "audioUK": "audio/C054-88485b44332a.mp3"
         },
         {
           "id": "C055",
-          "japanese": "歩いて回って児童を手伝ってください。",
+          "japanese": "教室を回って児童を手伝ってください。",
           "english": "Please walk around and help the students.",
-          "note": "",
+          "note": "教室内を巡回しながら支援してもらう依頼です。担当の列やグループも伝えられます。",
           "spoken": "Please walk around and help the students.",
-          "audio": "audio/C055-baae21d0c876.mp3"
+          "audio": "audio/C055-baae21d0c876.mp3",
+          "audioUK": "audio/C055-f2fb1c554b3c.mp3",
+          "legacyJapanese": "歩いて回って児童を手伝ってください。"
         },
         {
           "id": "C056",
           "japanese": "手伝ってくれますか。",
           "english": "Could you help me?",
-          "note": "",
+          "note": "Could you ...? で丁寧に依頼します。続けて I need a hand with these cards. など、内容を伝えます。",
           "spoken": "Could you help me?",
-          "audio": "audio/C056-08a9d36d225e.mp3"
+          "audio": "audio/C056-08a9d36d225e.mp3",
+          "audioUK": "audio/C056-77589b404a26.mp3"
         },
         {
           "id": "C057",
-          "japanese": "少し(作業を中断させて)いいですか",
-          "english": "May I interrupt you for a moment?",
-          "note": "",
-          "spoken": "May I interrupt you for a moment?",
-          "audio": "audio/C057-7116401e74b9.mp3"
+          "japanese": "作業中にすみません。今、少しいいですか。",
+          "english": "Sorry to interrupt. Do you have a moment?",
+          "note": "作業中の相手に、今話せるか確認します。後でよければ It can wait. と付け加えます。",
+          "spoken": "Sorry to interrupt. Do you have a moment?",
+          "audio": "audio/C057-4d20a40f7cc7.mp3",
+          "audioUK": "audio/C057-5d935a7f98df.mp3",
+          "legacyJapanese": "少し(作業を中断させて)いいですか"
         }
       ]
     },
@@ -532,25 +621,28 @@
           "id": "C058",
           "japanese": "時間です。終了しなければなりません。",
           "english": "Time's up. We have to finish now.",
-          "note": "",
+          "note": "Time's up. は制限時間が終わった合図です。活動を終わらせる必要も続けて伝えています。",
           "spoken": "Time's up. We have to finish now.",
-          "audio": "audio/C058-cd980652aee6.mp3"
+          "audio": "audio/C058-cd980652aee6.mp3",
+          "audioUK": "audio/C058-89e5dba86304.mp3"
         },
         {
           "id": "C059",
           "japanese": "あと5分あります。",
           "english": "We have five more minutes.",
-          "note": "",
+          "note": "残り時間を伝えます。five more minutes は、文脈によって追加の5分を指すこともあります。",
           "spoken": "We have five more minutes.",
-          "audio": "audio/C059-59e31fa06477.mp3"
+          "audio": "audio/C059-59e31fa06477.mp3",
+          "audioUK": "audio/C059-720318fd94cd.mp3"
         },
         {
           "id": "C060",
           "japanese": "十分な時間はありません。",
           "english": "We don't have enough time.",
-          "note": "",
+          "note": "何をする時間が足りないかは enough time to play another game のように続けます。",
           "spoken": "We don't have enough time.",
-          "audio": "audio/C060-6d1fdc64f534.mp3"
+          "audio": "audio/C060-6d1fdc64f534.mp3",
+          "audioUK": "audio/C060-4637eb4dd98a.mp3"
         }
       ]
     },
@@ -561,74 +653,88 @@
         {
           "id": "C061",
           "japanese": "A小学校に9時に来てください。",
-          "english": "Please come to A Elementary School by\n9 o'clock.",
-          "note": "",
-          "spoken": "Please come to A Elementary School by 9 o'clock.",
-          "audio": "audio/C061-32e9c1b8d223.mp3"
+          "english": "Please come to A Elementary School at 9 o'clock.",
+          "note": "at nine は9時に、by nine は9時までに、という違いがあります。A は実際の学校名に置き換えます。",
+          "spoken": "Please come to A Elementary School at 9 o'clock.",
+          "audio": "audio/C061-a4b332ed647f.mp3",
+          "audioUK": "audio/C061-16e8039b0c64.mp3"
         },
         {
           "id": "C062",
-          "japanese": "今日のスケジュールを変更しました。",
+          "japanese": "今日の予定が変わりました。",
           "english": "Today's schedule has changed.",
-          "note": "",
+          "note": "変更があったことを伝える表現です。続けて変更後の時刻や教室を伝えます。",
           "spoken": "Today's schedule has changed.",
-          "audio": "audio/C062-bdcc978d9fd0.mp3"
+          "audio": "audio/C062-bdcc978d9fd0.mp3",
+          "audioUK": "audio/C062-76e248a3958f.mp3",
+          "legacyJapanese": "今日のスケジュールを変更しました。"
         },
         {
           "id": "C063",
-          "japanese": "今日は4時間授業があります。",
+          "japanese": "今日は授業が4コマあります。",
           "english": "You have four classes today.",
-          "note": "",
+          "note": "four classes は授業のコマ数です。合計4時間という長さを表すなら four hours と言います。",
           "spoken": "You have four classes today.",
-          "audio": "audio/C063-1af7931135f0.mp3"
+          "audio": "audio/C063-1af7931135f0.mp3",
+          "audioUK": "audio/C063-78be8ea746d3.mp3",
+          "legacyJapanese": "今日は4時間授業があります。"
         },
         {
           "id": "C064",
           "japanese": "2、3、5、6時間目に授業があります。",
-          "english": "You have classes in the second, third, fifth\nand sixth periods.",
-          "note": "",
+          "english": "You have classes in the second, third, fifth and sixth periods.",
+          "note": "授業の順番を表すため、two や three ではなく second や third などの序数を使います。",
           "spoken": "You have classes in the second, third, fifth and sixth periods.",
-          "audio": "audio/C064-c39f2a87bca7.mp3"
+          "audio": "audio/C064-c39f2a87bca7.mp3",
+          "audioUK": "audio/C064-635a9abf8413.mp3"
         },
         {
           "id": "C065",
-          "japanese": "[6年生/6年2組]の授業は2時間目です。",
-          "english": "[Grade six/Grade six, class two] will be in\nthe second period.",
-          "note": "",
-          "spoken": "Grade six will be in the second period. Grade six, class two will be in the second period.",
-          "audio": "audio/C065-c4f0340681ee.mp3"
+          "japanese": "[6年生/6年2組]の英語の授業は2時間目です。",
+          "english": "[Grade six/Grade six, class two] has English in the second period.",
+          "note": "学年全体なら Grade six、組まで示すなら Grade six, class two を使います。",
+          "spoken": "Grade six has English in the second period. Grade six, class two has English in the second period.",
+          "audio": "audio/C065-05b58ddf086c.mp3",
+          "audioUK": "audio/C065-3eb47c1c2458.mp3",
+          "legacyJapanese": "[6年生/6年2組]の授業は2時間目です。"
         },
         {
           "id": "C066",
-          "japanese": "今日の授業は40分です。",
+          "japanese": "今日の授業は1コマ40分です。",
           "english": "The classes are forty minutes long today.",
-          "note": "",
+          "note": "forty minutes long は一コマの長さです。授業の開始時刻と区別しましょう。",
           "spoken": "The classes are forty minutes long today.",
-          "audio": "audio/C066-36d8125bf3fd.mp3"
+          "audio": "audio/C066-36d8125bf3fd.mp3",
+          "audioUK": "audio/C066-ba9a32b2a7d1.mp3",
+          "legacyJapanese": "今日の授業は40分です。"
         },
         {
           "id": "C067",
           "japanese": "10分後に授業が始まります。",
           "english": "The class will start in ten minutes.",
-          "note": "",
+          "note": "in ten minutes は今から10分後です。10分間続くと言うときは for ten minutes を使います。",
           "spoken": "The class will start in ten minutes.",
-          "audio": "audio/C067-a17f816183b7.mp3"
+          "audio": "audio/C067-a17f816183b7.mp3",
+          "audioUK": "audio/C067-fe5ff5d94316.mp3"
         },
         {
           "id": "C068",
-          "japanese": "12時25分に授業が終わります",
+          "japanese": "12時25分に授業が終わります。",
           "english": "The class will finish at twelve twenty-five.",
-          "note": "",
+          "note": "時刻を数字の順に読みます。午後の12時25分と明示するなら p.m. を添えます。",
           "spoken": "The class will finish at twelve twenty-five.",
-          "audio": "audio/C068-3effa45990c0.mp3"
+          "audio": "audio/C068-3effa45990c0.mp3",
+          "audioUK": "audio/C068-f7930349f652.mp3",
+          "legacyJapanese": "12時25分に授業が終わります"
         },
         {
           "id": "C069",
           "japanese": "これが [今年/今月] のスケジュールです。",
           "english": "This is the schedule for this [year/month].",
-          "note": "",
+          "note": "年間予定には year、月間予定には month を選びます。",
           "spoken": "This is the schedule for this year. This is the schedule for this month.",
-          "audio": "audio/C069-232de0f9bafa.mp3"
+          "audio": "audio/C069-232de0f9bafa.mp3",
+          "audioUK": "audio/C069-84b95f64f600.mp3"
         }
       ]
     },
@@ -640,17 +746,19 @@
           "id": "C070",
           "japanese": "今日は図書室で授業をします。",
           "english": "Today, we will have class in the library.",
-          "note": "",
+          "note": "授業の場所を案内します。教室変更なら in the library instead of our classroom と言えます。",
           "spoken": "Today, we will have class in the library.",
-          "audio": "audio/C070-761df55d3c9f.mp3"
+          "audio": "audio/C070-761df55d3c9f.mp3",
+          "audioUK": "audio/C070-e6ba4d049cdf.mp3"
         },
         {
           "id": "C071",
           "japanese": "今日は児童を外に連れて行きましょう。",
           "english": "Let's take the students outside today.",
-          "note": "",
+          "note": "屋外での活動を提案します。校庭に限定するなら outside を to the playground に替えます。",
           "spoken": "Let's take the students outside today.",
-          "audio": "audio/C071-762cc0cba9d9.mp3"
+          "audio": "audio/C071-762cc0cba9d9.mp3",
+          "audioUK": "audio/C071-b6af3fd460c3.mp3"
         }
       ]
     },
@@ -662,193 +770,229 @@
           "id": "C072",
           "japanese": "これは5年生のカリキュラムです。",
           "english": "This is the curriculum for the fifth grade.",
-          "note": "",
+          "note": "curriculum は教育課程や学習内容全体を指します。1回分の授業の計画は lesson plan です。",
           "spoken": "This is the curriculum for the fifth grade.",
-          "audio": "audio/C072-bd23b3acd678.mp3"
+          "audio": "audio/C072-bd23b3acd678.mp3",
+          "audioUK": "audio/C072-0124649c5bcd.mp3"
         },
         {
           "id": "C073",
           "japanese": "これは今日の指導案です。",
           "english": "This is today's lesson plan.",
-          "note": "",
+          "note": "その日の授業の流れを共有するときに使います。該当箇所を示しながら説明します。",
           "spoken": "This is today's lesson plan.",
-          "audio": "audio/C073-8cb80925a6cf.mp3"
+          "audio": "audio/C073-8cb80925a6cf.mp3",
+          "audioUK": "audio/C073-3e2aefac3a05.mp3"
         },
         {
           "id": "C074",
           "japanese": "この単元では [色/買い物] について学びます。",
-          "english": "The students are going to learn about\n[colors/shopping] in this unit.",
-          "note": "",
+          "english": "The students are going to learn about [colors/shopping] in this unit.",
+          "note": "単元で取り上げるテーマを about の後に入れます。例は色と買い物です。",
           "spoken": "The students are going to learn about colors in this unit. The students are going to learn about shopping in this unit.",
-          "audio": "audio/C074-907ccb960daa.mp3"
+          "audio": "audio/C074-907ccb960daa.mp3",
+          "audioUK": "audio/C074-4b5631d5ac0d.mp3"
         },
         {
           "id": "C075",
           "japanese": "児童にこれらの基本表現を使ってほしいです。",
-          "english": "We want the students to use these basic\nphrases.",
-          "note": "",
+          "english": "We want the students to use these basic phrases.",
+          "note": "want の後に、誰に何をしてほしいかを the students to use ... の順で示します。",
           "spoken": "We want the students to use these basic phrases.",
-          "audio": "audio/C075-a09a057c94e0.mp3"
+          "audio": "audio/C075-a09a057c94e0.mp3",
+          "audioUK": "audio/C075-9ef1c634e7e2.mp3"
         },
         {
           "id": "C076",
           "japanese": "「はい、どうぞ」という表現を教えたいのですが。",
           "english": "I'd like to teach the phrase, \"Here you are.\"",
-          "note": "",
-          "spoken": "I'd like to teach the phrase, \"Here you are.\".",
-          "audio": "audio/C076-9669ed66d937.mp3"
+          "note": "Here you are. は物を手渡すときの表現です。引用部分を教えたい言い回しに置き換えます。",
+          "spoken": "I'd like to teach the phrase, Here you are.",
+          "audio": "audio/C076-d90a7fc55e52.mp3",
+          "audioUK": "audio/C076-22b3ab1cd1a8.mp3"
         },
         {
           "id": "C077",
-          "japanese": "この単元の最後には自己紹介ができるように\nなってほしいです。",
-          "english": "At the end of this unit we want the students\nto be able to introduce themselves.",
-          "note": "",
+          "japanese": "この単元の最後には自己紹介ができるようになってほしいです。",
+          "english": "At the end of this unit we want the students to be able to introduce themselves.",
+          "note": "単元の目標を伝えます。be able to の後に児童ができるようになる行動を置きます。",
           "spoken": "At the end of this unit we want the students to be able to introduce themselves.",
-          "audio": "audio/C077-b21a0916d367.mp3"
+          "audio": "audio/C077-b21a0916d367.mp3",
+          "audioUK": "audio/C077-c2d444455a7a.mp3",
+          "legacyJapanese": "この単元の最後には自己紹介ができるように\nなってほしいです。"
         },
         {
           "id": "C078",
-          "japanese": "児童は世界中の伝統的な衣装について\n学びたいと思っています。",
-          "english": "The students would like to learn about\ntraditional clothes from around the world.",
-          "note": "",
+          "japanese": "児童は世界中の伝統的な衣装について学びたいと思っています。",
+          "english": "The students would like to learn about traditional clothes from around the world.",
+          "note": "would like to は児童の希望を伝えます。教師の指導目標と区別して使います。",
           "spoken": "The students would like to learn about traditional clothes from around the world.",
-          "audio": "audio/C078-047c3c845857.mp3"
+          "audio": "audio/C078-047c3c845857.mp3",
+          "audioUK": "audio/C078-df3994740d7e.mp3",
+          "legacyJapanese": "児童は世界中の伝統的な衣装について\n学びたいと思っています。"
         },
         {
           "id": "C079",
-          "japanese": "これらの単語を「使いたい/教えたい」です",
+          "japanese": "これらの単語を[使いたい/教えたい]です。",
           "english": "I want to [use/teach] these words.",
-          "note": "",
+          "note": "授業中に使う場合は use、学習対象として教える場合は teach を選びます。",
           "spoken": "I want to use these words. I want to teach these words.",
-          "audio": "audio/C079-d5623b22c462.mp3"
+          "audio": "audio/C079-d5623b22c462.mp3",
+          "audioUK": "audio/C079-afaa20bdf569.mp3",
+          "legacyJapanese": "これらの単語を「使いたい/教えたい」です"
         },
         {
           "id": "C080",
           "japanese": "児童はこれらの単語を知っています。",
           "english": "The students know these words.",
-          "note": "",
+          "note": "既に知っている語彙を示します。児童が自力で使えるかどうかは別に確認します。",
           "spoken": "The students know these words.",
-          "audio": "audio/C080-ebafb2f67db8.mp3"
+          "audio": "audio/C080-ebafb2f67db8.mp3",
+          "audioUK": "audio/C080-8064b6f21543.mp3"
         },
         {
           "id": "C081",
-          "japanese": "児童はこれらの単語を知りません。\n新出単語です。",
-          "english": "The students don't know these words.\nThese are new words.",
-          "note": "",
-          "spoken": "The students don't know these words. These are new words.",
-          "audio": "audio/C081-465a7bb4d1ab.mp3"
+          "japanese": "児童はこれらの単語を初めて学びます。",
+          "english": "These words are new to the students.",
+          "note": "new to the students は、児童にとって初めての内容という意味です。",
+          "spoken": "These words are new to the students.",
+          "audio": "audio/C081-6e8bb86f77ce.mp3",
+          "audioUK": "audio/C081-80c4c2844b34.mp3",
+          "legacyJapanese": "児童はこれらの単語を知りません。\n新出単語です。"
         },
         {
           "id": "C082",
           "japanese": "どう綴るのですか。",
           "english": "How do you spell it?",
-          "note": "",
+          "note": "つづりを一文字ずつ確認したいときの質問です。it を単語に置き換えることもできます。",
           "spoken": "How do you spell it?",
-          "audio": "audio/C082-5cd94d0fddcf.mp3"
+          "audio": "audio/C082-5cd94d0fddcf.mp3",
+          "audioUK": "audio/C082-08c0cfa32cf6.mp3"
         },
         {
           "id": "C083",
           "japanese": "どう発音するのですか。",
           "english": "How do you pronounce it?",
-          "note": "",
+          "note": "発音の見本を聞きたいときに使います。文字を示して this word と言っても伝わります。",
           "spoken": "How do you pronounce it?",
-          "audio": "audio/C083-ff4c5356504d.mp3"
+          "audio": "audio/C083-ff4c5356504d.mp3",
+          "audioUK": "audio/C083-8b16c7fde9cd.mp3"
         },
         {
           "id": "C084",
-          "japanese": "児童は “What animals do you like?\"\n\"I like dogs.”の表現を学んでいます。",
-          "english": "The students are learning the expressions,\n\"What animals do you like?\" \"I like dogs.\"",
-          "note": "",
-          "spoken": "The students are learning the expressions, \"What animals do you like?\" \"I like dogs.\".",
-          "audio": "audio/C084-b990ef7983b3.mp3"
+          "japanese": "児童は「好きな動物は何ですか」「犬が好きです」という表現を学んでいます。",
+          "english": "The students are learning “What animals do you like?” and “I like dogs.”",
+          "note": "質問と返答を一組で紹介しています。実演では二人で役割を分けます。",
+          "spoken": "The students are learning, What animals do you like? And, I like dogs.",
+          "audio": "audio/C084-39cc0a0f0d1e.mp3",
+          "audioUK": "audio/C084-477b63dad3bb.mp3",
+          "legacyJapanese": "児童は “What animals do you like?\"\n\"I like dogs.”の表現を学んでいます。"
         },
         {
           "id": "C085",
-          "japanese": "あなたの国の動物について\n話してもらえませんか。",
-          "english": "Could you talk about animals found in your\ncountry?",
-          "note": "",
+          "japanese": "出身の国にいる動物について話してもらえますか。",
+          "english": "Could you talk about animals found in your country?",
+          "note": "動物の話を依頼します。地域を限定したい場合は in your area も使えます。",
           "spoken": "Could you talk about animals found in your country?",
-          "audio": "audio/C085-3fdd50215f16.mp3"
+          "audio": "audio/C085-3fdd50215f16.mp3",
+          "audioUK": "audio/C085-28163e36ae9c.mp3",
+          "legacyJapanese": "あなたの国の動物について\n話してもらえませんか。"
         },
         {
           "id": "C086",
           "japanese": "動物の名前を使ったゲームを知っていますか。",
           "english": "Do you know any games using animal names?",
-          "note": "",
+          "note": "animal names は動物の名前です。題材を変えるときは colors や numbers に置き換えます。",
           "spoken": "Do you know any games using animal names?",
-          "audio": "audio/C086-ee335aa025bd.mp3"
+          "audio": "audio/C086-ee335aa025bd.mp3",
+          "audioUK": "audio/C086-1b6918873d34.mp3"
         },
         {
           "id": "C087",
           "japanese": "動物の歌を知っていますか。",
           "english": "Do you know any songs about animals?",
-          "note": "",
+          "note": "about の後に歌の題材を置きます。特定の単語を含む歌なら songs with the word ... と言えます。",
           "spoken": "Do you know any songs about animals?",
-          "audio": "audio/C087-1a0ee3edaaf4.mp3"
+          "audio": "audio/C087-1a0ee3edaaf4.mp3",
+          "audioUK": "audio/C087-faeaad053185.mp3"
         },
         {
           "id": "C088",
           "japanese": "何か提案はありませんか。",
           "english": "Do you have any suggestions?",
-          "note": "",
+          "note": "相手の提案を広く求めます。for the next lesson と加えると相談の範囲を絞れます。",
           "spoken": "Do you have any suggestions?",
-          "audio": "audio/C088-ae7ca950ebe6.mp3"
+          "audio": "audio/C088-ae7ca950ebe6.mp3",
+          "audioUK": "audio/C088-29d65cc3c9b4.mp3"
         },
         {
           "id": "C089",
           "japanese": "一緒にクイズをしましょう。",
           "english": "Let's do the quiz together.",
-          "note": "",
+          "note": "一緒にクイズに取り組む提案です。クイズを作る場合は make a quiz を使います。",
           "spoken": "Let's do the quiz together.",
-          "audio": "audio/C089-e0ed46f7781a.mp3"
+          "audio": "audio/C089-e0ed46f7781a.mp3",
+          "audioUK": "audio/C089-e322d2ffadc0.mp3"
         },
         {
           "id": "C090",
-          "japanese": "児童に [会話/対話] のモデルを\nやって見せます。",
-          "english": "We will show the students a model of the\n[conversation/dialog].",
-          "note": "",
-          "spoken": "We will show the students a model of the conversation. We will show the students a model of the dialog.",
-          "audio": "audio/C090-8b8f2d2c5aa7.mp3"
+          "japanese": "児童に会話の見本を見せます。",
+          "english": "We'll model the conversation for the students.",
+          "note": "model はここでは動詞で、児童がまねできるように実演することです。",
+          "spoken": "We'll model the conversation for the students.",
+          "audio": "audio/C090-de4abfaedd9d.mp3",
+          "audioUK": "audio/C090-677bf402f0f0.mp3",
+          "legacyJapanese": "児童に [会話/対話] のモデルを\nやって見せます。"
         },
         {
           "id": "C091",
-          "japanese": "歌った後、ゲームをしたいです",
+          "japanese": "歌の後にゲームをしたいです。",
           "english": "After the song, I want to play a game.",
-          "note": "",
+          "note": "活動の順序を相談します。相手に提案する形なら How about a game after the song? と言えます。",
           "spoken": "After the song, I want to play a game.",
-          "audio": "audio/C091-902e78bd560b.mp3"
+          "audio": "audio/C091-902e78bd560b.mp3",
+          "audioUK": "audio/C091-e50793a73988.mp3",
+          "legacyJapanese": "歌った後、ゲームをしたいです"
         },
         {
           "id": "C092",
-          "japanese": "サイモン・セズ・ゲームをした後、\n歌を歌いましょう。",
+          "japanese": "サイモン・セズ・ゲームをした後、歌を歌いましょう。",
           "english": "After playing Simon Says, let's sing a song.",
-          "note": "",
+          "note": "after の直後に動作を置く場合は playing の形を使います。Simon Says はゲームの名前です。",
           "spoken": "After playing Simon Says, let's sing a song.",
-          "audio": "audio/C092-4ae197485dc8.mp3"
+          "audio": "audio/C092-4ae197485dc8.mp3",
+          "audioUK": "audio/C092-88d540e3d6fb.mp3",
+          "legacyJapanese": "サイモン・セズ・ゲームをした後、\n歌を歌いましょう。"
         },
         {
           "id": "C093",
-          "japanese": "私がピアノを弾いている間、\n児童と歌を歌ってくれませんか。",
-          "english": "While I am playing the piano, could you\nsing with the students?",
-          "note": "",
+          "japanese": "私がピアノを弾いている間、児童と歌を歌ってくれませんか。",
+          "english": "While I am playing the piano, could you sing with the students?",
+          "note": "while で同時に行う二つの動作をつなぎ、ピアノと歌の役割を分けています。",
           "spoken": "While I am playing the piano, could you sing with the students?",
-          "audio": "audio/C093-c1278060b520.mp3"
+          "audio": "audio/C093-c1278060b520.mp3",
+          "audioUK": "audio/C093-a9313bbf7326.mp3",
+          "legacyJapanese": "私がピアノを弾いている間、\n児童と歌を歌ってくれませんか。"
         },
         {
           "id": "C094",
-          "japanese": "あなたがサイモン・セズ・ゲームをしている間\n私は歌の用意をします。",
-          "english": "While you are playing Simon Says,\nI will get the music ready.",
-          "note": "",
+          "japanese": "あなたがサイモン・セズ・ゲームをしている間に、私が音楽の準備をします。",
+          "english": "While you are playing Simon Says, I will get the music ready.",
+          "note": "役割を分担するときの表現です。get ... ready は必要なものを準備するという意味です。",
           "spoken": "While you are playing Simon Says, I will get the music ready.",
-          "audio": "audio/C094-8673b1e23281.mp3"
+          "audio": "audio/C094-8673b1e23281.mp3",
+          "audioUK": "audio/C094-8bdd19304249.mp3",
+          "legacyJapanese": "あなたがサイモン・セズ・ゲームをしている間\n私は歌の用意をします。"
         },
         {
           "id": "C095",
-          "japanese": "この方法でゲームをしてみましょう。",
+          "japanese": "この方法でゲームをしてみるのはどうでしょう。",
           "english": "Maybe we can play the game this way.",
-          "note": "",
+          "note": "Maybe we can ... は、ほかの案も受け入れる余地を残した提案です。",
           "spoken": "Maybe we can play the game this way.",
-          "audio": "audio/C095-2ad49a8b44c7.mp3"
+          "audio": "audio/C095-2ad49a8b44c7.mp3",
+          "audioUK": "audio/C095-225fe44b7b86.mp3",
+          "legacyJapanese": "この方法でゲームをしてみましょう。"
         }
       ]
     },
@@ -860,105 +1004,125 @@
           "id": "C096",
           "japanese": "今日の授業についてどう思いましたか。",
           "english": "What did you think of today's lesson?",
-          "note": "",
+          "note": "具体的な感想を求める質問です。lesson を pair work に替えるとペア活動に絞れます。",
           "spoken": "What did you think of today's lesson?",
-          "audio": "audio/C096-65f99433f7f7.mp3"
+          "audio": "audio/C096-65f99433f7f7.mp3",
+          "audioUK": "audio/C096-bd924bdc1c39.mp3"
         },
         {
           "id": "C097",
-          "japanese": "今日の授業は「とてもよかった/\nそんなによくなかった」です。",
-          "english": "Today's lesson was [very good/\nnot so good].",
-          "note": "",
-          "spoken": "Today's lesson was very good. Today's lesson was not so good.",
-          "audio": "audio/C097-d3669c15891f.mp3"
+          "japanese": "今日の授業は[とてもうまくいきました/あまりうまくいきませんでした]。",
+          "english": "Today's lesson [went very well/didn't go so well].",
+          "note": "went well は物事がうまく進んだことを表します。理由や改善案も続けて伝えます。",
+          "spoken": "Today's lesson went very well. Today's lesson didn't go so well.",
+          "audio": "audio/C097-27b4f9c9b495.mp3",
+          "audioUK": "audio/C097-ea5dd638bbac.mp3",
+          "legacyJapanese": "今日の授業は「とてもよかった/\nそんなによくなかった」です。"
         },
         {
           "id": "C098",
-          "japanese": "もっと(児童に)ゆっくり話す必要があります。",
-          "english": "You need to speak more slowly (to the students).",
-          "note": "",
-          "spoken": "You need to speak more slowly to the students.",
-          "audio": "audio/C098-2c00aa3d1e35.mp3"
+          "japanese": "次は、児童にもう少しゆっくり話してみませんか。",
+          "english": "Could we try speaking a little more slowly to the students next time?",
+          "note": "we を使い、二人で試す改善策として提案します。相手個人に頼む場合は Could you ...? が使えます。",
+          "spoken": "Could we try speaking a little more slowly to the students next time?",
+          "audio": "audio/C098-69240e3e7ff9.mp3",
+          "audioUK": "audio/C098-ff965edaee79.mp3",
+          "legacyJapanese": "もっと(児童に)ゆっくり話す必要があります。"
         },
         {
           "id": "C099",
-          "japanese": "もう少し [ゆっくり/大きな声で]\n言っていただけませんか。",
-          "english": "Could you speak [more slowly/in a louder\nvoice]?",
-          "note": "",
+          "japanese": "もう少し[ゆっくり/大きな声で]言っていただけませんか。",
+          "english": "Could you speak [more slowly/in a louder voice]?",
+          "note": "速度なら more slowly、声量なら in a louder voice を選びます。どの場面かも伝えると具体的です。",
           "spoken": "Could you speak more slowly? Could you speak in a louder voice?",
-          "audio": "audio/C099-6d24c048ce61.mp3"
+          "audio": "audio/C099-6d24c048ce61.mp3",
+          "audioUK": "audio/C099-a98ee74ad2aa.mp3",
+          "legacyJapanese": "もう少し [ゆっくり/大きな声で]\n言っていただけませんか。"
         },
         {
           "id": "C100",
-          "japanese": "もう少し簡単な英語で言っていただけませんか",
+          "japanese": "もう少し簡単な英語で言っていただけませんか。",
           "english": "Could you speak in simpler English?",
-          "note": "",
+          "note": "simpler は語彙や文の構造を分かりやすくすることです。話す速度とは別の依頼です。",
           "spoken": "Could you speak in simpler English?",
-          "audio": "audio/C100-62e14c2e464d.mp3"
+          "audio": "audio/C100-62e14c2e464d.mp3",
+          "audioUK": "audio/C100-2e25d07621c4.mp3",
+          "legacyJapanese": "もう少し簡単な英語で言っていただけませんか"
         },
         {
           "id": "C101",
-          "japanese": "よいアイディアですが･･･。",
-          "english": "That's a good idea, but...",
-          "note": "",
-          "spoken": "That's a good idea, but...",
-          "audio": "audio/C101-c74d2188ce04.mp3"
+          "japanese": "よい考えですね。一つ気になることがあります。",
+          "english": "That's a good idea. I have one concern.",
+          "note": "提案のよい点を認めた上で、気になる点を一つ取り上げます。続けてその内容を説明します。",
+          "spoken": "That's a good idea. I have one concern.",
+          "audio": "audio/C101-0f959ffe2740.mp3",
+          "audioUK": "audio/C101-fcf89defb065.mp3",
+          "legacyJapanese": "よいアイディアですが･･･。"
         },
         {
           "id": "C102",
           "japanese": "はっきりとはわかりません。",
           "english": "I'm not sure.",
-          "note": "",
+          "note": "まだ判断がつかないときの表現です。Let me check. と続けると、確認する意思を伝えられます。",
           "spoken": "I'm not sure.",
-          "audio": "audio/C102-756f9cffeaa0.mp3"
+          "audio": "audio/C102-756f9cffeaa0.mp3",
+          "audioUK": "audio/C102-ce33257f2f58.mp3"
         },
         {
           "id": "C103",
           "japanese": "大丈夫です。",
           "english": "No problem.",
-          "note": "",
+          "note": "依頼を快く受けたり、お礼に応じたりするときに使います。体調が大丈夫という意味なら I'm fine. です。",
           "spoken": "No problem.",
-          "audio": "audio/C103-cae8c50beb0f.mp3"
+          "audio": "audio/C103-cae8c50beb0f.mp3",
+          "audioUK": "audio/C103-3292ef83a5ce.mp3"
         },
         {
           "id": "C104",
           "japanese": "なるほど。",
           "english": "I see.",
-          "note": "",
+          "note": "相手の説明を理解したことを伝えます。賛成を明示するなら I agree. と言います。",
           "spoken": "I see.",
-          "audio": "audio/C104-b8059f065c36.mp3"
+          "audio": "audio/C104-b8059f065c36.mp3",
+          "audioUK": "audio/C104-acbad1138b77.mp3"
         },
         {
           "id": "C105",
           "japanese": "ゲームを変えた方がよいと思います。",
           "english": "I think we should change the game.",
-          "note": "",
+          "note": "change the game はゲームの変更です。ルールだけ変えるなら change the rules と言います。",
           "spoken": "I think we should change the game.",
-          "audio": "audio/C105-23beddb79d62.mp3"
+          "audio": "audio/C105-23beddb79d62.mp3",
+          "audioUK": "audio/C105-6e087cc07c7b.mp3"
         },
         {
           "id": "C106",
-          "japanese": "5年生にとってはよくないと思います。",
-          "english": "I don't think it's good for the fifth graders.",
-          "note": "",
-          "spoken": "I don't think it's good for the fifth graders.",
-          "audio": "audio/C106-3ac78dd7a1c0.mp3"
+          "japanese": "5年生には少し難しいかもしれません。",
+          "english": "It might be a bit difficult for the fifth graders.",
+          "note": "難しさを断定せずに伝えます。どの部分を簡単にするとよいかも提案できます。",
+          "spoken": "It might be a bit difficult for the fifth graders.",
+          "audio": "audio/C106-90399fda70fa.mp3",
+          "audioUK": "audio/C106-00c2d5729889.mp3",
+          "legacyJapanese": "5年生にとってはよくないと思います。"
         },
         {
           "id": "C107",
           "japanese": "6年生にとってはその方がよいと思います。",
           "english": "I think it's better for the sixth graders.",
-          "note": "",
+          "note": "better は二つの案を比べるときに使います。it がどの案かを示して話します。",
           "spoken": "I think it's better for the sixth graders.",
-          "audio": "audio/C107-749985ccf963.mp3"
+          "audio": "audio/C107-749985ccf963.mp3",
+          "audioUK": "audio/C107-a21e2d4634d8.mp3"
         },
         {
           "id": "C108",
-          "japanese": "授業をもっとよくするための提案は\nありませんか。",
-          "english": "Do you have any suggestions to make the\nclass better?",
-          "note": "",
+          "japanese": "授業をもっとよくするための提案はありませんか。",
+          "english": "Do you have any suggestions to make the class better?",
+          "note": "授業全体の改善案を尋ねます。活動に絞る場合は the class を the activity に替えます。",
           "spoken": "Do you have any suggestions to make the class better?",
-          "audio": "audio/C108-055e6dcaa344.mp3"
+          "audio": "audio/C108-055e6dcaa344.mp3",
+          "audioUK": "audio/C108-dfe47f404c55.mp3",
+          "legacyJapanese": "授業をもっとよくするための提案は\nありませんか。"
         }
       ]
     },
@@ -970,25 +1134,29 @@
           "id": "C109",
           "japanese": "これは次の時間の指導案です。",
           "english": "This is the lesson plan for the next class.",
-          "note": "",
+          "note": "次の授業の指導案を共有するときに使います。next class は次に行う授業を指します。",
           "spoken": "This is the lesson plan for the next class.",
-          "audio": "audio/C109-091ab42cba0e.mp3"
+          "audio": "audio/C109-091ab42cba0e.mp3",
+          "audioUK": "audio/C109-e223527f69ad.mp3"
         },
         {
           "id": "C110",
           "japanese": "次の時間では新しい活動を始めます。",
           "english": "We will start a new activity in the next class.",
-          "note": "",
+          "note": "初めての活動を予告します。活動名が決まっていれば a new activity を具体的な名前に替えます。",
           "spoken": "We will start a new activity in the next class.",
-          "audio": "audio/C110-7847a6c04d79.mp3"
+          "audio": "audio/C110-7847a6c04d79.mp3",
+          "audioUK": "audio/C110-8e8add138a7d.mp3"
         },
         {
           "id": "C111",
-          "japanese": "次の時間はいろいろな言葉での挨拶について\n学びます。",
-          "english": "In the next class, we will learn about\ngreetings in many languages.",
-          "note": "",
+          "japanese": "次の時間はいろいろな言葉での挨拶について学びます。",
+          "english": "In the next class, we will learn about greetings in many languages.",
+          "note": "greetings はあいさつの表現です。使用する言語が決まっていれば言語名を挙げます。",
           "spoken": "In the next class, we will learn about greetings in many languages.",
-          "audio": "audio/C111-bfbb5896a466.mp3"
+          "audio": "audio/C111-bfbb5896a466.mp3",
+          "audioUK": "audio/C111-e7e9bf27b456.mp3",
+          "legacyJapanese": "次の時間はいろいろな言葉での挨拶について\n学びます。"
         }
       ]
     },
@@ -998,51 +1166,59 @@
       "sentences": [
         {
           "id": "C112",
-          "japanese": "コンピュータでワークシートを\n作ってくださいませんか。",
-          "english": "Could you make a worksheet on the\ncomputer?",
-          "note": "",
-          "spoken": "Could you make a worksheet on the computer?",
-          "audio": "audio/C112-fb7310b02557.mp3"
+          "japanese": "ワークシートを作っていただけますか。",
+          "english": "Could you make a worksheet?",
+          "note": "教材作成を依頼します。期限を相談するなら Would Friday work for you? と聞けます。",
+          "spoken": "Could you make a worksheet?",
+          "audio": "audio/C112-3d752e660498.mp3",
+          "audioUK": "audio/C112-54cb12ac670d.mp3",
+          "legacyJapanese": "コンピュータでワークシートを\n作ってくださいませんか。"
         },
         {
           "id": "C113",
           "japanese": "このワークシートをコピーしていいですか。",
           "english": "May I make copies of this worksheet?",
-          "note": "",
+          "note": "コピーしてよいか許可を求めます。必要な部数を伝えるなら make thirty copies などと言います。",
           "spoken": "May I make copies of this worksheet?",
-          "audio": "audio/C113-a664248e77f1.mp3"
+          "audio": "audio/C113-a664248e77f1.mp3",
+          "audioUK": "audio/C113-f0d69dcd3b06.mp3"
         },
         {
           "id": "C114",
           "japanese": "コンピュータにデータを入力しましょう。",
           "english": "Let's put the data into the computer.",
-          "note": "",
+          "note": "入力先を具体的にする場合は enter the data into the spreadsheet と言えます。",
           "spoken": "Let's put the data into the computer.",
-          "audio": "audio/C114-9ed294b2af49.mp3"
+          "audio": "audio/C114-9ed294b2af49.mp3",
+          "audioUK": "audio/C114-bed8ed29381f.mp3"
         },
         {
           "id": "C115",
-          "japanese": "あなたのUSBメモリースティックを使う前に\n(このように) ウイルスチェックをしてください",
-          "english": "Please do a virus check (like this) before\nyou use your USB memory stick.",
-          "note": "",
-          "spoken": "Please do a virus check like this before you use your USB memory stick.",
-          "audio": "audio/C115-ff92b2253bbc.mp3"
+          "japanese": "USBメモリーを使う前にウイルスチェックをしてください。",
+          "english": "Please scan the USB drive for viruses before you use it.",
+          "note": "scan ... for viruses はウイルスの有無を調べることです。機器を示しながら依頼します。",
+          "spoken": "Please scan the U S B drive for viruses before you use it.",
+          "audio": "audio/C115-18e25502c0ce.mp3",
+          "audioUK": "audio/C115-278f7dde3f97.mp3",
+          "legacyJapanese": "あなたのUSBメモリースティックを使う前に\n(このように) ウイルスチェックをしてください"
         },
         {
           "id": "C116",
           "japanese": "練習用のビデオを作りましょう。",
           "english": "Let's make a practice video.",
-          "note": "",
+          "note": "児童が練習に使う動画を作る提案です。手本を撮るなら Let's record a demonstration. と言えます。",
           "spoken": "Let's make a practice video.",
-          "audio": "audio/C116-a56d5600c489.mp3"
+          "audio": "audio/C116-a56d5600c489.mp3",
+          "audioUK": "audio/C116-88c15fb7f24c.mp3"
         },
         {
           "id": "C117",
           "japanese": "絵カードを作らなければなりません。",
           "english": "We need to make picture cards.",
-          "note": "",
+          "note": "picture cards は絵を見せるカードです。枚数が決まっていれば make ten picture cards と言えます。",
           "spoken": "We need to make picture cards.",
-          "audio": "audio/C117-113c1871633e.mp3"
+          "audio": "audio/C117-113c1871633e.mp3",
+          "audioUK": "audio/C117-b204cece3990.mp3"
         }
       ]
     },
@@ -1054,25 +1230,30 @@
           "id": "C118",
           "japanese": "児童と一緒に昼食を食べられますか。",
           "english": "Could you have lunch with the students?",
-          "note": "",
+          "note": "昼食への誘いです。参加できるか予定を尋ねるなら Are you free for lunch? も使えます。",
           "spoken": "Could you have lunch with the students?",
-          "audio": "audio/C118-87810956efb5.mp3"
+          "audio": "audio/C118-87810956efb5.mp3",
+          "audioUK": "audio/C118-92534aafa2ed.mp3"
         },
         {
           "id": "C119",
-          "japanese": "この児童には特別な支援が必要です。",
-          "english": "This student has special needs.",
-          "note": "",
-          "spoken": "This student has special needs.",
-          "audio": "audio/C119-294135fbc821.mp3"
+          "japanese": "この児童には少し手助けが必要です。",
+          "english": "This student needs a little extra support.",
+          "note": "個別の相談では、必要な支援を具体的に伝えます。例は More time would help. です。",
+          "spoken": "This student needs a little extra support.",
+          "audio": "audio/C119-9de725f6e22f.mp3",
+          "audioUK": "audio/C119-698df2462779.mp3",
+          "legacyJapanese": "この児童には特別な支援が必要です。"
         },
         {
           "id": "C120",
-          "japanese": "この児童は[自閉症です/耳に障害があります/\n目に障害があります]。",
-          "english": "This student has [autism/trouble hearing/\ntrouble seeing].",
-          "note": "",
-          "spoken": "This student has autism. This student has trouble hearing. This student has trouble seeing.",
-          "audio": "audio/C120-586706b5c75d.mp3"
+          "japanese": "この児童には、指示を文字でも示すと伝わりやすいです。",
+          "english": "Written instructions help this student follow along.",
+          "note": "児童の診断名に頼らず、授業で役立つ具体的な方法を共有する例です。",
+          "spoken": "Written instructions help this student follow along.",
+          "audio": "audio/C120-2d1f39f1f597.mp3",
+          "audioUK": "audio/C120-e4aa12c5d80c.mp3",
+          "legacyJapanese": "この児童は[自閉症です/耳に障害があります/\n目に障害があります]。"
         }
       ]
     },
@@ -1082,163 +1263,186 @@
       "sentences": [
         {
           "id": "C121",
-          "japanese": "テキスト",
+          "japanese": "教科書",
           "english": "textbook",
-          "note": "",
+          "note": "教科書を開く指示は Open your textbook. です。書き込み用の問題集は workbook と呼びます。",
           "spoken": "textbook.",
-          "audio": "audio/C121-18ab0ace246c.mp3"
+          "audio": "audio/C121-18ab0ace246c.mp3",
+          "audioUK": "audio/C121-928f88b95d32.mp3",
+          "legacyJapanese": "テキスト"
         },
         {
           "id": "C122",
           "japanese": "DVDプレーヤー",
           "english": "DVD player",
-          "note": "",
+          "note": "DVDを再生する機器です。具体的な操作は Press play. と言えます。",
           "spoken": "DVD player.",
-          "audio": "audio/C122-058099988669.mp3"
+          "audio": "audio/C122-058099988669.mp3",
+          "audioUK": "audio/C122-f4fd66f50ddf.mp3"
         },
         {
           "id": "C123",
           "japanese": "ワークシート",
           "english": "worksheet",
-          "note": "",
+          "note": "配布して記入する学習用紙です。Please pass out the worksheets. は配布の依頼です。",
           "spoken": "worksheet.",
-          "audio": "audio/C123-cb31030fb311.mp3"
+          "audio": "audio/C123-cb31030fb311.mp3",
+          "audioUK": "audio/C123-28c1e695485c.mp3"
         },
         {
           "id": "C124",
-          "japanese": "OHC",
-          "english": "overhead camera",
-          "note": "",
-          "spoken": "overhead camera.",
-          "audio": "audio/C124-97f9afc6b6c7.mp3"
+          "japanese": "実物投影機（書画カメラ）",
+          "english": "document camera",
+          "note": "手元の教材や実物を画面に映す機器です。英国では visualiser とも呼ばれます。",
+          "spoken": "document camera.",
+          "audio": "audio/C124-df390c66b330.mp3",
+          "audioUK": "audio/C124-4540c5f07730.mp3",
+          "legacyJapanese": "OHC"
         },
         {
           "id": "C125",
           "japanese": "絵カード",
           "english": "picture card",
-          "note": "",
+          "note": "絵を示して What's this? と尋ねる活動で使えます。文字のみのカードは word card です。",
           "spoken": "picture card.",
-          "audio": "audio/C125-71123aa762f2.mp3"
+          "audio": "audio/C125-71123aa762f2.mp3",
+          "audioUK": "audio/C125-feb6d09aad5c.mp3"
         },
         {
           "id": "C126",
           "japanese": "液晶プロジェクター",
           "english": "projector",
-          "note": "",
+          "note": "投影機を広く指します。液晶式と明示する場合は LCD projector と言います。",
           "spoken": "projector.",
-          "audio": "audio/C126-399470bd3ba0.mp3"
+          "audio": "audio/C126-399470bd3ba0.mp3",
+          "audioUK": "audio/C126-4239bd5266bd.mp3"
         },
         {
           "id": "C127",
           "japanese": "絵本",
           "english": "picture book",
-          "note": "",
+          "note": "絵本を読む活動では Let's read a picture book. と言えます。",
           "spoken": "picture book.",
-          "audio": "audio/C127-251a59d78112.mp3"
+          "audio": "audio/C127-251a59d78112.mp3",
+          "audioUK": "audio/C127-0c44e2a81a46.mp3"
         },
         {
           "id": "C128",
           "japanese": "パソコン",
-          "english": "PC/personal computer",
-          "note": "",
-          "spoken": "PC. personal computer.",
-          "audio": "audio/C128-4076b0567be1.mp3"
+          "english": "computer / PC",
+          "note": "PC は personal computer の略です。ノートパソコンを指定するなら laptop が使えます。",
+          "spoken": "computer. PC.",
+          "audio": "audio/C128-a54fe7b3bca8.mp3",
+          "audioUK": "audio/C128-c61fe8da4cb7.mp3"
         },
         {
           "id": "C129",
           "japanese": "サイコロ",
           "english": "dice",
-          "note": "",
+          "note": "サイコロを一つ振る指示は Roll the die. です。複数なら Roll the dice. と言えます。",
           "spoken": "dice.",
-          "audio": "audio/C129-8460004b02f8.mp3"
+          "audio": "audio/C129-8460004b02f8.mp3",
+          "audioUK": "audio/C129-04cb8a9326cd.mp3"
         },
         {
           "id": "C130",
           "japanese": "タブレットパソコン",
           "english": "tablet",
-          "note": "",
+          "note": "授業では tablet computer を短く tablet と呼べます。タップする操作は tap です。",
           "spoken": "tablet.",
-          "audio": "audio/C130-25304e9c0858.mp3"
+          "audio": "audio/C130-25304e9c0858.mp3",
+          "audioUK": "audio/C130-154fd3a54b8c.mp3"
         },
         {
           "id": "C131",
           "japanese": "指人形",
-          "english": "[finger/hand] puppet",
-          "note": "",
-          "spoken": "finger puppet. hand puppet.",
-          "audio": "audio/C131-d9efea091eff.mp3"
+          "english": "finger puppet",
+          "note": "指にはめる人形です。手全体を入れて動かす人形は hand puppet と呼び分けます。",
+          "spoken": "finger puppet.",
+          "audio": "audio/C131-23fa97b320d5.mp3",
+          "audioUK": "audio/C131-46ee387205ce.mp3"
         },
         {
           "id": "C132",
           "japanese": "USBケーブル",
           "english": "USB cable",
-          "note": "",
+          "note": "接続する場合は Plug in the USB cable. と言えます。端子の種類は USB-C などと補います。",
           "spoken": "USB cable.",
-          "audio": "audio/C132-47d8d8dd7c27.mp3"
+          "audio": "audio/C132-47d8d8dd7c27.mp3",
+          "audioUK": "audio/C132-61fce8ebbeff.mp3"
         },
         {
           "id": "C133",
           "japanese": "指導案",
           "english": "lesson plan",
-          "note": "",
+          "note": "一回の授業の目標や手順をまとめたものです。単元全体の計画は unit plan と呼べます。",
           "spoken": "lesson plan.",
-          "audio": "audio/C133-63d99a530de7.mp3"
+          "audio": "audio/C133-63d99a530de7.mp3",
+          "audioUK": "audio/C133-ddbfc9af6b50.mp3"
         },
         {
           "id": "C134",
-          "japanese": "USBメモリースティック",
-          "english": "USB memory stick",
-          "note": "",
-          "spoken": "USB memory stick.",
-          "audio": "audio/C134-c736d48233ed.mp3"
+          "japanese": "USBメモリー",
+          "english": "USB drive",
+          "note": "USB flash drive とも言います。ファイルを保存する場合は Save it to the USB drive. が使えます。",
+          "spoken": "U S B drive.",
+          "audio": "audio/C134-1aea6eb747a7.mp3",
+          "audioUK": "audio/C134-1a70aa6c2db2.mp3",
+          "legacyJapanese": "USBメモリースティック"
         },
         {
           "id": "C135",
           "japanese": "テープレコーダー",
           "english": "cassette-tape recorder",
-          "note": "",
+          "note": "カセットテープを使う録音機です。デジタル式の録音機なら digital voice recorder と言います。",
           "spoken": "cassette-tape recorder.",
-          "audio": "audio/C135-3f2f1e8d3b39.mp3"
+          "audio": "audio/C135-3f2f1e8d3b39.mp3",
+          "audioUK": "audio/C135-b178bd0c48f0.mp3"
         },
         {
           "id": "C136",
           "japanese": "デジタル教科書",
           "english": "digital textbook",
-          "note": "",
+          "note": "教科書のデジタル版です。Open your digital textbook. と伝えてからページを指定できます。",
           "spoken": "digital textbook.",
-          "audio": "audio/C136-043490c2ce7a.mp3"
+          "audio": "audio/C136-043490c2ce7a.mp3",
+          "audioUK": "audio/C136-c3b7bb7a2f46.mp3"
         },
         {
           "id": "C137",
           "japanese": "CDプレーヤー",
           "english": "CD player",
-          "note": "",
+          "note": "CDを再生する機器です。端末上の音声ファイルを再生する場合は Play the audio file. と言います。",
           "spoken": "CD player.",
-          "audio": "audio/C137-4ec038bbd53e.mp3"
+          "audio": "audio/C137-4ec038bbd53e.mp3",
+          "audioUK": "audio/C137-eeceb96aaff4.mp3"
         },
         {
           "id": "C138",
           "japanese": "デジタル絵本",
           "english": "digital picture book",
-          "note": "",
+          "note": "電子版の絵本です。ページをめくる操作は Go to the next page. と伝えられます。",
           "spoken": "digital picture book.",
-          "audio": "audio/C138-af29a1a4f247.mp3"
+          "audio": "audio/C138-af29a1a4f247.mp3",
+          "audioUK": "audio/C138-aa11c6364ab9.mp3"
         },
         {
           "id": "C139",
           "japanese": "ビデオデッキ",
           "english": "VCR/video cassette recorder",
-          "note": "",
+          "note": "VCR はビデオテープ用の機器です。動画ファイルの再生には Play the video. を使います。",
           "spoken": "VCR. video cassette recorder.",
-          "audio": "audio/C139-eacd93d0a9f2.mp3"
+          "audio": "audio/C139-eacd93d0a9f2.mp3",
+          "audioUK": "audio/C139-fe224049aefc.mp3"
         },
         {
           "id": "C140",
           "japanese": "電子黒板",
           "english": "electronic whiteboard",
-          "note": "",
+          "note": "操作できる電子黒板は interactive whiteboard とも呼ばれます。",
           "spoken": "electronic whiteboard.",
-          "audio": "audio/C140-7941289a8b9b.mp3"
+          "audio": "audio/C140-7941289a8b9b.mp3",
+          "audioUK": "audio/C140-0e92c4acedad.mp3"
         }
       ]
     },
@@ -1250,145 +1454,164 @@
           "id": "C141",
           "japanese": "国語",
           "english": "Japanese",
-          "note": "",
+          "note": "教科名としての Japanese です。日本語の読み書きを扱うことを補うなら Japanese language arts と説明できます。",
           "spoken": "Japanese.",
-          "audio": "audio/C141-0848d8833aea.mp3"
+          "audio": "audio/C141-0848d8833aea.mp3",
+          "audioUK": "audio/C141-090afb85c391.mp3"
         },
         {
           "id": "C142",
           "japanese": "外国語活動",
           "english": "foreign language activities",
-          "note": "",
+          "note": "日本の小学校の「外国語活動」を説明する語です。英語に限定するなら English activities と言えます。",
           "spoken": "foreign language activities.",
-          "audio": "audio/C142-331718a75069.mp3"
+          "audio": "audio/C142-331718a75069.mp3",
+          "audioUK": "audio/C142-2ccd8b050e12.mp3"
         },
         {
           "id": "C143",
           "japanese": "社会",
           "english": "social studies",
-          "note": "",
+          "note": "語尾に s が付きます。教科としては Social studies is ... と単数扱いできます。",
           "spoken": "social studies.",
-          "audio": "audio/C143-dc1e52a33da8.mp3"
+          "audio": "audio/C143-dc1e52a33da8.mp3",
+          "audioUK": "audio/C143-4f63114ea825.mp3"
         },
         {
           "id": "C144",
           "japanese": "総合的な学習の時間",
           "english": "period for integrated study",
-          "note": "",
+          "note": "時間割を説明するときは、実際に調べるテーマも添えると内容が伝わります。",
           "spoken": "period for integrated study.",
-          "audio": "audio/C144-6f8b6f2e9ae2.mp3"
+          "audio": "audio/C144-6f8b6f2e9ae2.mp3",
+          "audioUK": "audio/C144-559b2c3d7be2.mp3"
         },
         {
           "id": "C145",
           "japanese": "算数",
           "english": "math/mathematics",
-          "note": "",
+          "note": "米国では math、英国では maths もよく使います。mathematics は省略しない形です。",
           "spoken": "math. mathematics.",
-          "audio": "audio/C145-73e100e7bd0d.mp3"
+          "audio": "audio/C145-73e100e7bd0d.mp3",
+          "audioUK": "audio/C145-eab8d9712188.mp3"
         },
         {
           "id": "C146",
           "japanese": "道徳",
           "english": "moral education",
-          "note": "",
+          "note": "道徳の授業で何を話し合うかは Today we're talking about kindness. などと説明できます。",
           "spoken": "moral education.",
-          "audio": "audio/C146-b5fba54609b7.mp3"
+          "audio": "audio/C146-b5fba54609b7.mp3",
+          "audioUK": "audio/C146-b4039960389e.mp3"
         },
         {
           "id": "C147",
           "japanese": "理科",
           "english": "science",
-          "note": "",
+          "note": "科目名の science と、教室名の science room を区別します。",
           "spoken": "science.",
-          "audio": "audio/C147-5180e7d98a92.mp3"
+          "audio": "audio/C147-5180e7d98a92.mp3",
+          "audioUK": "audio/C147-fb714c866cd1.mp3"
         },
         {
           "id": "C148",
           "japanese": "特別活動",
           "english": "special activities",
-          "note": "",
+          "note": "日本の学校での区分を伝える場合は、学級活動や学校行事などの例も添えます。",
           "spoken": "special activities.",
-          "audio": "audio/C148-e30ced06108c.mp3"
+          "audio": "audio/C148-e30ced06108c.mp3",
+          "audioUK": "audio/C148-6b647b77a9f3.mp3"
         },
         {
           "id": "C149",
           "japanese": "音楽",
           "english": "music",
-          "note": "",
+          "note": "音楽の授業は music class です。We have music today. と時間割を伝えられます。",
           "spoken": "music.",
-          "audio": "audio/C149-3e945d302809.mp3"
+          "audio": "audio/C149-3e945d302809.mp3",
+          "audioUK": "audio/C149-32976b8b3f0c.mp3"
         },
         {
           "id": "C150",
           "japanese": "クラブ活動",
           "english": "club activities",
-          "note": "",
+          "note": "小学校のクラブ活動について説明するときは、活動の内容や時間帯も添えます。",
           "spoken": "club activities.",
-          "audio": "audio/C150-eaf77d3a14c2.mp3"
+          "audio": "audio/C150-eaf77d3a14c2.mp3",
+          "audioUK": "audio/C150-b58405702f29.mp3"
         },
         {
           "id": "C151",
           "japanese": "図画工作",
           "english": "arts and crafts",
-          "note": "",
+          "note": "工作を含む活動の表現です。絵画など美術全般の科目なら art とも言います。",
           "spoken": "arts and crafts.",
-          "audio": "audio/C151-65e0ba9c0499.mp3"
+          "audio": "audio/C151-65e0ba9c0499.mp3",
+          "audioUK": "audio/C151-ce9bf5e7b9d0.mp3"
         },
         {
           "id": "C152",
           "japanese": "委員会活動",
           "english": "student committee activities",
-          "note": "",
+          "note": "学校で担当する委員会の活動です。具体例として library committee は図書委員会を指します。",
           "spoken": "student committee activities.",
-          "audio": "audio/C152-bbced0444d98.mp3"
+          "audio": "audio/C152-bbced0444d98.mp3",
+          "audioUK": "audio/C152-bd7c3cce955c.mp3"
         },
         {
           "id": "C153",
           "japanese": "体育",
-          "english": "P.E./physical education",
-          "note": "",
-          "spoken": "P.E. physical education.",
-          "audio": "audio/C153-e48c5e9346b4.mp3"
+          "english": "P.E. / physical education",
+          "note": "P.E. は physical education の略です。時間割の説明には We have P.E. next. が使えます。",
+          "spoken": "P E. Physical education.",
+          "audio": "audio/C153-0c7b6a063cad.mp3",
+          "audioUK": "audio/C153-b9cdde23d9b1.mp3"
         },
         {
           "id": "C154",
-          "japanese": "係活動",
-          "english": "class monitor duties",
-          "note": "",
-          "spoken": "class monitor duties.",
-          "audio": "audio/C154-be70030072d3.mp3"
+          "japanese": "係の仕事",
+          "english": "classroom jobs",
+          "note": "学級で分担する仕事を指します。例は watering the plants や handing out worksheets です。",
+          "spoken": "classroom jobs.",
+          "audio": "audio/C154-62ddb263d6a6.mp3",
+          "audioUK": "audio/C154-1681ed9d187b.mp3",
+          "legacyJapanese": "係活動"
         },
         {
           "id": "C155",
           "japanese": "家庭",
           "english": "home economics",
-          "note": "",
+          "note": "調理や裁縫などを扱う教科です。調理だけを伝えるなら cooking class と言えます。",
           "spoken": "home economics.",
-          "audio": "audio/C155-49573046173b.mp3"
+          "audio": "audio/C155-49573046173b.mp3",
+          "audioUK": "audio/C155-b83e783111c5.mp3"
         },
         {
           "id": "C156",
           "japanese": "学級会",
-          "english": "homeroom",
-          "note": "",
-          "spoken": "homeroom.",
-          "audio": "audio/C156-3d86bf5b8e09.mp3"
+          "english": "class meeting",
+          "note": "学級で議題を話し合う会を指します。学級で集まる時間全般を表す場合には homeroom も使います。",
+          "spoken": "class meeting.",
+          "audio": "audio/C156-4606cdb7d8c3.mp3",
+          "audioUK": "audio/C156-b4aacb89848c.mp3"
         },
         {
           "id": "C157",
           "japanese": "英語",
           "english": "English",
-          "note": "",
+          "note": "英語の授業は English class です。英語で話す場合には in English を使います。",
           "spoken": "English.",
-          "audio": "audio/C157-15654bd2c432.mp3"
+          "audio": "audio/C157-15654bd2c432.mp3",
+          "audioUK": "audio/C157-320849679501.mp3"
         },
         {
           "id": "C158",
           "japanese": "児童会",
           "english": "student council",
-          "note": "",
+          "note": "児童の代表が話し合う組織です。学校ごとに役割が違うため、活動例を添えると伝わります。",
           "spoken": "student council.",
-          "audio": "audio/C158-56ca59232478.mp3"
+          "audio": "audio/C158-56ca59232478.mp3",
+          "audioUK": "audio/C158-eaf1845fb968.mp3"
         }
       ]
     },
@@ -1400,225 +1623,253 @@
           "id": "C159",
           "japanese": "教室",
           "english": "classroom",
-          "note": "",
+          "note": "場所を伝えるときは in the classroom、移動なら Let's go back to the classroom. と言えます。",
           "spoken": "classroom.",
-          "audio": "audio/C159-230299d83363.mp3"
+          "audio": "audio/C159-230299d83363.mp3",
+          "audioUK": "audio/C159-7404eb10db68.mp3"
         },
         {
           "id": "C160",
           "japanese": "会議室",
           "english": "meeting room",
-          "note": "",
+          "note": "会議の場所を知らせる表現は We'll meet in the meeting room. です。",
           "spoken": "meeting room.",
-          "audio": "audio/C160-f6aded414bfa.mp3"
+          "audio": "audio/C160-f6aded414bfa.mp3",
+          "audioUK": "audio/C160-3c809f79a793.mp3"
         },
         {
           "id": "C161",
           "japanese": "理科室",
           "english": "science room",
-          "note": "",
+          "note": "実験設備のある部屋なら science lab とも言えます。",
           "spoken": "science room.",
-          "audio": "audio/C161-efc0569beeff.mp3"
+          "audio": "audio/C161-efc0569beeff.mp3",
+          "audioUK": "audio/C161-f937114f2cf8.mp3"
         },
         {
           "id": "C162",
           "japanese": "倉庫",
           "english": "storage room",
-          "note": "",
+          "note": "教材や用具を保管する部屋です。小さな収納スペースなら storage closet とも言います。",
           "spoken": "storage room.",
-          "audio": "audio/C162-e3d06ad0641b.mp3"
+          "audio": "audio/C162-e3d06ad0641b.mp3",
+          "audioUK": "audio/C162-b3918ed57e45.mp3"
         },
         {
           "id": "C163",
           "japanese": "音楽室",
           "english": "music room",
-          "note": "",
+          "note": "音楽の授業をする教室です。Meet me in the music room. と集合場所を指定できます。",
           "spoken": "music room.",
-          "audio": "audio/C163-2d7b8194c7cd.mp3"
+          "audio": "audio/C163-2d7b8194c7cd.mp3",
+          "audioUK": "audio/C163-a773c814dc43.mp3"
         },
         {
           "id": "C164",
           "japanese": "トイレ",
-          "english": "restroom/washroom",
-          "note": "",
-          "spoken": "restroom. washroom.",
-          "audio": "audio/C164-5836345b1b37.mp3"
+          "english": "restroom / toilet",
+          "note": "米国では restroom、英国では toilet も使われます。案内する相手に応じて選びます。",
+          "spoken": "restroom. toilet.",
+          "audio": "audio/C164-0f081b73a8fe.mp3",
+          "audioUK": "audio/C164-c0d8cf58000e.mp3"
         },
         {
           "id": "C165",
           "japanese": "コンピュータ室",
           "english": "computer room",
-          "note": "",
+          "note": "コンピュータを複数備えた教室です。computer lab とも呼ばれます。",
           "spoken": "computer room.",
-          "audio": "audio/C165-0f2400c3bcc6.mp3"
+          "audio": "audio/C165-0f2400c3bcc6.mp3",
+          "audioUK": "audio/C165-4693d69f45bc.mp3"
         },
         {
           "id": "C166",
           "japanese": "男子トイレ",
           "english": "boys' room",
-          "note": "",
+          "note": "校内で男子用のトイレを案内する表現です。場所だけ伝えるなら The restroom is over there. とも言えます。",
           "spoken": "boys' room.",
-          "audio": "audio/C166-c006182f705e.mp3"
+          "audio": "audio/C166-c006182f705e.mp3",
+          "audioUK": "audio/C166-4290cf95b42e.mp3"
         },
         {
           "id": "C167",
           "japanese": "家庭科室",
-          "english": "cooking room",
-          "note": "",
-          "spoken": "cooking room.",
-          "audio": "audio/C167-6d190b3f35dd.mp3"
+          "english": "home economics room",
+          "note": "家庭科の実習室です。調理専用なら cooking room、裁縫専用なら sewing room と具体化できます。",
+          "spoken": "home economics room.",
+          "audio": "audio/C167-154501a8ff60.mp3",
+          "audioUK": "audio/C167-4e8865368c43.mp3"
         },
         {
           "id": "C168",
           "japanese": "女子トイレ",
           "english": "girls' room",
-          "note": "",
+          "note": "校内で女子用のトイレを案内する表現です。girls は複数形で、その後にアポストロフィを置きます。",
           "spoken": "girls' room.",
-          "audio": "audio/C168-274dfe1916c4.mp3"
+          "audio": "audio/C168-274dfe1916c4.mp3",
+          "audioUK": "audio/C168-86c991f4dccd.mp3"
         },
         {
           "id": "C169",
           "japanese": "図書室",
           "english": "library",
-          "note": "",
+          "note": "学校の図書室は school library とも言います。図書室内の場所は in the library です。",
           "spoken": "library.",
-          "audio": "audio/C169-411938c71aea.mp3"
+          "audio": "audio/C169-411938c71aea.mp3",
+          "audioUK": "audio/C169-5a1ee14d514c.mp3"
         },
         {
           "id": "C170",
           "japanese": "手洗い場",
-          "english": "hand washing [area/sink]",
-          "note": "",
-          "spoken": "hand washing area. hand washing sink.",
-          "audio": "audio/C170-ae41cb19a702.mp3"
+          "english": "handwashing area",
+          "note": "手を洗う場所全体です。個々の流し台は sink と呼びます。",
+          "spoken": "handwashing area.",
+          "audio": "audio/C170-ef0e1b7f1864.mp3",
+          "audioUK": "audio/C170-0895a279594c.mp3"
         },
         {
           "id": "C171",
           "japanese": "体育館",
           "english": "gym",
-          "note": "",
+          "note": "gymnasium を短くした言い方です。体育館に集合するなら Let's meet in the gym. と言えます。",
           "spoken": "gym.",
-          "audio": "audio/C171-96ff3648e15a.mp3"
+          "audio": "audio/C171-96ff3648e15a.mp3",
+          "audioUK": "audio/C171-2e6438e796e6.mp3"
         },
         {
           "id": "C172",
           "japanese": "廊下",
           "english": "hallway",
-          "note": "",
+          "note": "校内の通路です。英国では corridor も使われます。廊下を歩くよう促すなら Please walk in the hallway. です。",
           "spoken": "hallway.",
-          "audio": "audio/C172-d674741760c1.mp3"
+          "audio": "audio/C172-d674741760c1.mp3",
+          "audioUK": "audio/C172-c0c0cbf5e2da.mp3"
         },
         {
           "id": "C173",
           "japanese": "運動場",
           "english": "playground",
-          "note": "",
+          "note": "遊ぶ場所としての校庭です。運動競技用の場所なら sports field が適しています。",
           "spoken": "playground.",
-          "audio": "audio/C173-65fd87ffbfe5.mp3"
+          "audio": "audio/C173-65fd87ffbfe5.mp3",
+          "audioUK": "audio/C173-db298882da26.mp3"
         },
         {
           "id": "C174",
           "japanese": "階段",
           "english": "stairs",
-          "note": "",
+          "note": "階段を使う場合は Take the stairs. と複数形で言います。一段は step です。",
           "spoken": "stairs.",
-          "audio": "audio/C174-80d708197912.mp3"
+          "audio": "audio/C174-80d708197912.mp3",
+          "audioUK": "audio/C174-0a92e72ac48d.mp3"
         },
         {
           "id": "C175",
           "japanese": "プール",
           "english": "swimming pool",
-          "note": "",
+          "note": "水泳用と明示する場合は swimming pool と言います。プールサイドは poolside です。",
           "spoken": "swimming pool.",
-          "audio": "audio/C175-a113db61d056.mp3"
+          "audio": "audio/C175-a113db61d056.mp3",
+          "audioUK": "audio/C175-0ee1551d7641.mp3"
         },
         {
           "id": "C176",
           "japanese": "屋上",
           "english": "rooftop",
-          "note": "",
+          "note": "建物の屋上です。屋上にいる場合は on the rooftop と言います。",
           "spoken": "rooftop.",
-          "audio": "audio/C176-728420c2b1b8.mp3"
+          "audio": "audio/C176-728420c2b1b8.mp3",
+          "audioUK": "audio/C176-65d3b04b4dca.mp3"
         },
         {
           "id": "C177",
           "japanese": "中庭",
           "english": "courtyard",
-          "note": "",
+          "note": "建物に囲まれた屋外スペースを指します。集合場所なら in the courtyard です。",
           "spoken": "courtyard.",
-          "audio": "audio/C177-abf06c07da0b.mp3"
+          "audio": "audio/C177-abf06c07da0b.mp3",
+          "audioUK": "audio/C177-ac4499391fcd.mp3"
         },
         {
           "id": "C178",
           "japanese": "1階",
           "english": "first floor",
-          "note": "",
+          "note": "米国式の階の数え方です。英国式では地上階を ground floor と呼びます。",
           "spoken": "first floor.",
-          "audio": "audio/C178-c51596ead8ed.mp3"
+          "audio": "audio/C178-c51596ead8ed.mp3",
+          "audioUK": "audio/C178-81c43ad859aa.mp3"
         },
         {
           "id": "C179",
           "japanese": "保健室",
           "english": "nurse's office",
-          "note": "",
+          "note": "米国の学校で使われる呼び方です。学校の保健室の機能を説明するなら health room も使えます。",
           "spoken": "nurse's office.",
-          "audio": "audio/C179-bf524698487a.mp3"
+          "audio": "audio/C179-bf524698487a.mp3",
+          "audioUK": "audio/C179-858264b5a30c.mp3"
         },
         {
           "id": "C180",
           "japanese": "2階",
           "english": "second floor",
-          "note": "",
+          "note": "米国式で地上階の一つ上です。英国式では同じ階が first floor になるので案内時に確認します。",
           "spoken": "second floor.",
-          "audio": "audio/C180-b60980fc3a44.mp3"
+          "audio": "audio/C180-b60980fc3a44.mp3",
+          "audioUK": "audio/C180-25412870537c.mp3"
         },
         {
           "id": "C181",
           "japanese": "放送室",
           "english": "broadcasting room",
-          "note": "",
+          "note": "校内放送のための部屋です。放送する内容は school announcements と言えます。",
           "spoken": "broadcasting room.",
-          "audio": "audio/C181-5cca0e023767.mp3"
+          "audio": "audio/C181-5cca0e023767.mp3",
+          "audioUK": "audio/C181-b1b3409420e7.mp3"
         },
         {
           "id": "C182",
           "japanese": "玄関",
           "english": "entrance",
-          "note": "",
+          "note": "正面玄関を指定するときは main entrance と言います。待ち合わせには at the entrance を使います。",
           "spoken": "entrance.",
-          "audio": "audio/C182-1568019c84f5.mp3"
+          "audio": "audio/C182-1568019c84f5.mp3",
+          "audioUK": "audio/C182-81237e8d57d9.mp3"
         },
         {
           "id": "C183",
           "japanese": "職員室",
-          "english": "teachers' office",
-          "note": "",
-          "spoken": "teachers' office.",
-          "audio": "audio/C183-dfdb7f813bf0.mp3"
+          "english": "staff room / teachers' room",
+          "note": "教職員のための部屋です。日本の学校で教員の机がある仕事場だと説明するときは teachers' office も使えます。",
+          "spoken": "staff room. teachers' room.",
+          "audio": "audio/C183-ae7de4180a3d.mp3",
+          "audioUK": "audio/C183-8f35fd2b75ef.mp3"
         },
         {
           "id": "C184",
           "japanese": "駐車場",
           "english": "parking lot",
-          "note": "",
+          "note": "米国での言い方です。英国では car park がよく使われます。",
           "spoken": "parking lot.",
-          "audio": "audio/C184-8b6802a2092c.mp3"
+          "audio": "audio/C184-8b6802a2092c.mp3",
+          "audioUK": "audio/C184-d064c5d64ca7.mp3"
         },
         {
           "id": "C185",
           "japanese": "校長室",
           "english": "principal's office",
-          "note": "",
+          "note": "principal の後の 's は「校長の」を表します。部屋に入る場合は go into the principal's office です。",
           "spoken": "principal's office.",
-          "audio": "audio/C185-15f44ddcfa8b.mp3"
+          "audio": "audio/C185-15f44ddcfa8b.mp3",
+          "audioUK": "audio/C185-9ea090d166de.mp3"
         },
         {
           "id": "C186",
           "japanese": "掲示板",
-          "english": "notice board/bulletin board",
-          "note": "",
+          "english": "notice board / bulletin board",
+          "note": "お知らせを掲示する板です。notice board は英国、bulletin board は米国でよく使われます。",
           "spoken": "notice board. bulletin board.",
-          "audio": "audio/C186-1a7975d2891e.mp3"
+          "audio": "audio/C186-1a7975d2891e.mp3",
+          "audioUK": "audio/C186-6612a0a902ca.mp3"
         }
       ]
     },
@@ -1630,65 +1881,75 @@
           "id": "C187",
           "japanese": "校長",
           "english": "principal",
-          "note": "",
+          "note": "学校の責任者です。英国では headteacher という呼び方もあります。",
           "spoken": "principal.",
-          "audio": "audio/C187-d67a8b2d310c.mp3"
+          "audio": "audio/C187-d67a8b2d310c.mp3",
+          "audioUK": "audio/C187-5aaf09c45444.mp3"
         },
         {
           "id": "C188",
-          "japanese": "英語指導助手",
-          "english": "ALT/Assistant Language\nTeacher",
-          "note": "",
-          "spoken": "ALT. Assistant Language Teacher.",
-          "audio": "audio/C188-67d64948723a.mp3"
+          "japanese": "外国語指導助手",
+          "english": "ALT / Assistant Language Teacher",
+          "note": "日本の学校で使う職名の略称です。初めて紹介するときは省略しない名称も伝えます。",
+          "spoken": "A L T. Assistant Language Teacher.",
+          "audio": "audio/C188-13c2bfbb021d.mp3",
+          "audioUK": "audio/C188-edaa44e3be08.mp3",
+          "legacyJapanese": "英語指導助手"
         },
         {
           "id": "C189",
-          "japanese": "教頭/副校長",
+          "japanese": "教頭・副校長",
           "english": "vice principal",
-          "note": "",
+          "note": "校長を補佐する職です。役職名は学校により異なり、deputy headteacher などの表現もあります。",
           "spoken": "vice principal.",
-          "audio": "audio/C189-3a4a09f4a8a1.mp3"
+          "audio": "audio/C189-3a4a09f4a8a1.mp3",
+          "audioUK": "audio/C189-96c179555f3f.mp3",
+          "legacyJapanese": "教頭/副校長"
         },
         {
           "id": "C190",
           "japanese": "学校事務員",
           "english": "school secretary",
-          "note": "",
+          "note": "事務を担当する職員です。担当業務を限定しない場合は school office staff とも言えます。",
           "spoken": "school secretary.",
-          "audio": "audio/C190-7af9676f3940.mp3"
+          "audio": "audio/C190-7af9676f3940.mp3",
+          "audioUK": "audio/C190-546d1eb10460.mp3"
         },
         {
           "id": "C191",
           "japanese": "教師",
           "english": "teacher",
-          "note": "",
+          "note": "担任の先生を指す場合は homeroom teacher や class teacher と言えます。",
           "spoken": "teacher.",
-          "audio": "audio/C191-d2b8cd67885e.mp3"
+          "audio": "audio/C191-d2b8cd67885e.mp3",
+          "audioUK": "audio/C191-a74697d8e200.mp3"
         },
         {
           "id": "C192",
           "japanese": "教育委員会",
           "english": "board of education",
-          "note": "",
+          "note": "教育行政の組織を指します。市の教育委員会なら the city's board of education と説明できます。",
           "spoken": "board of education.",
-          "audio": "audio/C192-56c76eeefc9a.mp3"
+          "audio": "audio/C192-56c76eeefc9a.mp3",
+          "audioUK": "audio/C192-94d3aee5cea9.mp3"
         },
         {
           "id": "C193",
           "japanese": "養護教諭",
           "english": "school nurse",
-          "note": "",
+          "note": "学校で健康管理を担う人を示す近い表現です。日本の養護教諭の職務は具体的に補足します。",
           "spoken": "school nurse.",
-          "audio": "audio/C193-9a3df25def75.mp3"
+          "audio": "audio/C193-9a3df25def75.mp3",
+          "audioUK": "audio/C193-e0bf09d934b7.mp3"
         },
         {
           "id": "C194",
           "japanese": "指導主事",
           "english": "supervisor of school education",
-          "note": "",
+          "note": "教育委員会で学校や教員に指導・助言をする役職です。職名に加えて担当を説明すると伝わります。",
           "spoken": "supervisor of school education.",
-          "audio": "audio/C194-58203034c7e6.mp3"
+          "audio": "audio/C194-58203034c7e6.mp3",
+          "audioUK": "audio/C194-448a3dee5195.mp3"
         }
       ]
     },
@@ -1698,187 +1959,447 @@
       "sentences": [
         {
           "id": "C195",
-          "japanese": "(教師の)朝会",
-          "english": "morning meeting for\nteachers",
-          "note": "",
-          "spoken": "morning meeting for teachers.",
-          "audio": "audio/C195-04cb8fcb7cb0.mp3"
+          "japanese": "教職員の朝の打ち合わせ",
+          "english": "morning staff meeting",
+          "note": "教職員が朝に集まる打ち合わせです。全校児童の集会なら morning assembly を使います。",
+          "spoken": "morning staff meeting.",
+          "audio": "audio/C195-69c6947ff705.mp3",
+          "audioUK": "audio/C195-2fbfb4656325.mp3",
+          "legacyJapanese": "(教師の)朝会"
         },
         {
           "id": "C196",
           "japanese": "文化祭",
-          "english": "Cultural Festival",
-          "note": "",
-          "spoken": "Cultural Festival.",
-          "audio": "audio/C196-58b6e37a38e5.mp3"
+          "english": "school festival",
+          "note": "学校のお祭り全般を指します。文化活動の発表が中心なら cultural festival とも言えます。",
+          "spoken": "school festival.",
+          "audio": "audio/C196-150ff6e3737f.mp3",
+          "audioUK": "audio/C196-9017ec26b0ba.mp3"
         },
         {
           "id": "C197",
-          "japanese": "(児童の)朝会",
+          "japanese": "児童の朝会",
           "english": "morning assembly",
-          "note": "",
+          "note": "児童が朝に集まる会です。全校集会なら school assembly とも言えます。",
           "spoken": "morning assembly.",
-          "audio": "audio/C197-679e0e7ae288.mp3"
+          "audio": "audio/C197-679e0e7ae288.mp3",
+          "audioUK": "audio/C197-f46ba4c8395f.mp3",
+          "legacyJapanese": "(児童の)朝会"
         },
         {
           "id": "C198",
           "japanese": "創立記念日",
-          "english": "School Foundation Day",
-          "note": "",
-          "spoken": "School Foundation Day.",
-          "audio": "audio/C198-620bc36b68b4.mp3"
+          "english": "school anniversary",
+          "note": "学校の創立を記念する日です。創立何周年かを加えるなら our school's 50th anniversary のように言います。",
+          "spoken": "school anniversary.",
+          "audio": "audio/C198-9d8ed0d4e61f.mp3",
+          "audioUK": "audio/C198-bd5dadd76e32.mp3"
         },
         {
           "id": "C199",
           "japanese": "職員会議",
           "english": "staff meeting",
-          "note": "",
+          "note": "教職員が参加する会議です。We have a staff meeting after school. と予定を伝えられます。",
           "spoken": "staff meeting.",
-          "audio": "audio/C199-eedd7957e869.mp3"
+          "audio": "audio/C199-eedd7957e869.mp3",
+          "audioUK": "audio/C199-cef83d8ffd60.mp3"
         },
         {
           "id": "C200",
           "japanese": "遠足",
           "english": "field trip",
-          "note": "",
+          "note": "学習を目的とする校外活動です。行き先は a field trip to the zoo のように続けます。",
           "spoken": "field trip.",
-          "audio": "audio/C200-6c82f658558a.mp3"
+          "audio": "audio/C200-6c82f658558a.mp3",
+          "audioUK": "audio/C200-22bf2073c8ed.mp3"
         },
         {
           "id": "C201",
           "japanese": "休み時間",
           "english": "recess",
-          "note": "",
+          "note": "米国でよく使う学校の休憩時間です。英国では break time とも言います。",
           "spoken": "recess.",
-          "audio": "audio/C201-7fcf3fa370e8.mp3"
+          "audio": "audio/C201-7fcf3fa370e8.mp3",
+          "audioUK": "audio/C201-e7df7c56c7f5.mp3"
         },
         {
           "id": "C202",
           "japanese": "修学旅行",
           "english": "school trip",
-          "note": "",
+          "note": "学校で行く旅行全般を指します。宿泊する場合は an overnight school trip と言えます。",
           "spoken": "school trip.",
-          "audio": "audio/C202-dbe38ce8ea77.mp3"
+          "audio": "audio/C202-dbe38ce8ea77.mp3",
+          "audioUK": "audio/C202-b0e5937a9991.mp3"
         },
         {
           "id": "C203",
           "japanese": "始業式",
-          "english": "Opening Ceremony",
-          "note": "",
-          "spoken": "Opening Ceremony.",
-          "audio": "audio/C203-2f794c83136f.mp3"
+          "english": "opening ceremony",
+          "note": "新学期の始まりを明確にするなら the opening ceremony for the new term と説明します。",
+          "spoken": "opening ceremony.",
+          "audio": "audio/C203-56ca87d42b5b.mp3",
+          "audioUK": "audio/C203-7677adef9685.mp3"
         },
         {
           "id": "C204",
           "japanese": "授業参観",
-          "english": "open [school/house]",
-          "note": "",
-          "spoken": "open school. open house.",
-          "audio": "audio/C204-1d7bb8e7fbee.mp3"
+          "english": "class observation by parents",
+          "note": "保護者が授業を見る活動です。文章では Parents come to observe a class. とも説明できます。",
+          "spoken": "class observation by parents.",
+          "audio": "audio/C204-0979b41759f2.mp3",
+          "audioUK": "audio/C204-938e0be0b84a.mp3"
         },
         {
           "id": "C205",
           "japanese": "終業式",
-          "english": "Closing Ceremony",
-          "note": "",
-          "spoken": "Closing Ceremony.",
-          "audio": "audio/C205-be36ea0b3750.mp3"
+          "english": "end-of-term ceremony",
+          "note": "学期の終わりの式です。卒業を祝う式は graduation ceremony です。",
+          "spoken": "end-of-term ceremony.",
+          "audio": "audio/C205-827589cfcc1e.mp3",
+          "audioUK": "audio/C205-ef5f6a50cf94.mp3"
         },
         {
           "id": "C206",
-          "japanese": "参観日",
-          "english": "Parent Visitation Day/\nOpen Day",
-          "note": "",
-          "spoken": "Parent Visitation Day. Open Day.",
-          "audio": "audio/C206-cc5377e374a8.mp3"
+          "japanese": "授業参観日",
+          "english": "open day for parents",
+          "note": "保護者に授業を公開する日です。行事の内容は Parents can visit classes. と説明できます。",
+          "spoken": "open day for parents.",
+          "audio": "audio/C206-ebe21a606f58.mp3",
+          "audioUK": "audio/C206-33f0ac64bf46.mp3",
+          "legacyJapanese": "参観日"
         },
         {
           "id": "C207",
           "japanese": "入学式",
-          "english": "Entrance Ceremony",
-          "note": "",
-          "spoken": "Entrance Ceremony.",
-          "audio": "audio/C207-282649a2dd77.mp3"
+          "english": "entrance ceremony",
+          "note": "入学を祝う式です。新入生のための行事であることを伝えると分かりやすくなります。",
+          "spoken": "entrance ceremony.",
+          "audio": "audio/C207-8f5d622f0d29.mp3",
+          "audioUK": "audio/C207-a93dbb51b7be.mp3"
         },
         {
           "id": "C208",
           "japanese": "研究授業",
-          "english": "[observation/demonstration]\nlesson",
-          "note": "",
-          "spoken": "observation lesson. demonstration lesson.",
-          "audio": "audio/C208-7f052d58f68b.mp3"
+          "english": "research lesson",
+          "note": "授業研究のために計画し、観察して検討する授業です。実演を見せる公開授業なら demonstration lesson とも言えます。",
+          "spoken": "research lesson.",
+          "audio": "audio/C208-cd2b4254d310.mp3",
+          "audioUK": "audio/C208-7e37d0f86fd1.mp3"
         },
         {
           "id": "C209",
           "japanese": "卒業式",
-          "english": "Graduation Ceremony",
-          "note": "",
-          "spoken": "Graduation Ceremony.",
-          "audio": "audio/C209-3905102ce1cc.mp3"
+          "english": "graduation ceremony",
+          "note": "卒業を祝う式です。graduate は動詞としても使えます。",
+          "spoken": "graduation ceremony.",
+          "audio": "audio/C209-b33b3223ca50.mp3",
+          "audioUK": "audio/C209-e78dd2717da5.mp3"
         },
         {
           "id": "C210",
           "japanese": "給食",
           "english": "school lunch",
-          "note": "",
+          "note": "学校で提供される昼食です。給食の時間を強調する場合は lunchtime を使います。",
           "spoken": "school lunch.",
-          "audio": "audio/C210-17cebd49c8f2.mp3"
+          "audio": "audio/C210-17cebd49c8f2.mp3",
+          "audioUK": "audio/C210-85d441bcdee7.mp3"
         },
         {
           "id": "C211",
           "japanese": "1学期",
           "english": "first term",
-          "note": "",
+          "note": "三学期制を説明するときは We have three terms. と先に伝えられます。",
           "spoken": "first term.",
-          "audio": "audio/C211-191f671a2375.mp3"
+          "audio": "audio/C211-191f671a2375.mp3",
+          "audioUK": "audio/C211-dbba08d3b023.mp3"
         },
         {
           "id": "C212",
           "japanese": "清掃",
           "english": "cleaning",
-          "note": "",
+          "note": "学校で児童が清掃する時間なら cleaning time と言えます。当番は cleaning duty です。",
           "spoken": "cleaning.",
-          "audio": "audio/C212-f86037bf785c.mp3"
+          "audio": "audio/C212-f86037bf785c.mp3",
+          "audioUK": "audio/C212-84a298f9d188.mp3"
         },
         {
           "id": "C213",
           "japanese": "2学期",
           "english": "second term",
-          "note": "",
+          "note": "学期の期間は The second term starts in ... の後に月を入れて説明できます。",
           "spoken": "second term.",
-          "audio": "audio/C213-cf7e8adf8120.mp3"
+          "audio": "audio/C213-cf7e8adf8120.mp3",
+          "audioUK": "audio/C213-2f2652c286dc.mp3"
         },
         {
           "id": "C214",
           "japanese": "家庭訪問",
           "english": "home visit",
-          "note": "",
+          "note": "教師が家庭を訪問することです。家庭訪問を行う場合は make a home visit と言えます。",
           "spoken": "home visit.",
-          "audio": "audio/C214-06363d5c18e3.mp3"
+          "audio": "audio/C214-06363d5c18e3.mp3",
+          "audioUK": "audio/C214-6691b00f2aff.mp3"
         },
         {
           "id": "C215",
           "japanese": "3学期",
           "english": "third term",
-          "note": "",
+          "note": "年度内の三つ目の学期を指します。最後の学期を強調するときは the final term とも言えます。",
           "spoken": "third term.",
-          "audio": "audio/C215-25a037045b31.mp3"
+          "audio": "audio/C215-25a037045b31.mp3",
+          "audioUK": "audio/C215-13fb42637330.mp3"
         },
         {
           "id": "C216",
           "japanese": "個人懇談",
           "english": "parent-teacher meeting",
-          "note": "",
+          "note": "保護者と教師の面談です。一対一であることを示す場合は an individual meeting with a parent と言えます。",
           "spoken": "parent-teacher meeting.",
-          "audio": "audio/C216-4dce73a52bf9.mp3"
+          "audio": "audio/C216-4dce73a52bf9.mp3",
+          "audioUK": "audio/C216-33fd69d64304.mp3"
         },
         {
           "id": "C217",
           "japanese": "運動会",
-          "english": "Sports [Day/Festival]",
-          "note": "",
-          "spoken": "Sports Day. Sports Festival.",
-          "audio": "audio/C217-ef53643a3b8a.mp3"
+          "english": "sports day / sports festival",
+          "note": "競技を行う学校行事です。米国の学校の行事を例に説明するなら field day も参考になります。",
+          "spoken": "sports day. sports festival.",
+          "audio": "audio/C217-ae1e735829fd.mp3",
+          "audioUK": "audio/C217-cf08b85e4767.mp3"
+        }
+      ]
+    },
+    {
+      "id": "25",
+      "title": "端末の操作・教材の共有",
+      "sentences": [
+        {
+          "id": "C218",
+          "japanese": "タブレットの電源を入れてください。",
+          "english": "Please turn on your tablets.",
+          "note": "画面のロックを解除する場合は Unlock your tablets. と伝えます。",
+          "spoken": "Please turn on your tablets.",
+          "audio": "audio/C218-cd5c79c1d01d.mp3",
+          "audioUK": "audio/C218-e1a0f7ea9843.mp3"
+        },
+        {
+          "id": "C219",
+          "japanese": "リンクをタップしてください。",
+          "english": "Tap the link.",
+          "note": "マウスを使う場合は Click the link. と言います。",
+          "spoken": "Tap the link.",
+          "audio": "audio/C219-f4725d508242.mp3",
+          "audioUK": "audio/C219-a0d5058fdd19.mp3"
+        },
+        {
+          "id": "C220",
+          "japanese": "共有フォルダにあるファイルを開いてください。",
+          "english": "Open the file in the shared folder.",
+          "note": "ファイル名も伝えると、児童が迷わず探せます。",
+          "spoken": "Open the file in the shared folder.",
+          "audio": "audio/C220-10df58471bda.mp3",
+          "audioUK": "audio/C220-2bf850a74ce1.mp3"
+        },
+        {
+          "id": "C221",
+          "japanese": "ワークシートのコピーを作ってください。",
+          "english": "Make a copy of the worksheet.",
+          "note": "元のファイルに直接書き込まず、各自で編集するときに使います。",
+          "spoken": "Make a copy of the worksheet.",
+          "audio": "audio/C221-a197febab110.mp3",
+          "audioUK": "audio/C221-b40007360270.mp3"
+        },
+        {
+          "id": "C222",
+          "japanese": "作業内容を保存してください。",
+          "english": "Please save your work.",
+          "note": "保存した後に閉じる場合は Then close the file. と続けます。",
+          "spoken": "Please save your work.",
+          "audio": "audio/C222-100302a43348.mp3",
+          "audioUK": "audio/C222-3b9267c6b79c.mp3"
+        },
+        {
+          "id": "C223",
+          "japanese": "ここに課題を提出してください。",
+          "english": "Submit your assignment here.",
+          "note": "提出先を画面に示して伝えます。手渡しなら Hand it in here. も使えます。",
+          "spoken": "Submit your assignment here.",
+          "audio": "audio/C223-702c528c3a90.mp3",
+          "audioUK": "audio/C223-ccd8a0d154d2.mp3"
+        },
+        {
+          "id": "C224",
+          "japanese": "画面を見せてもらえますか。",
+          "english": "Could you show me your screen?",
+          "note": "個別に端末の様子を確認するときの依頼です。",
+          "spoken": "Could you show me your screen?",
+          "audio": "audio/C224-79a15e511505.mp3",
+          "audioUK": "audio/C224-0ba81511c3c9.mp3"
+        },
+        {
+          "id": "C225",
+          "japanese": "端末を机に置いて、こちらを向いてください。",
+          "english": "Put your tablets down and face me, please.",
+          "note": "活動を止めて説明を聞いてほしいときに使います。",
+          "spoken": "Put your tablets down and face me, please.",
+          "audio": "audio/C225-06fb369aad42.mp3",
+          "audioUK": "audio/C225-751bea3cb94f.mp3"
+        }
+      ]
+    },
+    {
+      "id": "26",
+      "title": "オンライン授業",
+      "sentences": [
+        {
+          "id": "C226",
+          "japanese": "私の声が聞こえますか。",
+          "english": "Can you hear me?",
+          "note": "声が途切れる場合は Your audio is cutting out. と伝えます。",
+          "spoken": "Can you hear me?",
+          "audio": "audio/C226-d2dd21c606f2.mp3",
+          "audioUK": "audio/C226-2b42952cfc23.mp3"
+        },
+        {
+          "id": "C227",
+          "japanese": "マイクをミュートにしてください。",
+          "english": "Please mute your microphone.",
+          "note": "発言する人以外に頼むときは Unless you're speaking, と前置きできます。",
+          "spoken": "Please mute your microphone.",
+          "audio": "audio/C227-23713b7deca0.mp3",
+          "audioUK": "audio/C227-214a9d71c5ee.mp3"
+        },
+        {
+          "id": "C228",
+          "japanese": "話す前にミュートを解除してください。",
+          "english": "Please unmute yourself before you speak.",
+          "note": "個別に知らせる場合は You're on mute. と言えます。",
+          "spoken": "Please unmute yourself before you speak.",
+          "audio": "audio/C228-01fda1bf9b8d.mp3",
+          "audioUK": "audio/C228-80901b0edb4a.mp3"
+        },
+        {
+          "id": "C229",
+          "japanese": "今から画面を共有します。",
+          "english": "I'll share my screen now.",
+          "note": "共有を終えるときは I'll stop sharing now. と言います。",
+          "spoken": "I'll share my screen now.",
+          "audio": "audio/C229-bb8ea44261fc.mp3",
+          "audioUK": "audio/C229-ff910301423c.mp3"
+        },
+        {
+          "id": "C230",
+          "japanese": "スライドが見えますか。",
+          "english": "Can you see the slides?",
+          "note": "共有した内容が相手に見えているかを確認します。",
+          "spoken": "Can you see the slides?",
+          "audio": "audio/C230-4f5b7fe4a94d.mp3",
+          "audioUK": "audio/C230-087f60ae5b18.mp3"
+        },
+        {
+          "id": "C231",
+          "japanese": "チャットに答えを入力してください。",
+          "english": "Type your answer in the chat.",
+          "note": "送信を待ってほしいときは Don't send it yet. と続けます。",
+          "spoken": "Type your answer in the chat.",
+          "audio": "audio/C231-468470aaefe4.mp3",
+          "audioUK": "audio/C231-ff6863acd963.mp3"
+        },
+        {
+          "id": "C232",
+          "japanese": "小グループに分かれて話し合いましょう。",
+          "english": "Let's discuss this in breakout rooms.",
+          "note": "オンライン会議のグループ用の部屋を breakout rooms と呼びます。",
+          "spoken": "Let's discuss this in breakout rooms.",
+          "audio": "audio/C232-e12f17e5be5b.mp3",
+          "audioUK": "audio/C232-7dce325a11b7.mp3"
+        },
+        {
+          "id": "C233",
+          "japanese": "接続が切れたら、同じリンクから入り直してください。",
+          "english": "If you get disconnected, rejoin using the same link.",
+          "note": "授業の初めに再入室の方法を説明するときに使います。",
+          "spoken": "If you get disconnected, rejoin using the same link.",
+          "audio": "audio/C233-21d83cbf64fa.mp3",
+          "audioUK": "audio/C233-e62a680e363b.mp3"
+        }
+      ]
+    },
+    {
+      "id": "27",
+      "title": "参加の支援・理解の確認",
+      "sentences": [
+        {
+          "id": "C234",
+          "japanese": "まずペアで練習してもいいですよ。",
+          "english": "You can practice with a partner first.",
+          "note": "全員の前で話す前に、リハーサルの機会を設けます。",
+          "spoken": "You can practice with a partner first.",
+          "audio": "audio/C234-fc91d15768a5.mp3",
+          "audioUK": "audio/C234-27b83bfb3e66.mp3"
+        },
+        {
+          "id": "C235",
+          "japanese": "指さして答えてもいいですよ。",
+          "english": "You can point to your answer.",
+          "note": "発話以外にも、理解したことを示せる選択肢を伝えます。",
+          "spoken": "You can point to your answer.",
+          "audio": "audio/C235-dd35f6ffd433.mp3",
+          "audioUK": "audio/C235-2c816b1cb635.mp3"
+        },
+        {
+          "id": "C236",
+          "japanese": "考える時間がもう少し必要ですか。",
+          "english": "Do you need a little more time to think?",
+          "note": "問いかけた後は、返事を待つ時間を取ります。",
+          "spoken": "Do you need a little more time to think?",
+          "audio": "audio/C236-4036d0e42f90.mp3",
+          "audioUK": "audio/C236-43de55f494a6.mp3"
+        },
+        {
+          "id": "C237",
+          "japanese": "最初に何をしますか。",
+          "english": "What do we do first?",
+          "note": "活動の説明後に、最初の手順を児童の言葉で確認します。",
+          "spoken": "What do we do first?",
+          "audio": "audio/C237-87af89446e26.mp3",
+          "audioUK": "audio/C237-747e0ab7d75f.mp3"
+        },
+        {
+          "id": "C238",
+          "japanese": "もう一つ例を見てみましょう。",
+          "english": "Let's look at another example.",
+          "note": "説明の繰り返しに加えて、別の具体例を示します。",
+          "spoken": "Let's look at another example.",
+          "audio": "audio/C238-b931b64bc909.mp3",
+          "audioUK": "audio/C238-acb2d0976086.mp3"
+        },
+        {
+          "id": "C239",
+          "japanese": "理由も教えてもらえますか。",
+          "english": "Could you tell us why?",
+          "note": "考えを深めたいときの問いかけです。答えを急がせずに待ちます。",
+          "spoken": "Could you tell us why?",
+          "audio": "audio/C239-44219e5a6335.mp3",
+          "audioUK": "audio/C239-0c0cdc238cdc.mp3"
+        },
+        {
+          "id": "C240",
+          "japanese": "指示を一つずつ出してみませんか。",
+          "english": "Could we give one instruction at a time?",
+          "note": "ALTと、児童が活動を始めやすい説明の仕方を相談します。",
+          "spoken": "Could we give one instruction at a time?",
+          "audio": "audio/C240-811d1c828166.mp3",
+          "audioUK": "audio/C240-83fd9a7a7f2a.mp3"
+        },
+        {
+          "id": "C241",
+          "japanese": "図を使って説明していただけますか。",
+          "english": "Could you explain it with a diagram?",
+          "note": "ALTに、言葉に視覚的な手がかりを添えてほしいときの依頼です。",
+          "spoken": "Could you explain it with a diagram?",
+          "audio": "audio/C241-65b80d515c0e.mp3",
+          "audioUK": "audio/C241-6105453bd1f4.mp3"
         }
       ]
     }

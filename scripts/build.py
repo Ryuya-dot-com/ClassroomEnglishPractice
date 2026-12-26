@@ -12,6 +12,7 @@ import tempfile
 
 ROOT = Path(__file__).resolve().parents[1]
 VOICE = "Samantha"
+UK_VOICE = "Daniel"
 RATE = 175
 
 
@@ -36,6 +37,11 @@ def spoken_text(english):
             if text and text not in results:
                 results.append(text)
     return " ".join(text if text[-1] in ".!?" else text + "." for text in results)
+
+
+def audio_path(item_id, voice, rate, speech):
+    digest = hashlib.sha256(f"{voice}\n{rate}\n{speech}".encode()).hexdigest()[:12]
+    return f"audio/{item_id}-{digest}.mp3"
 
 
 def catalog(source=ROOT / "Sentences", voice=VOICE, rate=RATE):
@@ -68,37 +74,42 @@ def catalog(source=ROOT / "Sentences", voice=VOICE, rate=RATE):
                 if section["title"] != row["section_title"]:
                     raise ValueError(f"{path.name}:{line}: conflicting section title: {key}")
                 speech = row.get("spoken") or spoken_text(row["english"])
-                digest = hashlib.sha256(
-                    f"{voice}\n{rate}\n{speech}".encode()
-                ).hexdigest()[:12]
                 section["sentences"].append({
                     "id": item_id, "japanese": row["japanese"],
                     "english": row["english"], "note": row.get("note", ""),
                     "spoken": speech,
-                    "audio": f"audio/{item_id}-{digest}.mp3",
+                    "audio": audio_path(item_id, voice, rate, speech),
+                    "audioUK": audio_path(item_id, UK_VOICE, rate, speech),
+                    **({"legacyJapanese": row["legacy_japanese"]} if row.get("legacy_japanese") else {}),
                 })
     if not seen:
         raise ValueError("The CSV files contain no sentences")
     # Numeric section IDs sort as numbers; other IDs sort lexically.
     order = lambda key: (0, int(key), key) if key.isdigit() else (1, 0, key)
-    return {"voice": voice, "rate": rate,
+    return {"voice": voice, "voiceUK": UK_VOICE, "rate": rate,
             "sections": [sections[key] for key in sorted(sections, key=order)]}
 
 
+def missing_audio(data, output):
+    for section in data["sections"]:
+        for item in section["sentences"]:
+            for suffix in ("", "UK"):
+                path = output / item["audio" + suffix]
+                if not path.is_file() or path.stat().st_size <= 1024:
+                    yield item, path, data["voice" + suffix]
+
+
 def generate(data, output):
-    missing = [item for section in data["sections"] for item in section["sentences"]
-               if not (output / item["audio"]).is_file()
-               or (output / item["audio"]).stat().st_size <= 1024]
+    missing = list(missing_audio(data, output))
     if missing and (not shutil.which("say") or not shutil.which("ffmpeg")):
         raise SystemExit("Audio generation requires macOS 'say' and ffmpeg. Existing audio can be checked on any OS.")
-    for item in missing:
-        path = output / item["audio"]
+    for item, path, voice in missing:
         path.parent.mkdir(parents=True, exist_ok=True)
         temporary = path.with_suffix(".part")
         try:
             with tempfile.TemporaryDirectory() as directory:
                 speech = str(Path(directory) / "speech.aiff")
-                subprocess.run(["say", "-v", data["voice"], "-r", str(data["rate"]),
+                subprocess.run(["say", "-v", voice, "-r", str(data["rate"]),
                                 "-o", speech], input=item["spoken"], text=True,
                                check=True, timeout=60)
                 subprocess.run(["ffmpeg", "-nostdin", "-hide_banner", "-loglevel", "error",
@@ -108,7 +119,7 @@ def generate(data, output):
             if temporary.stat().st_size <= 1024:
                 raise ValueError(f"Empty generated audio: {item['id']}")
             temporary.replace(path)
-            print(f"Generated {item['id']}", flush=True)
+            print(f"Generated {item['id']} ({voice})", flush=True)
         finally:
             temporary.unlink(missing_ok=True)
 
@@ -126,18 +137,15 @@ def main():
     if args.check:
         if not path.is_file() or path.read_text(encoding="utf-8") != rendered:
             raise SystemExit("data.json is out of date. Run: python scripts/build.py")
-        for section in data["sections"]:
-            for item in section["sentences"]:
-                audio = output / item["audio"]
-                if not audio.is_file() or audio.stat().st_size <= 1024:
-                    raise SystemExit(f"Missing or empty audio: {audio}")
+        for _, audio, _ in missing_audio(data, output):
+            raise SystemExit(f"Missing or empty audio: {audio}")
     else:
         generate(data, output)
         temporary = path.with_suffix(".part")
         temporary.write_text(rendered, encoding="utf-8")
         temporary.replace(path)
     count = sum(len(section["sentences"]) for section in data["sections"])
-    print(f"OK: {len(data['sections'])} sections, {count} sentences and audio files")
+    print(f"OK: {len(data['sections'])} sections, {count} entries and {count * 2} audio files")
 
 
 if __name__ == "__main__":
