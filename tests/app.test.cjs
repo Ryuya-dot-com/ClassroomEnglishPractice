@@ -19,10 +19,11 @@ async function app(settings = {}, saved = {}, storageBlocked = false) {
       } };
     }
     append(...items) { this.children.push(...items); }
+    get selectedOptions() { return this.children.filter(option => option.value === this.value); }
     replaceChildren(...items) { this.children = items; }
     setAttribute(key, value) { this.attrs[key] = value; }
     addEventListener(key, callback) { this.handlers[key] = callback; }
-    focus() {}
+    focus() { document.activeElement = this; }
     getBoundingClientRect() { return { top: 0 }; }
     click() { if (!this.disabled) return this.handlers.click?.(); }
     matches(selectors) { return selectors.split(',').some(s => s.trim() === this.tag); }
@@ -309,5 +310,27 @@ async function app(settings = {}, saved = {}, storageBlocked = false) {
   a.elements.review.click(); a.elements.mute.click();
   assert.equal(a.sources.length,0,'Switching sound on should not disclose the answer');
   a.elements.show.click(); assert.equal(a.sources.length,1);
+  a = await app({ delay:'0', voice:'off' });
+  const keyEvent = code => a.document.keydown({ code, target:a.document.body, preventDefault() {} });
+  a.run('start()');
+  assert.equal(a.document.activeElement,a.elements['practice-title']);
+  a.elements.show.focus(); a.elements.show.click();
+  assert.equal(a.document.activeElement,a.elements.english);
+  a.elements.next.focus(); a.elements.next.click();
+  assert.equal(a.document.activeElement,a.elements.japanese);
+  a.elements['letter-keys'].checked = false;
+  a.elements['letter-keys'].handlers.change();
+  keyEvent('KeyF'); keyEvent('KeyP');
+  assert.equal(a.run('phase'),'thinking');
+  assert.equal(a.saved.favorites,undefined);
+  keyEvent('Space');
+  assert.equal(a.run('phase'),'answer');
+  a.elements.finish.click();
+  assert.equal(a.document.activeElement,a.elements['complete-title']);
+  assert.equal(a.elements.again.classList.contains('primary'),true);
+  a.elements.choose.click();
+  assert.equal(a.document.activeElement,a.elements['setup-title']);
+  a = await app({}, a.saved);
+  assert.equal(a.elements['letter-keys'].checked,false);
   console.log('PASS: timing, manual recall, self-rating, retry, import/export, both voices, silent mode, failure recovery, storage and legacy controls');
 })().catch((error) => { console.error(error); process.exitCode = 1; });

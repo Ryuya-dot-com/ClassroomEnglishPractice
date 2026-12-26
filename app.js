@@ -1,6 +1,7 @@
 "use strict";
 
 const $ = (id) => document.getElementById(id);
+const reducedMotion = window.matchMedia?.("(prefers-reduced-motion: reduce)");
 const labels = { good: "言えた", unsure: "少し迷った", hard: "言えなかった" };
 let sections = [], allSentences = [], selected, queue = [], index = 0;
 let phase = "setup", pausedPhase, duration = 0, remaining = 0, deadline = 0;
@@ -62,7 +63,6 @@ function updatePhraseMeta() {
   $("phrase-category").textContent = item.category;
   $("phrase-category").hidden = item.category === selected.title;
   $("review-count").textContent = `英語の表示 ${reviewCount(item)}回`;
-  $("favorite").textContent = isFavorite(item) ? "★ お気に入りから削除" : "☆ お気に入りに追加";
   $("favorite").setAttribute("aria-pressed", String(isFavorite(item)));
 }
 
@@ -101,7 +101,7 @@ function showRating() {
   const last = labels[ratings[item.id]?.value];
   $("rating-note").textContent = current
     ? (needsReview(item) ? "要復習に追加しました。" : "「言えた」と記録しました。")
-    : (last ? `前回の自己評価　${last}` : "「少し迷った」「言えなかった」は要復習に入ります。");
+    : (last ? `前回の自己評価 ${last}` : "「少し迷った」「言えなかった」は要復習に入ります。");
 }
 
 function rate(value) {
@@ -145,12 +145,22 @@ function updateSelection() {
     `${item.japanese}\n${item.english}`.replace(/\s+/g, " ").toLocaleLowerCase().includes(term));
   const title = section?.title || ({ favorites: "お気に入り", weak: "要復習" }[category] || "すべてのカテゴリ");
   selected = { title: term ? `${title}の検索結果` : title, sentences: items };
-  $("selection").textContent = items.length ? `${title}　${items.length}件`
+  $("selection").textContent = items.length ? `${items.length}件を選択中`
     : category === "weak" && !term ? "「少し迷った」「言えなかった」と記録した表現がここに入ります。"
     : "該当する表現がありません。カテゴリや検索語を変更してください。";
   $("start").disabled = !items.length;
   favoritesOption.textContent = `お気に入り (${allSentences.filter(isFavorite).length})`;
   weakOption.textContent = `要復習 (${allSentences.filter(needsReview).length})`;
+  displayChoices();
+}
+
+// Keep native pickers, but let the selected text wrap at large text sizes.
+function displayChoices() {
+  for (const id of ["category", "sort", "voice", "speed", "delay"]) {
+    const control = $(id);
+    const option = control.selectedOptions[0];
+    if (option) $(id + "-value").textContent = option.textContent;
+  }
 }
 
 function soundOn() { return $("voice").value !== "off"; }
@@ -160,11 +170,20 @@ function updateSettings() {
   $("auto-note").textContent = soundOn() ? "音声の終了から2秒後に進みます" : "英語の表示から6秒後に進みます";
   if (soundOn()) lastVoice = $("voice").value;
   $("mute").textContent = soundOn() ? "音声をオフ" : "音声をオン";
+  displayChoices();
+  const options = [];
+  if ($("sort").value !== "random") options.push($("sort-value").textContent);
+  if (soundOn()) options.push($("voice-value").textContent + " " + $("speed").value + "倍");
+  if ($("auto").checked) options.push("自動送り");
+  $("active-options").hidden = !options.length;
+  $("active-options").textContent = options.join(" · ");
 }
 
 function paintTimer() {
   if (!duration) return;
-  const seconds = (Math.max(0, remaining) / 1000).toFixed(1);
+  const time = Math.max(0, remaining) / 1000;
+  const seconds = reducedMotion?.matches ? String(Math.ceil(time)) : time.toFixed(1);
+  if ($("seconds").textContent === seconds && reducedMotion?.matches) return;
   $("seconds").textContent = seconds;
   $("timer-fill").style.transform = `scaleX(${remaining / duration})`;
   $("timer").setAttribute("aria-valuenow", seconds);
@@ -193,11 +212,13 @@ function scheduleNext(delay) {
 async function playAnswer() {
   if (phase !== "answer") return;
   stopActivity();
+  $("playback-status").classList.toggle("error", false);
   if (!soundOn()) { scheduleNext(6000); return; }
   const item = queue[index], token = revision;
   function failed() {
     if (token !== revision) return;
     stopActivity();
+    $("playback-status").classList.toggle("error", true);
     $("playback-status").textContent = "音声を再生できません。文字だけで続けるか、再生をお試しください。";
     $("replay").textContent = "再生を試す";
   }
@@ -219,20 +240,22 @@ async function playAnswer() {
     if (token !== revision) return;
     clearTimeout(audioTimer);
     $("replay").textContent = "もう一度聞く";
-    $("playback-status").textContent = `${$("voice").value === "uk" ? "英国" : "米国"}英語　${$("speed").value}倍で再生中`;
+    $("playback-status").textContent = `${$("voice").value === "uk" ? "英国" : "米国"}英語 ${$("speed").value}倍で再生中`;
   } catch { failed(); }
 }
 
 function showPrompt() {
+  const wasHiding = document.activeElement === $("toggle-answer");
   stopActivity();
   phase = "thinking";
   $("answer").hidden = true;
   $("show").hidden = false;
-  $("next").disabled = true;
+  $("next").hidden = $("next").disabled = true;
   $("toggle-answer").hidden = $("replay").hidden = true;
   $("phase-label").textContent = "日本語を見て英語で答えてください";
   $("playback-status").textContent = "";
   $("timer").hidden = $("timer-number").hidden = !duration;
+  if (wasHiding) $("show").focus();
   if (duration) {
     $("timer").setAttribute("aria-valuemax", String(duration / 1000));
     paintTimer();
@@ -241,6 +264,7 @@ function showPrompt() {
 }
 
 function reveal() {
+  const wasShowing = document.activeElement === $("show");
   stopActivity();
   phase = "answer";
   if (document.hidden) { pause(); return; }
@@ -250,32 +274,41 @@ function reveal() {
   $("english").textContent = item.english;
   $("note").textContent = item.note;
   $("note").hidden = !item.note;
-  $("answer").hidden = $("next").disabled = false;
+  $("answer").hidden = $("next").hidden = $("next").disabled = false;
   $("toggle-answer").hidden = !studyMode;
   $("replay").hidden = !soundOn();
   showRating();
   recordReview();
+  if (wasShowing) $("english").focus();
   playAnswer();
 }
 
+function showPaused(paused) {
+  $("pause").classList.toggle("primary", paused);
+  $("pause").classList.toggle("secondary", !paused);
+  $("pause").textContent = paused ? "再開する" : "一時停止";
+  $("paused").hidden = !paused;
+  $("japanese").hidden = paused;
+}
+
 function showQuestion() {
+  const navigating = [$("next"), $("previous")].includes(document.activeElement);
   stopActivity();
   reviewed = false;
   remaining = duration;
-  $("paused").hidden = true;
-  $("pause").textContent = "一時停止";
+  showPaused(false);
   $("previous").disabled = index === 0;
-  $("japanese").hidden = false;
   $("japanese").textContent = queue[index].japanese;
   $("position").textContent = `${index + 1} / ${queue.length}`;
   $("session-progress").max = queue.length;
   $("session-progress").value = index + 1;
-  $("next").textContent = index === queue.length - 1 ? "練習を終える" : "次へ →";
+  $("next").textContent = index === queue.length - 1 ? "練習を終える" : "次へ";
   $("replay").textContent = "もう一度聞く";
   updatePhraseMeta();
   if (studyMode) reveal();
   else showPrompt();
   if (document.hidden) pause();
+  else if (navigating) $("japanese").focus({ preventScroll: true });
   if ($("practice-title").getBoundingClientRect().top < 0) $("practice-title").scrollIntoView();
 }
 
@@ -319,14 +352,16 @@ function finish() {
   if (!shownCount) return;
   stopActivity();
   phase = "complete";
-  $("complete-detail").textContent = `${selected.title}　英語を表示した${shownCount}件の自己評価`;
+  $("complete-detail").textContent = `${selected.title} · 表示した表現 ${shownCount}件`;
   for (const key of Object.keys(labels)) {
     $("count-" + key).textContent = [...sessionRatings.values()].filter(value => value === key).length;
   }
   $("count-none").textContent = shownCount - sessionRatings.size;
   const count = sessionWeak().length;
   $("review").hidden = !count;
-  $("review").textContent = `今回の要復習 ${count}件を練習する`;
+  $("review").textContent = `要復習の${count}件を練習する`;
+  $("again").classList.toggle("primary", !count);
+  $("again").classList.toggle("secondary", !!count);
   screen("complete");
   $("complete-title").focus();
 }
@@ -337,19 +372,16 @@ function pause() {
   if (phase === "thinking" && deadline && duration) remaining = Math.max(0, deadline - performance.now());
   stopActivity();
   phase = "paused";
-  $("pause").textContent = "再開する";
+  showPaused(true);
   $("phase-label").textContent = $("playback-status").textContent = "";
-  $("paused").hidden = false;
-  $("japanese").hidden = $("show").hidden = $("answer").hidden = true;
-  $("replay").hidden = $("toggle-answer").hidden = $("next").disabled = true;
+  $("show").hidden = $("answer").hidden = true;
+  $("replay").hidden = $("toggle-answer").hidden = $("next").hidden = $("next").disabled = true;
   paintTimer();
 }
 
 function resume() {
   if (phase !== "paused" || document.hidden) return;
-  $("pause").textContent = "一時停止";
-  $("paused").hidden = true;
-  $("japanese").hidden = false;
+  showPaused(false);
   if (pausedPhase === "thinking") showPrompt();
   else reveal();
 }
@@ -359,11 +391,16 @@ function home() {
   phase = "setup";
   updateSelection();
   screen("setup");
-  $("start").focus();
+  $("setup-title").focus();
 }
 
 $("settings").addEventListener("submit", (event) => { event.preventDefault(); start(); });
 $("settings").addEventListener("change", updateSettings);
+const compact = window.matchMedia?.("not all and (min-width: 37.5em)");
+if (compact?.matches) $("play-options").open = false;
+compact?.addEventListener?.("change", event => {
+  if (!event.matches) $("play-options").open = true;
+});
 $("again").addEventListener("click", () => start(selected.retry ? queue : undefined));
 $("review").addEventListener("click", () => start(sessionWeak()));
 $("back").addEventListener("click", home);
@@ -388,17 +425,25 @@ $("reset-history").addEventListener("click", () => {
     updateSelection();
   }
 });
+const systemTheme = window.matchMedia?.("(prefers-color-scheme: dark)");
+let themeChoice = readSaved("darkMode", null);
 function applyTheme(dark) {
   document.body.classList.toggle("dark-mode", dark);
-  $("theme").textContent = dark ? "ライトモード" : "ダークモード";
+  $("theme-color").content = dark ? "#17191f" : "#ffffff";
   $("theme").setAttribute("aria-pressed", String(dark));
+  $("theme").title = dark ? "ダークモードをオフ" : "ダークモードをオン";
 }
-applyTheme(readSaved("darkMode", false) === true);
-$("theme").addEventListener("click", () => {
-  const dark = !document.body.classList.contains("dark-mode");
-  applyTheme(dark);
-  save("darkMode", dark);
+applyTheme(themeChoice ?? systemTheme?.matches ?? false);
+systemTheme?.addEventListener?.("change", event => {
+  if (themeChoice === null) applyTheme(event.matches);
 });
+$("theme").addEventListener("click", () => {
+  themeChoice = !document.body.classList.contains("dark-mode");
+  applyTheme(themeChoice);
+  save("darkMode", themeChoice);
+});
+$("letter-keys").checked = readSaved("ce-letter-keys", true);
+$("letter-keys").addEventListener("change", () => save("ce-letter-keys", $("letter-keys").checked));
 $("pause").addEventListener("click", () => phase === "paused" ? resume() : pause());
 $("replay").addEventListener("click", playAnswer);
 $("mute").addEventListener("click", () => {
@@ -415,6 +460,7 @@ document.addEventListener("keydown", (event) => {
       || event.target.isContentEditable || event.target.matches("input, textarea, select, button, a, summary")) return;
   if (!["thinking", "answer", "paused"].includes(phase)) return;
   const buttons = { ArrowLeft: "previous", ArrowRight: "next", KeyS: "replay", KeyF: "favorite", KeyP: "pause" };
+  if (event.code.startsWith("Key") && !$("letter-keys").checked) return;
   const id = event.code === "Space" ? (phase === "thinking" ? "show" : "toggle-answer") : buttons[event.code];
   if (id && !$(id).hidden && !$(id).disabled) { event.preventDefault(); $(id).click(); }
 });
@@ -480,6 +526,11 @@ $("file").addEventListener("change", async () => {
 });
 
 async function init() {
+  const retrying = document.activeElement === $("reload");
+  $("reload").hidden = true;
+  $("loading").textContent = "教材を読み込んでいます…";
+  $("loading").classList.toggle("error", false);
+  updateSettings();
   try {
     const response = await fetch("data.json?v=4", { cache: "no-cache", signal: window.AbortSignal?.timeout?.(15000) });
     if (!response.ok) throw new Error(`Data HTTP ${response.status}`);
@@ -511,13 +562,17 @@ async function init() {
     $("category").disabled = $("search").disabled = false;
     $("loading").hidden = true;
     $("total").textContent = `${sections.length}カテゴリ · ${allSentences.length}件`;
-    $("import").disabled = $("export").disabled = false;
-    updateSettings();
+    $("import").disabled = $("export").disabled = $("reset-history").disabled = false;
     updateSelection();
+    if (retrying) $("category").focus();
   } catch (error) {
     console.error(error);
-    $("loading").textContent = "教材を読み込めませんでした。通信状況を確認して、ページを再読み込みしてください。";
+    $("loading").textContent = "教材を読み込めませんでした。通信状況を確認して、再読み込みしてください。";
+    $("loading").classList.toggle("error", true);
+    $("reload").hidden = false;
+    if (retrying) $("reload").focus();
   }
 }
 
+$("reload").addEventListener("click", init);
 init();
